@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "events": [
     {
       "id": "early-james-20261116",
@@ -871,6 +871,46 @@
       "source_checked_at": "2026-11-28T16:49:44.748217+00:00",
       "source_venue": "Metropool",
       "id": "suggestion-2026-12-04-thedirtydaddies"
+    },
+    {
+      "name": "Gotu Jim",
+      "date": "2026-12-05",
+      "venue": "Saxion Stage, Enschede",
+      "city": "Enschede",
+      "genre": "Muziek / nog niet ingedeeld",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Automatisch overgenomen van de officiële concertpagina. Muziekstijl, beoordeling, prijs en beschikbaarheid zelf controleren.",
+      "url": "https://metropool.nl/agenda/gotu-jim",
+      "link_status": "event_page",
+      "verification": "auto_verified_schema",
+      "availability_hint": null,
+      "source_checked_at": "2026-11-29T16:55:30.970064+00:00",
+      "source_venue": "Metropool",
+      "id": "suggestion-2026-12-05-gotujim"
+    },
+    {
+      "name": "Mostly Autumn",
+      "date": "2026-12-06",
+      "venue": "Saxion Stage, Enschede",
+      "city": "Enschede",
+      "genre": "Muziek / nog niet ingedeeld",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Automatisch overgenomen van de officiële concertpagina. Muziekstijl, beoordeling, prijs en beschikbaarheid zelf controleren.",
+      "url": "https://metropool.nl/agenda/mostly-autumn",
+      "link_status": "event_page",
+      "verification": "auto_verified_schema",
+      "availability_hint": null,
+      "source_checked_at": "2026-11-29T16:55:30.971218+00:00",
+      "source_venue": "Metropool",
+      "id": "suggestion-2026-12-06-mostlyautumn"
     },
     {
       "id": "geel-ran-over-rotzorg-20261210",
