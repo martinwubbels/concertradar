@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-03",
   "events": [
     {
       "id": "early-james-20261116",
@@ -911,6 +911,26 @@
       "source_checked_at": "2026-11-29T16:55:30.971218+00:00",
       "source_venue": "Metropool",
       "id": "suggestion-2026-12-06-mostlyautumn"
+    },
+    {
+      "name": "David Ellefson - Bass Warrior",
+      "date": "2026-12-08",
+      "venue": "Saxion Stage, Enschede",
+      "city": "Enschede",
+      "genre": "Muziek / nog niet ingedeeld",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Automatisch overgenomen van de officiële concertpagina. Muziekstijl, beoordeling, prijs en beschikbaarheid zelf controleren.",
+      "url": "https://metropool.nl/agenda/david-ellefson-bass-warrior",
+      "link_status": "event_page",
+      "verification": "auto_verified_schema",
+      "availability_hint": null,
+      "source_checked_at": "2026-12-03T10:09:37.676656+00:00",
+      "source_venue": "Metropool",
+      "id": "suggestion-2026-12-08-davidellefsonbasswarrior"
     },
     {
       "id": "geel-ran-over-rotzorg-20261210",
