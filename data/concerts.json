@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "events": [
     {
       "id": "early-james-20261116",
@@ -949,6 +949,26 @@
       "verification": "historical_unverified",
       "link_status": "event_page",
       "link_source": "Official venue agenda"
+    },
+    {
+      "name": "Haevn",
+      "date": "2026-12-10",
+      "venue": "Muziekcentrum, Enschede",
+      "city": "Enschede",
+      "genre": "Muziek / nog niet ingedeeld",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Automatisch overgenomen van de officiële concertpagina. Muziekstijl, beoordeling, prijs en beschikbaarheid zelf controleren.",
+      "url": "https://metropool.nl/agenda/haevn",
+      "link_status": "event_page",
+      "verification": "auto_verified_schema",
+      "availability_hint": null,
+      "source_checked_at": "2026-12-04T16:55:54.121696+00:00",
+      "source_venue": "Metropool",
+      "id": "suggestion-2026-12-10-haevn"
     },
     {
       "id": "hans-hannemann-20261211",

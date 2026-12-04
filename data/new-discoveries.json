@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03T10:10:04.604106+00:00",
+  "updated_at": "2026-12-04T16:56:17.610103+00:00",
   "status": "suggestions_not_confirmed_or_ranked",
   "events": [
     {
       "id": "suggestion-2026-12-05-gotujimafterparty",
       "event_kind": "concert",
       "first_seen_at": "2026-11-29T16:55:58.091381+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Gotu Jim Afterparty",
       "date": "2026-12-05",
       "venue": "Muziekcafé, Enschede",
@@ -16,9 +16,51 @@
       "schema_types": [
         "TheaterEvent"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://metropool.nl/agenda/gotu-jim-afterparty",
+      "price": null,
+      "availability_hint": null,
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2026-12-07-zumsterbenschon",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Zum Sterben schön",
+      "date": "2026-12-07",
+      "venue": "Theater Meppen",
+      "city": "Meppen",
+      "city_source": "official_page_schema",
+      "source_venue": "Theater Meppen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.meppen-theater.de/termin/zum-sterben-schoen/",
+      "price": null,
+      "availability_hint": null,
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2026-12-09-esistnureinephasehase",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Es ist nur eine Phase, Hase",
+      "date": "2026-12-09",
+      "venue": "Theater Meppen",
+      "city": "Meppen",
+      "city_source": "official_page_schema",
+      "source_venue": "Theater Meppen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.meppen-theater.de/termin/es-ist-nur-eine-phase-hase/",
       "price": null,
       "availability_hint": null,
       "review_required": true
@@ -27,7 +69,7 @@
       "id": "suggestion-2026-12-11-hanshannemannjanhenkdegrootsongsstories",
       "event_kind": "concert",
       "first_seen_at": "2026-12-02T05:44:29.269586+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Hans Hannemann & Jan Henk de Groot - Songs & Stories",
       "date": "2026-12-11",
       "venue": "Valthermond",
@@ -37,7 +79,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.drentmeester.nl/events/hanshannemann-janhenkdegroot-songs-stories-1",
       "price": null,
@@ -45,10 +87,31 @@
       "review_required": true
     },
     {
+      "id": "suggestion-2026-12-12-weihnachtskonzertdermusikschule",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Weihnachtskonzert der Musikschule",
+      "date": "2026-12-12",
+      "venue": "Theater Meppen",
+      "city": "Meppen",
+      "city_source": "official_page_schema",
+      "source_venue": "Theater Meppen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.meppen-theater.de/termin/weihnachtskonzert-der-musikschule-2-2/",
+      "price": null,
+      "availability_hint": null,
+      "review_required": true
+    },
+    {
       "id": "suggestion-2026-12-13-weihnachtskonzertdermusikschule",
       "event_kind": "concert",
       "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Weihnachtskonzert der Musikschule",
       "date": "2026-12-13",
       "venue": "Theater Meppen",
@@ -58,7 +121,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/weihnachtskonzert-der-musikschule-2-3/",
       "price": null,
@@ -69,7 +132,7 @@
       "id": "suggestion-2026-12-16-euremutter",
       "event_kind": "concert",
       "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Eure Mütter",
       "date": "2026-12-16",
       "venue": "Theater Meppen",
@@ -79,7 +142,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/eure-muetter/",
       "price": null,
@@ -90,7 +153,7 @@
       "id": "suggestion-2027-01-08-neujahrskonzert",
       "event_kind": "concert",
       "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Neujahrskonzert",
       "date": "2027-01-08",
       "venue": "Theater Meppen",
@@ -100,7 +163,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/neujahrskonzert-9/",
       "price": null,
@@ -111,7 +174,7 @@
       "id": "suggestion-2027-01-14-dasphantomderoper",
       "event_kind": "concert",
       "first_seen_at": "2026-12-02T05:44:29.269586+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Das Phantom der Oper",
       "date": "2027-01-14",
       "venue": "Theater Meppen",
@@ -121,7 +184,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/das-phantom-der-oper-2/",
       "price": null,
@@ -132,7 +195,7 @@
       "id": "suggestion-2027-01-15-heimsuchung",
       "event_kind": "concert",
       "first_seen_at": "2026-12-02T05:44:29.269586+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Heimsuchung",
       "date": "2027-01-15",
       "venue": "Theater Meppen",
@@ -142,7 +205,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/heimsuchung/",
       "price": null,
@@ -153,7 +216,7 @@
       "id": "suggestion-2027-01-17-jesusliebtmich",
       "event_kind": "concert",
       "first_seen_at": "2026-12-02T05:44:29.269586+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Jesus liebt mich",
       "date": "2027-01-17",
       "venue": "Theater Meppen",
@@ -163,7 +226,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/jesus-liebt-mich/",
       "price": null,
@@ -174,7 +237,7 @@
       "id": "suggestion-2027-01-23-classicvspop",
       "event_kind": "concert",
       "first_seen_at": "2026-11-30T21:18:17.558859+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Classic vs. Pop",
       "date": "2027-01-23",
       "venue": "Theater Meppen",
@@ -184,7 +247,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/classic-vs-pop-6/",
       "price": null,
@@ -192,10 +255,136 @@
       "review_required": true
     },
     {
+      "id": "suggestion-2027-01-26-cappellaamsterdamlaviniameijer",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Cappella Amsterdam &#038; Lavinia Meijer",
+      "date": "2027-01-26",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/cappella-amsterdam-lavinia-meijer/",
+      "price": 37.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-26-itaensemble",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "ITA Ensemble",
+      "date": "2027-01-26",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/ita-3/",
+      "price": 32.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-27-davidvanrosmalen",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "David van Rosmalen",
+      "date": "2027-01-27",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/david-van-rosmalen/",
+      "price": 19.5,
+      "availability_hint": "SoldOut",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-27-itaensemble",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "ITA Ensemble",
+      "date": "2027-01-27",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/ita-ensemble/",
+      "price": 32.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-28-dutchclassicaltalentfeesuzannederuiter",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Dutch Classical Talent: Fee Suzanne de Ruiter",
+      "date": "2027-01-28",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/dutch-classical-talent-fee-suzanne-de-ruiter/",
+      "price": 7.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-28-nhungdam",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Nhung Dam",
+      "date": "2027-01-28",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/nhung-dam-3/",
+      "price": 22.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
       "id": "suggestion-2027-01-29-simplytina",
       "event_kind": "concert",
       "first_seen_at": "2026-11-30T21:18:17.558859+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Simply Tina",
       "date": "2027-01-29",
       "venue": "Theater Meppen",
@@ -205,7 +394,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/simply-tina/",
       "price": null,
@@ -213,10 +402,178 @@
       "review_required": true
     },
     {
+      "id": "suggestion-2027-01-29-toonkunstkoorbekkerennno",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Toonkunstkoor Bekker en NNO",
+      "date": "2027-01-29",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/toonkunstkoor-bekker-en-nno-3/",
+      "price": 49.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-29-younggunsilverfox",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Young Gun Silver Fox",
+      "date": "2027-01-29",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/young-gun-silver-fox-4/",
+      "price": 47.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-30-brodskyquartet",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Brodsky Quartet",
+      "date": "2027-01-30",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/brodsky-quartet-2/",
+      "price": 65.0,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-30-julienclerc",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Julien Clerc",
+      "date": "2027-01-30",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/julien-clerc-2/",
+      "price": 65.0,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-31-bangerdanik7",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Banger dan ik (7+)",
+      "date": "2027-01-31",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/banger-dan-ik-7/",
+      "price": 12.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-01-31-rayenpanday",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Rayen Panday",
+      "date": "2027-01-31",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/rayen-panday-4/",
+      "price": 27.5,
+      "availability_hint": "SoldOut",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-02-01-heathernova",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Heather Nova",
+      "date": "2027-02-01",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/heather-nova-2/",
+      "price": 40.0,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
+      "id": "suggestion-2027-02-01-mayafridmanelisabethhetheringtonea",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Maya Fridman, Elisabeth Hetherington e.a.",
+      "date": "2027-02-01",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/maya-fridman-elisabeth-hetherington-e-a/",
+      "price": 32.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
       "id": "suggestion-2027-02-02-horszowskitrio",
       "event_kind": "concert",
       "first_seen_at": "2026-11-30T21:18:17.558859+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "Horszowski Trio",
       "date": "2027-02-02",
       "venue": "Theater Meppen",
@@ -226,7 +583,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/horszowski-trio-2/",
       "price": null,
@@ -234,10 +591,31 @@
       "review_required": true
     },
     {
+      "id": "suggestion-2027-02-02-maitevermeulendecorrespondent",
+      "event_kind": "concert",
+      "first_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
+      "name": "Maite Vermeulen (De Correspondent)",
+      "date": "2027-02-02",
+      "venue": "SPOT Groningen",
+      "city": "Groningen",
+      "city_source": "venue_location",
+      "source_venue": "SPOT Groningen",
+      "schema_types": [
+        "Event"
+      ],
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
+      "verification": "candidate_unverified",
+      "url": "https://www.spotgroningen.nl/programma/maite-vermeulen/",
+      "price": 25.5,
+      "availability_hint": "InStock",
+      "review_required": true
+    },
+    {
       "id": "suggestion-2027-02-13-themagicalmusicofharrypotter",
       "event_kind": "concert",
       "first_seen_at": "2026-11-29T16:55:58.091381+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "The Magical Music of Harry Potter",
       "date": "2027-02-13",
       "venue": "Theater Meppen",
@@ -247,7 +625,7 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/the-magical-music-of-harry-potter/",
       "price": null,
@@ -258,7 +636,7 @@
       "id": "suggestion-2027-02-13-themusicofhanszimmerothers",
       "event_kind": "concert",
       "first_seen_at": "2026-11-29T16:55:58.091381+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
+      "last_seen_at": "2026-12-04T16:56:17.610103+00:00",
       "name": "The Music of Hans Zimmer & Others",
       "date": "2027-02-13",
       "venue": "Theater Meppen",
@@ -268,389 +646,11 @@
       "schema_types": [
         "Event"
       ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
+      "source_checked_at": "2026-12-04T16:55:53.930043+00:00",
       "verification": "candidate_unverified",
       "url": "https://www.meppen-theater.de/termin/the-music-of-hans-zimmer-others/",
       "price": null,
       "availability_hint": null,
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-02-18-superabba",
-      "event_kind": "concert",
-      "first_seen_at": "2026-11-29T16:55:58.091381+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "SUPER ABBA",
-      "date": "2027-02-18",
-      "venue": "Theater Meppen",
-      "city": "Meppen",
-      "city_source": "official_page_schema",
-      "source_venue": "Theater Meppen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.meppen-theater.de/termin/super-abba/",
-      "price": null,
-      "availability_hint": null,
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-02-25-eingeschlossenegesellschaft",
-      "event_kind": "concert",
-      "first_seen_at": "2026-11-29T16:55:58.091381+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Eingeschlossene Gesellschaft",
-      "date": "2027-02-25",
-      "venue": "Theater Meppen",
-      "city": "Meppen",
-      "city_source": "official_page_schema",
-      "source_venue": "Theater Meppen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.meppen-theater.de/termin/eingeschlossene-gesellschaft/",
-      "price": null,
-      "availability_hint": null,
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-02-26-voicepassion",
-      "event_kind": "concert",
-      "first_seen_at": "2026-11-29T16:55:58.091381+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "VOICE PASSION",
-      "date": "2027-02-26",
-      "venue": "Theater Meppen",
-      "city": "Meppen",
-      "city_source": "official_page_schema",
-      "source_venue": "Theater Meppen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.meppen-theater.de/termin/voice-passion/",
-      "price": null,
-      "availability_hint": null,
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-07-joolsholland",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Jools Holland",
-      "date": "2027-03-07",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/jools-holland-2/",
-      "price": 50.5,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-08-clouseau",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Clouseau",
-      "date": "2027-03-08",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/clouseau-3/",
-      "price": 56.5,
-      "availability_hint": "SoldOut",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-08-dox",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "DOX",
-      "date": "2027-03-08",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/dox-4/",
-      "price": 15.0,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-09-cursusklassiekemuziek4",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Cursus Klassieke Muziek 4",
-      "date": "2027-03-09",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/klassieke-muziek-4-de-20e-eeuw/",
-      "price": 115.0,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-09-nachtwacht",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Nachtwacht",
-      "date": "2027-03-09",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/nachtwacht-8/",
-      "price": 39.5,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-10-cursusklassiekemuziek4",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Cursus Klassieke Muziek 4",
-      "date": "2027-03-10",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/klassieke-muziek-4-de-20e-eeuw-2/",
-      "price": 115.0,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-10-kirillgerstein",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Kirill Gerstein",
-      "date": "2027-03-10",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/kirill-gerstein/",
-      "price": 47.75,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-10-nachtwacht",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Nachtwacht",
-      "date": "2027-03-10",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/nachtwacht-5/",
-      "price": 39.5,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-10-ronaldsnijders",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Ronald Snijders",
-      "date": "2027-03-10",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/ronald-snijders-6/",
-      "price": 22.5,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-10-thesurpriseshow",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "The Surpriseshow",
-      "date": "2027-03-10",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/the-surpriseshow/",
-      "price": 19.5,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-11-aupairs",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Au Pairs",
-      "date": "2027-03-11",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/au-pairs/",
-      "price": 29.5,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-11-dutchclassicaltalentmartinstringquartet",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Dutch Classical Talent: Martin String Quartet",
-      "date": "2027-03-11",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/dutch-classical-talent-martin-string-quartet/",
-      "price": 7.5,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-11-noordnederlandsorkest",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Noord Nederlands Orkest",
-      "date": "2027-03-11",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-237/",
-      "price": 44.5,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-11-ourmaninthefield",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Our Man In The Field",
-      "date": "2027-03-11",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/our-man-in-the-field/",
-      "price": 16.0,
-      "availability_hint": "InStock",
-      "review_required": true
-    },
-    {
-      "id": "suggestion-2027-03-12-nachtwacht",
-      "event_kind": "concert",
-      "first_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "last_seen_at": "2026-12-03T10:10:04.604106+00:00",
-      "name": "Nachtwacht",
-      "date": "2027-03-12",
-      "venue": "SPOT Groningen",
-      "city": "Groningen",
-      "city_source": "venue_location",
-      "source_venue": "SPOT Groningen",
-      "schema_types": [
-        "Event"
-      ],
-      "source_checked_at": "2026-12-03T10:09:37.403888+00:00",
-      "verification": "candidate_unverified",
-      "url": "https://www.spotgroningen.nl/programma/nachtwacht-6/",
-      "price": 39.5,
-      "availability_hint": "InStock",
       "review_required": true
     }
   ]
