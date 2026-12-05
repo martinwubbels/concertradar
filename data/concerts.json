@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "events": [
     {
       "id": "early-james-20261116",
@@ -987,6 +987,26 @@
       "link_status": "venue_or_generic"
     },
     {
+      "name": "NILE & Guests: REDSPHERE + INTREPID + ORECUS",
+      "date": "2026-12-11",
+      "venue": "Saxion Stage, Enschede",
+      "city": "Enschede",
+      "genre": "Muziek / nog niet ingedeeld",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Automatisch overgenomen van de officiële concertpagina. Muziekstijl, beoordeling, prijs en beschikbaarheid zelf controleren.",
+      "url": "https://metropool.nl/agenda/nile-guests-redsphere-intrepid-orecus",
+      "link_status": "event_page",
+      "verification": "auto_verified_schema",
+      "availability_hint": null,
+      "source_checked_at": "2026-12-05T17:06:52.537851+00:00",
+      "source_venue": "Metropool",
+      "id": "suggestion-2026-12-11-nileguestsredsphereintrepidorecus"
+    },
+    {
       "id": "the-scratch-dug-20261211",
       "name": "The Scratch + DUG",
       "date": "2026-12-11",
@@ -1002,6 +1022,26 @@
       "url": "https://www.vera-groningen.nl/",
       "verification": "historical_unverified",
       "link_status": "venue_or_generic"
+    },
+    {
+      "name": "Jett Rebel",
+      "date": "2026-12-12",
+      "venue": "Leffe Stage, Enschede",
+      "city": "Enschede",
+      "genre": "Muziek / nog niet ingedeeld",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Automatisch overgenomen van de officiële concertpagina. Muziekstijl, beoordeling, prijs en beschikbaarheid zelf controleren.",
+      "url": "https://metropool.nl/agenda/jett-rebel",
+      "link_status": "event_page",
+      "verification": "auto_verified_schema",
+      "availability_hint": null,
+      "source_checked_at": "2026-12-05T17:06:52.538679+00:00",
+      "source_venue": "Metropool",
+      "id": "suggestion-2026-12-12-jettrebel"
     },
     {
       "id": "luwten-20261212",
