@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T15:21:50.159269+00:00",
+  "generated_at": "2026-12-05T15:56:18.402836+00:00",
   "status": "suggestions_only_manual_confirmation_required",
-  "count": 1,
+  "count": 2,
   "suggestions": [
     {
       "id": "hans-hannemann-20261211",
@@ -11,6 +11,15 @@
       "url": "https://www.drentmeester.nl/events/hanshannemann-janhenkdegroot-songs-stories-1",
       "evidence": "structured_event_name_and_date",
       "title": "Hans Hannemann & Jan Henk de Groot - Songs & Stories"
+    },
+    {
+      "id": "elles-bailey-20270306",
+      "name": "Elles Bailey",
+      "date": "2027-03-06",
+      "current_url": "https://www.spotgroningen.nl/",
+      "url": "https://www.spotgroningen.nl/programma/elles-bailey/",
+      "evidence": "title_and_date_on_official_site",
+      "title": "Elles Bailey Een doorleefde combinatie van blues, soul en americana za 6 mrt"
     }
   ]
 }
