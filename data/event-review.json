@@ -1,86 +1,79 @@
 {
-  "generated_at": "2026-12-05T17:06:52.345559+00:00",
+  "generated_at": "2026-12-06T17:01:10.947657+00:00",
   "description": "Candidates only, not confirmed concerts or ticket status",
   "stats": {
     "checked": 100,
-    "structured_events": 164,
+    "structured_events": 330,
     "needs_review": 48,
     "failed": 2,
     "candidate_venues": 10,
     "selected_by_venue": {
       "SPOT Groningen": 15,
-      "Simplon Groningen": 15,
-      "Hedon Zwolle": 14,
-      "Metropool": 6,
+      "Hedon Zwolle": 15,
+      "Metropool": 5,
       "d'Rentmeester": 1,
       "Podium34": 5,
       "ATLAS Theater": 2,
-      "DNK Assen": 14,
+      "DNK Assen": 15,
       "Alte Weberei Nordhorn": 14,
-      "Theater Meppen": 14
+      "Theater Meppen": 14,
+      "Simplon Groningen": 14
     }
   },
   "cursor_by_venue": {
-    "SPOT Groningen": 9,
-    "Simplon Groningen": 52,
-    "Hedon Zwolle": 8,
+    "SPOT Groningen": 24,
+    "Hedon Zwolle": 23,
     "Metropool": 0,
     "d'Rentmeester": 0,
     "Podium34": 0,
     "ATLAS Theater": 0,
-    "DNK Assen": 5,
-    "Alte Weberei Nordhorn": 25,
-    "Theater Meppen": 10
+    "DNK Assen": 20,
+    "Alte Weberei Nordhorn": 11,
+    "Theater Meppen": 6,
+    "Simplon Groningen": 11
   },
   "results": [
     {
-      "name": "Umi (0,5)",
-      "date": "2027-03-07",
+      "name": "Nederlands Kamerkoor",
+      "date": "2027-03-13",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "Interactieve dans- en muziekervaring voor het allerjongste publiek",
-      "price": 12.5,
+      "description": "Amateurzangers en -koren krijgen les van professionals",
+      "price": 55.0,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/umi-05/",
-      "source_url": "https://www.spotgroningen.nl/programma/umi-05/",
+      "schema_url": "https://www.spotgroningen.nl/programma/nederlands-kamerkoor-16/",
+      "source_url": "https://www.spotgroningen.nl/programma/nederlands-kamerkoor-16/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/politie-warnsveld-2027/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "vr 19.3 Politie Warnsveld Support: WABR | Compromisloze skapunk",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/32978/saga-50th-anniversary",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33132/bezerkus-bingo",
       "source_venue": "Hedon Zwolle",
-      "link_title": "zo 16 mei zo 16 mei SAGA - 50TH ANNIVERSARY THE GENERATIONS TOUR",
+      "link_title": "vr 04 jun. 18:00 BEZERKUS BINGO",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "Gotu Jim Afterparty",
-      "date": "2026-12-05",
-      "venue": "Muziekcaf&#xE9;, Enschede",
-      "city": "Enschede",
+      "name": "Comedy Tunes Comedy Night",
+      "date": "2026-12-09",
+      "venue": "Muziekcaf&#xE9;, Hengelo",
+      "city": "Hengelo",
       "performer": "",
-      "description": "Na het concert van Gotu Jim is de avond nog lang niet voorbij. Op zaterdag 5 december gaat het feest verder in ons Muziekcaf&#xE9; met een gratis afterparty met MAUDIE en TOMMY.MAUDIE, die je kunt kennen van onder meer De Reactie en Freshtival, brengt met een hele lading vrolijke energie een mix van techno, house, trance &#xE9;n eurodance voor iedereen die nog niet naar huis wil. Haar sets zijn gebouwd rondom melodische en euforische momenten die perfect verdergaan op waar het concert van Gotu Jim eindigt.Ook krijgt nieuw dj-talent de kans om zich te laten horen. Via Sonar is een dj geselecteerd die het Muziekcaf&#xE9; deze avond compleet maakt: TOMMY. TOMMY is een dj en producer uit Enschede/Nijmegen die rauwe, groovy en tribale house maakt. Ge&#xEF;nspireerd door de sound van de late jaren &#x2019;90 en vroege 2000&#x2019;s combineert hij nostalgische invloeden met een frisse, experimentele sound.En het beste? Deze vier uur durende afterparty is voor iedereen gratis te bezoeken. Ja, ook voor mensen die geen ticket hebben weten te bemachtigen voor het concert van Gotu Jim.",
+      "description": "Op een Comedy Tunes Comedy Night zie je drie van de beste comedians van Nederland en een MC die de avond aan elkaar praat. De comedians vertellen in hoog tempo de meest absurde en hilarische verhalen. Een groot arsenaal aan comedians speelt in de shows van Comedy Tunes. Van bekende namen tot opkomende talenten. Deze avond bestaat de line-up uit Vincent Geers, Steff Balm, Joran Welling en Arie Koomen.",
       "price": null,
       "currency": null,
       "availability": null,
       "event_type": [
         "TheaterEvent"
       ],
-      "schema_url": "https://metropool.nl/agenda/gotu-jim-afterparty",
-      "source_url": "https://metropool.nl/agenda/gotu-jim-afterparty",
+      "schema_url": "https://metropool.nl/agenda/comedy-tunes-comedy-night-9-dec",
+      "source_url": "https://metropool.nl/agenda/comedy-tunes-comedy-night-9-dec",
       "source_venue": "Metropool",
       "confidence": "review_schema",
       "review_required": true
@@ -118,266 +111,80 @@
       "reason": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Laatbloeier",
-      "date": "2026-11-12",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Bezoek Laatbloeier in De Nieuwe Kolk, het culturele hart van Assen. Ontdek theater, bibliotheek en bioscoop en laat je inspireren.",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/laatbloeier2",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "name": "Laatbloeier",
-      "date": "2026-11-12",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Bezoek Laatbloeier in De Nieuwe Kolk, het culturele hart van Assen. Ontdek theater, bibliotheek en bioscoop en laat je inspireren.",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/laatbloeier2",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "name": "Laatbloeier",
-      "date": "2026-11-13",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Bezoek Laatbloeier in De Nieuwe Kolk, het culturele hart van Assen. Ontdek theater, bibliotheek en bioscoop en laat je inspireren.",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/laatbloeier2",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "source_url": "https://alteweberei.de/produktion/dreigroschenoper-jugendtheater-2/",
-      "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Dreigroschenoper",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "SUPER ABBA",
-      "date": "2027-02-18",
-      "venue": "Theater Meppen",
-      "city": "Meppen",
-      "performer": "Organization",
-      "description": "&lt;p&gt;A tribute to ABBA ABBA ist aktuell, ABBA ist kultig, ABBA ist SUPER! ABBA verbindet  [...]&lt;/p&gt;\\n",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.meppen-theater.de/termin/super-abba/",
-      "source_url": "https://www.meppen-theater.de/termin/super-abba/",
-      "source_venue": "Theater Meppen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "name": "Angélique Kidjo &amp;#038; Metropole Orkest",
-      "date": "2027-03-07",
-      "venue": "SPOT Groningen",
-      "city": "",
-      "performer": "",
-      "description": "Topzangeres en -orkest eren de grote stemmen van het Afrikaanse continent",
-      "price": 40.0,
-      "currency": "EUR",
-      "availability": "InStock",
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.spotgroningen.nl/programma/angelique-kidjo-metropole-orkest/",
-      "source_url": "https://www.spotgroningen.nl/programma/angelique-kidjo-metropole-orkest/",
-      "source_venue": "SPOT Groningen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "source_url": "https://simplon.nl/events/mcscallyfest-2027/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "za 20.3 McScallyfest Minifestival en EP-release vol feestelijke folkpunk",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33059/hedon-academy-werken-als-sessiemuzikant",
-      "source_venue": "Hedon Zwolle",
-      "link_title": "ma 31 mei ma 31 mei HEDON ACADEMY: WERKEN ALS SESSIEMUZIKANT GRATIS TOEGANKELIJK",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "Comedy Tunes Comedy Night",
-      "date": "2026-12-09",
-      "venue": "Muziekcaf&#xE9;, Hengelo",
-      "city": "Hengelo",
-      "performer": "",
-      "description": "Op een Comedy Tunes Comedy Night zie je drie van de beste comedians van Nederland en een MC die de avond aan elkaar praat. De comedians vertellen in hoog tempo de meest absurde en hilarische verhalen. Een groot arsenaal aan comedians speelt in de shows van Comedy Tunes. Van bekende namen tot opkomende talenten. Deze avond bestaat de line-up uit Vincent Geers, Steff Balm, Joran Welling en Arie Koomen.",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": "https://metropool.nl/agenda/comedy-tunes-comedy-night-9-dec",
-      "source_url": "https://metropool.nl/agenda/comedy-tunes-comedy-night-9-dec",
-      "source_venue": "Metropool",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "source_url": "https://podium34.nl/events/marieke-schenk-support-sabine/",
-      "source_venue": "Podium34",
-      "link_title": "Meer over dit evenement",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.atlastheater.nl/voorstellingen/voorstelling/reserveren",
-      "source_venue": "ATLAS Theater",
-      "review_required": true,
-      "reason": "HTTP Error 404: Not Found"
-    },
-    {
-      "name": "Juf Braaksel en het Meesterbrein",
-      "date": "2026-12-06",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Ontdek Juf Braaksel en het Meesterbrein bij De Nieuwe Kolk in Assen. Bekijk de voorstelling en bezoek het culturele hart van de stad.",
-      "price": 10.5,
-      "currency": "EUR",
-      "availability": "InStock",
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/juf-braaksel-en-het-meesterbrein",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "name": "Juf Braaksel en het Meesterbrein",
-      "date": "2026-12-07",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Ontdek Juf Braaksel en het Meesterbrein bij De Nieuwe Kolk in Assen. Bekijk de voorstelling en bezoek het culturele hart van de stad.",
-      "price": 9.25,
-      "currency": "EUR",
-      "availability": "InStock",
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/juf-braaksel-en-het-meesterbrein",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "name": "Juf Braaksel en het Meesterbrein",
+      "name": "Scapino Ballet - La Mer",
       "date": "2026-12-08",
       "venue": "",
       "city": "",
       "performer": "",
-      "description": "Ontdek Juf Braaksel en het Meesterbrein bij De Nieuwe Kolk in Assen. Bekijk de voorstelling en bezoek het culturele hart van de stad.",
-      "price": 9.25,
+      "description": "Scapino Ballet brengt 'La Mer': een visueel rijke dansvoorstelling gebaseerd op Debussy's compositie over de schoonheid en kwetsbaarheid van oceanen.",
+      "price": 18.25,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "TheaterEvent"
       ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/juf-braaksel-en-het-meesterbrein",
+      "source_url": "https://denieuwekolk.nl/theater/agenda/scapino-ballet",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "source_url": "https://alteweberei.de/produktion/dreigroschenoper-jugendtheater/",
+      "source_url": "https://alteweberei.de/produktion/nohocon/",
       "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Dreigroschenoper",
+      "link_title": "NohoCon",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "Eingeschlossene Gesellschaft",
-      "date": "2027-02-25",
+      "name": "Simply Tina",
+      "date": "2027-01-29",
       "venue": "Theater Meppen",
       "city": "Meppen",
       "performer": "Organization",
-      "description": "&lt;p&gt;Komödie von Jan Weiler Regie: Thomas Luft Darstellende: Oliver Mirwaldt, Felix Eitner, Marget Flach, Benjamin  [...]&lt;/p&gt;\\n",
+      "description": "&lt;p&gt;Die Tina Turner Tribute Show! Eine unvergleichliche Hommage an die Königin des Rock \\'n\\' Roll  [...]&lt;/p&gt;\\n",
       "price": null,
       "currency": null,
       "availability": null,
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.meppen-theater.de/termin/eingeschlossene-gesellschaft/",
-      "source_url": "https://www.meppen-theater.de/termin/eingeschlossene-gesellschaft/",
+      "schema_url": "https://www.meppen-theater.de/termin/simply-tina/",
+      "source_url": "https://www.meppen-theater.de/termin/simply-tina/",
       "source_venue": "Theater Meppen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "name": "Jools Holland",
-      "date": "2027-03-07",
+      "source_url": "https://simplon.nl/events/mood-bored-2027/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "vr 28.5 Mood Bored Catchy and raw shoegaze mixed with catchy poppy hooks",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Nachtwacht",
+      "date": "2027-03-13",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "Britse pianist, componist, bandleider en presentator",
-      "price": 50.5,
+      "description": "&quot;Nachtwacht grijpt vol naar je hart&quot; ★★★★★ de Volkskrant",
+      "price": 39.5,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/jools-holland-2/",
-      "source_url": "https://www.spotgroningen.nl/programma/jools-holland-2/",
+      "schema_url": "https://www.spotgroningen.nl/programma/nachtwacht-7/",
+      "source_url": "https://www.spotgroningen.nl/programma/nachtwacht-7/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/karel/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "vr 26.3 Karel Eccentric synthpop producer returns with new sound",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/32901/bettie-serveert",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33142/temperance-dragony",
       "source_venue": "Hedon Zwolle",
-      "link_title": "za 12 jun. za 12 jun. BETTIE SERVEERT ICONISCHE INDIEBAND TERUG IN ZWOLLE",
+      "link_title": "wo 24 mrt. 18:30 TEMPERANCE & DRAGONY",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -401,9 +208,500 @@
       "review_required": true
     },
     {
+      "source_url": "https://podium34.nl/events/marieke-schenk-support-sabine/",
+      "source_venue": "Podium34",
+      "link_title": "Meer over dit evenement",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "source_url": "https://www.atlastheater.nl/voorstellingen/voorstelling/reserveren",
+      "source_venue": "ATLAS Theater",
+      "review_required": true,
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "De Club van Sinterklaas film: Paniek in het Pietendorp",
+      "date": "2026-10-01",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "De Club van Sinterklaas film: Paniek in het Pietendorp - Ontdek deze familiefilm in De Nieuwe Kolk, het culturele hart van Assen.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/de-club-van-sinterklaas-film-paniek-in-het-pietendorp",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "name": "De Club van Sinterklaas film: Paniek in het Pietendorp",
+      "date": "2026-10-03",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "De Club van Sinterklaas film: Paniek in het Pietendorp - Ontdek deze familiefilm in De Nieuwe Kolk, het culturele hart van Assen.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/de-club-van-sinterklaas-film-paniek-in-het-pietendorp",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "name": "De Club van Sinterklaas film: Paniek in het Pietendorp",
+      "date": "2026-10-04",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "De Club van Sinterklaas film: Paniek in het Pietendorp - Ontdek deze familiefilm in De Nieuwe Kolk, het culturele hart van Assen.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/de-club-van-sinterklaas-film-paniek-in-het-pietendorp",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "source_url": "https://alteweberei.de/produktion/jerry-vsan/",
+      "source_venue": "Alte Weberei Nordhorn",
+      "link_title": "Jerry Vsan",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Horszowski Trio",
+      "date": "2027-02-02",
+      "venue": "Theater Meppen",
+      "city": "Meppen",
+      "performer": "Organization",
+      "description": "&lt;p&gt;Violine Jesse Mills Violoncello Ole Akahoshi Klavier Rieko Aizawa Von der New York Times als  [...]&lt;/p&gt;\\n",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.meppen-theater.de/termin/horszowski-trio-2/",
+      "source_url": "https://www.meppen-theater.de/termin/horszowski-trio-2/",
+      "source_venue": "Theater Meppen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://simplon.nl/events/maartje-kaya/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "wo 9.6 Maartje + Kaya Krachtige en kleurrijke Nederpop",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Nederlands Kamerkoor",
+      "date": "2027-03-13",
+      "venue": "SPOT Groningen",
+      "city": "",
+      "performer": "",
+      "description": "Nederlands beste koor verkent de dunne lijn tussen gekte en genialiteit",
+      "price": 38.5,
+      "currency": "EUR",
+      "availability": "InStock",
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.spotgroningen.nl/programma/nederlands-kamerkoor-14/",
+      "source_url": "https://www.spotgroningen.nl/programma/nederlands-kamerkoor-14/",
+      "source_venue": "SPOT Groningen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33139/davina-michelle",
+      "source_venue": "Hedon Zwolle",
+      "link_title": "wo 24 mrt. 19:00 DAVINA MICHELLE",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "L&#xE9;zard",
+      "date": "2026-12-11",
+      "venue": "Jack Daniel&#x27;s Stage, Hengelo",
+      "city": "Hengelo",
+      "performer": "",
+      "description": "Wat krijg je als je post-punk, disco, glamrock, new wave en electroclash in een blender gooit? L&#xE9;zard. De Belgische band omarmt de verwarring waar hun thuisland om bekendstaat en vertaalt die naar een explosieve liveshow die balanceert tussen theater en totale ontregeling. Hun muziek voelt als een kapotte spiegelbol: schitterend, vervormd en onmogelijk om van weg te kijken.Met hun debuutalbum Que Se Passe t-il bouwen ze een wereld waarin gebroken harten, nachtvlinders en dromers samenkomen. Tracks als Nothing At All legden de basis voor hun reputatie als livesensatie, met optredens op festivals als Pukkelpop, Best Kept Secret en Eurosonic. Verwacht geen strakke lijnen, maar een band die alle regels loslaat en ter plekke iets nieuws uitvindt. Onlangs maakte de band via Instagram bekend dat Myrthe zich voortaan op haar eigen projecten gaat richten en L&#xE9;zard als viertal verdergaat.Op het podium knettert de chemie alle kanten op, met gruizige gitaren, dwarse synths en een ritmesectie die je de dansvloer op jaagt. L&#xE9;zard is niet bezig om de wereld te repareren. Ze vullen &#x2018;m liever met energie, absurdisme en onweerstaanbare disco-punk.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": "https://metropool.nl/agenda/lezard",
+      "source_url": "https://metropool.nl/agenda/lezard",
+      "source_venue": "Metropool",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
       "source_url": "https://podium34.nl/events/70-80-90s-party/",
       "source_venue": "Podium34",
       "link_title": "Meer over dit evenement",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Het Zwanenmeer - Ballet van de Staatsopera van Stara Zagora",
+      "date": "2026-12-26",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Het Zwanenmeer - het meesterwerk van Tsjaikovski. Een klassiek-romantisch ballet over liefde en toverkracht door de Staatsopera van Stara Zagora.",
+      "price": 27.25,
+      "currency": "EUR",
+      "availability": "InStock",
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/theater/agenda/het-zwanenmeer",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "source_url": "https://alteweberei.de/produktion/mirja-boes/",
+      "source_venue": "Alte Weberei Nordhorn",
+      "link_title": "Mirja Boes",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "The Magical Music of Harry Potter",
+      "date": "2027-02-13",
+      "venue": "Theater Meppen",
+      "city": "Meppen",
+      "performer": "Organization",
+      "description": "&lt;p&gt;Live in Concert Die Harry-Potter-Filme zählen zu den erfolgreichsten Produktionen der Kinogeschichte. Nun kommt die  [...]&lt;/p&gt;\\n",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.meppen-theater.de/termin/the-magical-music-of-harry-potter/",
+      "source_url": "https://www.meppen-theater.de/termin/the-magical-music-of-harry-potter/",
+      "source_venue": "Theater Meppen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://simplon.nl/events/extince-dns/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "vr 1.10 50 jaar Simplon Extince & DJ DNS Spraakwater Forever",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Nederlandse Bachvereniging",
+      "date": "2027-03-14",
+      "venue": "SPOT Groningen",
+      "city": "",
+      "performer": "",
+      "description": "Een van de indrukwekkendste verhalen ooit, verteld met ontroerende muziek en zang",
+      "price": 68.5,
+      "currency": "EUR",
+      "availability": "InStock",
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.spotgroningen.nl/programma/nederlandse-bachvereniging-20/",
+      "source_url": "https://www.spotgroningen.nl/programma/nederlandse-bachvereniging-20/",
+      "source_venue": "SPOT Groningen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33131/ogene",
+      "source_venue": "Hedon Zwolle",
+      "link_title": "vr 26 mrt. 19:30 OGENE",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Maite Hontel&#xE9;",
+      "date": "2026-12-12",
+      "venue": "Saxion Stage, Enschede",
+      "city": "Enschede",
+      "performer": "",
+      "description": "De internationaal gelauwerde trompettist Maite Hontel&#xE9; komt op zaterdag 12 december naar Enschede met haar gloednieuwe project LA NOVIA. En dat belooft allesbehalve een standaard concert te worden.Na bijna tien jaar in Colombia, waar ze vijf albums opnam en samenwerkte met legendes als Rub&#xE9;n Blades en Oscar D&#x2019;Le&#xF3;n, slaat Hontel&#xE9; een nieuwe muzikale weg in. Met LA NOVIA brengt ze een frisse mix van eigentijdse Latin en de directe, songgerichte kracht van pop. Haar kenmerkende sound, podiumervaring en internationale netwerk komen samen in een band met een eigen, onderscheidende live-identiteit.Een sleutelrol binnen het project is weggelegd voor bassist Adinda Meertins &#x2013; co-bandleider, componist en creatieve motor achter het geluid van LA NOVIA. Samen met Hontel&#xE9; en pianist Francisco Rodriguez schreef zij een groot deel van het nieuwe repertoire. Meertins verdiende haar sporen internationaal, onder meer met Monsieur Perin&#xE9;, waarmee ze een Latin GRAMMY won.Het nieuwe album werd afgerond in New York met top-producer Fab Dupont, bekend van zijn werk met Bad Bunny, Snarky Puppy en Shakira. Live staat er een internationale topband op het podium, ",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": "https://metropool.nl/agenda/maite-hontele",
+      "source_url": "https://metropool.nl/agenda/maite-hontele",
+      "source_venue": "Metropool",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://podium34.nl/events/eurosonic-preview-3/",
+      "source_venue": "Podium34",
+      "link_title": "Meer over dit evenement",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Sherlock Holmes - Mark Rietman, Ferdi Stofmeel e.a.",
+      "date": "2027-01-28",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Sherlock Holmes met Mark Rietman en Ferdi Stofmeel in De Nieuwe Kolk. Beleef dit klassieke theateravontuur in het culturele hart van Assen. Mark Rietman, Ferdi Stofmeel, Fockeline Ouwerkerk / Peggy Vrijens (delen de rol), Myrthe Burger, Finn Poncin, Lois Senger, Marthe Ledegang, Benjamin Jas, Jasper Verheugd, Toneel, Moordmysterie, Producent Rick Engelkes",
+      "price": 24.75,
+      "currency": "EUR",
+      "availability": "InStock",
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/theater/agenda/sherlock-holmes",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "name": "Sherlock Holmes - Mark Rietman, Ferdi Stofmeel e.a.",
+      "date": "2027-01-29",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Sherlock Holmes met Mark Rietman en Ferdi Stofmeel in De Nieuwe Kolk. Beleef dit klassieke theateravontuur in het culturele hart van Assen. Mark Rietman, Ferdi Stofmeel, Fockeline Ouwerkerk / Peggy Vrijens (delen de rol), Myrthe Burger, Finn Poncin, Lois Senger, Marthe Ledegang, Benjamin Jas, Jasper Verheugd, Toneel, Moordmysterie, Producent Rick Engelkes",
+      "price": 24.75,
+      "currency": "EUR",
+      "availability": "InStock",
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/theater/agenda/sherlock-holmes",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "source_url": "https://alteweberei.de/produktion/jahresabschlusskonzert/",
+      "source_venue": "Alte Weberei Nordhorn",
+      "link_title": "Jahresabschlusskonzert",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "The Music of Hans Zimmer &#038; Others",
+      "date": "2027-02-13",
+      "venue": "Theater Meppen",
+      "city": "Meppen",
+      "performer": "Organization",
+      "description": "&lt;p&gt;A CELEBRATION OF FILM MUSIC Mit Fanfaren ins Filmmusik-Konzert: die großartigen symphonischen Klangwelten von Hans  [...]&lt;/p&gt;\\n",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.meppen-theater.de/termin/the-music-of-hans-zimmer-others/",
+      "source_url": "https://www.meppen-theater.de/termin/the-music-of-hans-zimmer-others/",
+      "source_venue": "Theater Meppen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://simplon.nl/events/ciao-lucifer-2026/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "do 10.12 Ciao Lucifer Support: Rover Enslow || Reality-escaping, uplifting indiepop",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Het Goede Doel",
+      "date": "2027-03-14",
+      "venue": "SPOT Groningen",
+      "city": "",
+      "performer": "",
+      "description": "Ze zijn terug!",
+      "price": 35.0,
+      "currency": "EUR",
+      "availability": "SoldOut",
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.spotgroningen.nl/programma/het-goede-doel/",
+      "source_url": "https://www.spotgroningen.nl/programma/het-goede-doel/",
+      "source_venue": "SPOT Groningen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33137/de-etalage-rootsfolk",
+      "source_venue": "Hedon Zwolle",
+      "link_title": "wo 16 dec. 19:30 DE ETALAGE ROOTS/FOLK",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Tjolk! Everything 80&#x27;s",
+      "date": "2026-12-12",
+      "venue": "Bud Stage, Hengelo",
+      "city": "Hengelo",
+      "performer": "",
+      "description": "Bij Tjolk! Everything 80&#x27;s kun je op zaterdag 12 december in twee zalen dansen op alles uit de eighties. In de grote zaal ligt de nadruk op de grote hits uit het decennium: van Wham! tot Whitney en van Culture Club tot Madonna.&amp;nbsp;&amp;nbsp;Verwacht in de kleine zaal veel alternatief en new wave, maar niet uitsluitend, want later op de avond hoor je ook verdwaalde hits, one-hit-wonders en andere ouderwets lekkere singles: New Order, Simple Minds, Siouxsie en The Cure, maar ook Faith No More, Mano Negra en Pixies zitten in de platenkoffer. Kijk ook niet vreemd op als je een dikke hit voorbij hoort komen of een hiphop- of houseklassieker, want Rick en Rutger zijn allesvreters. Party like it&#x27;s 1999, maar dan op alles uit de 80&#x2019;s!",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": "https://metropool.nl/agenda/tjolk-everything-80s",
+      "source_url": "https://metropool.nl/agenda/tjolk-everything-80s",
+      "source_venue": "Metropool",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://podium34.nl/mec-category/concert/",
+      "source_venue": "Podium34",
+      "link_title": "Concert",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Meet the Parents: Focker In-Law",
+      "date": "2026-11-21",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Ontdek Meet the Parents: Focker In-Law bij De Nieuwe Kolk in Assen. Bekijk de informatie en plan je bezoek aan het culturele hart van Assen.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/meet-the-parents-focker-in-law",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "name": "Meet the Parents: Focker In-Law",
+      "date": "2026-11-22",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Ontdek Meet the Parents: Focker In-Law bij De Nieuwe Kolk in Assen. Bekijk de informatie en plan je bezoek aan het culturele hart van Assen.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/meet-the-parents-focker-in-law",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "name": "Meet the Parents: Focker In-Law",
+      "date": "2026-11-26",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Ontdek Meet the Parents: Focker In-Law bij De Nieuwe Kolk in Assen. Bekijk de informatie en plan je bezoek aan het culturele hart van Assen.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/meet-the-parents-focker-in-law",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "source_url": "https://alteweberei.de/produktion/lets-swing-for-xmas-2026/",
+      "source_venue": "Alte Weberei Nordhorn",
+      "link_title": "Let´s Swing for Xmas 2026",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "SUPER ABBA",
+      "date": "2027-02-18",
+      "venue": "Theater Meppen",
+      "city": "Meppen",
+      "performer": "Organization",
+      "description": "&lt;p&gt;A tribute to ABBA ABBA ist aktuell, ABBA ist kultig, ABBA ist SUPER! ABBA verbindet  [...]&lt;/p&gt;\\n",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.meppen-theater.de/termin/super-abba/",
+      "source_url": "https://www.meppen-theater.de/termin/super-abba/",
+      "source_venue": "Theater Meppen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://simplon.nl/events/a-d-k-plastic-psyche/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "do 10.12 Simplon UP A.D.K + Plastic Psyche Alternative hiphop",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "The Haunted Youth",
+      "date": "2027-03-15",
+      "venue": "SPOT Groningen",
+      "city": "",
+      "performer": "",
+      "description": "Emo synthbeladen indierock",
+      "price": 35.0,
+      "currency": "EUR",
+      "availability": "SoldOut",
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.spotgroningen.nl/programma/the-haunted-youth/",
+      "source_url": "https://www.spotgroningen.nl/programma/the-haunted-youth/",
+      "source_venue": "SPOT Groningen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33129/18-years-of-deep-chris-liebing-3-hour-set",
+      "source_venue": "Hedon Zwolle",
+      "link_title": "za 27 feb. 21:00 18 YEARS OF DEEP: CHRIS LIEBING 3 HOUR SET",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -465,9 +763,125 @@
       "review_required": true
     },
     {
-      "source_url": "https://alteweberei.de/produktion/warm-hearts/",
+      "source_url": "https://alteweberei.de/produktion/eine-magische-elfenmission/",
       "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Warm Hearts",
+      "link_title": "Eine magische Elfenmission",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Eingeschlossene Gesellschaft",
+      "date": "2027-02-25",
+      "venue": "Theater Meppen",
+      "city": "Meppen",
+      "performer": "Organization",
+      "description": "&lt;p&gt;Komödie von Jan Weiler Regie: Thomas Luft Darstellende: Oliver Mirwaldt, Felix Eitner, Marget Flach, Benjamin  [...]&lt;/p&gt;\\n",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.meppen-theater.de/termin/eingeschlossene-gesellschaft/",
+      "source_url": "https://www.meppen-theater.de/termin/eingeschlossene-gesellschaft/",
+      "source_venue": "Theater Meppen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://simplon.nl/events/stippenlift-2026/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "vr 11.12 10 jaar Kerst met Stippenlift Dé remedie tegen je winterdepressie",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Micha Wertheim",
+      "date": "2027-03-15",
+      "venue": "SPOT Groningen",
+      "city": "",
+      "performer": "",
+      "description": "Micha Wertheim maakt, te laat, eindelijk een voorstelling speciaal voor iedereen",
+      "price": 25.5,
+      "currency": "EUR",
+      "availability": "SoldOut",
+      "event_type": [
+        "Event"
+      ],
+      "schema_url": "https://www.spotgroningen.nl/programma/micha-wertheim-15/",
+      "source_url": "https://www.spotgroningen.nl/programma/micha-wertheim-15/",
+      "source_venue": "SPOT Groningen",
+      "confidence": "review_schema",
+      "review_required": true
+    },
+    {
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33127/bee-gees-by-maincourse",
+      "source_venue": "Hedon Zwolle",
+      "link_title": "do 23 sep. 18:30 BEE GEES BY MAINCOURSE",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Ebenezer: A Christmas Carol",
+      "date": "2026-11-12",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Beleef Ebenezer: A Christmas Carol in De Nieuwe Kolk in Assen. Laat je meeslepen door het beroemde kerstverhaal in het culturele hart van Assen.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/ebenezer-a-christmas-carol",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "name": "Ebenezer: A Christmas Carol",
+      "date": "2026-11-12",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Beleef Ebenezer: A Christmas Carol in De Nieuwe Kolk in Assen. Laat je meeslepen door het beroemde kerstverhaal in het culturele hart van Assen.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/ebenezer-a-christmas-carol",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "name": "Ebenezer: A Christmas Carol",
+      "date": "2026-11-13",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Beleef Ebenezer: A Christmas Carol in De Nieuwe Kolk in Assen. Laat je meeslepen door het beroemde kerstverhaal in het culturele hart van Assen.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/ebenezer-a-christmas-carol",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "source_url": "https://alteweberei.de/produktion/veteranen-in-der-weberei/",
+      "source_venue": "Alte Weberei Nordhorn",
+      "link_title": "Veteranen in der Weberei",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -491,125 +905,99 @@
       "review_required": true
     },
     {
-      "name": "DOX",
-      "date": "2027-03-08",
+      "source_url": "https://simplon.nl/events/hit-the-north-december-2026/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "za 12.12 Hit the North Presents Benjamin Tijmen // Bruno Storm // Twan Mulder",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Alvin Youngblood Hart",
+      "date": "2027-03-15",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "Een rauwe, humoristische en zintuiglijke zoektocht naar identiteit en vrijheid",
-      "price": 15.0,
+      "description": "GRAMMY-winnende countryblues-gitarist",
+      "price": 23.5,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/dox-4/",
-      "source_url": "https://www.spotgroningen.nl/programma/dox-4/",
+      "schema_url": "https://www.spotgroningen.nl/programma/alvin-youngblood-hart/",
+      "source_url": "https://www.spotgroningen.nl/programma/alvin-youngblood-hart/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/chest/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "za 27.3 Chest. Electrified noise rock",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/32998/tangarine-ijsselconcert-vroeg",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33128/4am",
       "source_venue": "Hedon Zwolle",
-      "link_title": "ma 21 jun. ma 21 jun. TANGARINE IJSSELCONCERT VROEG Uitverkocht UNIEKE SHOW AAN DE OEVERS VAN DE IJSSEL Uitverkocht",
+      "link_title": "za 16 jan. 22:00 4AM.",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "L&#xE9;zard",
-      "date": "2026-12-11",
-      "venue": "Jack Daniel&#x27;s Stage, Hengelo",
-      "city": "Hengelo",
+      "name": "Wen Er Maar Aan",
+      "date": "2026-10-08",
+      "venue": "",
+      "city": "",
       "performer": "",
-      "description": "Wat krijg je als je post-punk, disco, glamrock, new wave en electroclash in een blender gooit? L&#xE9;zard. De Belgische band omarmt de verwarring waar hun thuisland om bekendstaat en vertaalt die naar een explosieve liveshow die balanceert tussen theater en totale ontregeling. Hun muziek voelt als een kapotte spiegelbol: schitterend, vervormd en onmogelijk om van weg te kijken.Met hun debuutalbum Que Se Passe t-il bouwen ze een wereld waarin gebroken harten, nachtvlinders en dromers samenkomen. Tracks als Nothing At All legden de basis voor hun reputatie als livesensatie, met optredens op festivals als Pukkelpop, Best Kept Secret en Eurosonic. Verwacht geen strakke lijnen, maar een band die alle regels loslaat en ter plekke iets nieuws uitvindt. Onlangs maakte de band via Instagram bekend dat Myrthe zich voortaan op haar eigen projecten gaat richten en L&#xE9;zard als viertal verdergaat.Op het podium knettert de chemie alle kanten op, met gruizige gitaren, dwarse synths en een ritmesectie die je de dansvloer op jaagt. L&#xE9;zard is niet bezig om de wereld te repareren. Ze vullen &#x2018;m liever met energie, absurdisme en onweerstaanbare disco-punk.",
+      "description": "Wen Er Maar Aan in De Nieuwe Kolk: Theater, bibliotheek en bioscoop. Het culturele hart van Assen waar je jezelf ontdekt.",
       "price": null,
       "currency": null,
       "availability": null,
       "event_type": [
         "TheaterEvent"
       ],
-      "schema_url": "https://metropool.nl/agenda/lezard",
-      "source_url": "https://metropool.nl/agenda/lezard",
-      "source_venue": "Metropool",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "source_url": "https://podium34.nl/events/eurosonic-preview-3/",
-      "source_venue": "Podium34",
-      "link_title": "Meer over dit evenement",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "All of a Sudden - Filmliga",
-      "date": "2026-12-07",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "",
-      "price": 13.0,
-      "currency": "EUR",
-      "availability": "InStock",
-      "event_type": [
-        "TheaterEvent"
-      ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/all-of-a-sudden",
+      "source_url": "https://denieuwekolk.nl/bios/agenda/wen-er-maar-aan",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "name": "All of a Sudden - Filmliga",
-      "date": "2026-12-08",
+      "name": "Wen Er Maar Aan",
+      "date": "2026-10-09",
       "venue": "",
       "city": "",
       "performer": "",
-      "description": "",
-      "price": 13.0,
-      "currency": "EUR",
-      "availability": "InStock",
+      "description": "Wen Er Maar Aan in De Nieuwe Kolk: Theater, bibliotheek en bioscoop. Het culturele hart van Assen waar je jezelf ontdekt.",
+      "price": null,
+      "currency": null,
+      "availability": null,
       "event_type": [
         "TheaterEvent"
       ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/all-of-a-sudden",
+      "source_url": "https://denieuwekolk.nl/bios/agenda/wen-er-maar-aan",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "name": "All of a Sudden - Filmliga",
-      "date": "2026-12-12",
+      "name": "Wen Er Maar Aan",
+      "date": "2026-10-09",
       "venue": "",
       "city": "",
       "performer": "",
-      "description": "",
-      "price": 13.5,
-      "currency": "EUR",
-      "availability": "InStock",
+      "description": "Wen Er Maar Aan in De Nieuwe Kolk: Theater, bibliotheek en bioscoop. Het culturele hart van Assen waar je jezelf ontdekt.",
+      "price": null,
+      "currency": null,
+      "availability": null,
       "event_type": [
         "TheaterEvent"
       ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/all-of-a-sudden",
+      "source_url": "https://denieuwekolk.nl/bios/agenda/wen-er-maar-aan",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "source_url": "https://alteweberei.de/produktion/grafschafter-metalfest/",
+      "source_url": "https://alteweberei.de/produktion/stadtaffen/",
       "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Grafschafter Metalfest",
+      "link_title": "Stadtaffen",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -633,87 +1021,99 @@
       "review_required": true
     },
     {
-      "name": "Clouseau",
-      "date": "2027-03-08",
+      "source_url": "https://simplon.nl/events/stay-away-from-dante/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "wo 16.12 stay away from dante! Een wereld vol verhalen, genres en verrassingen",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Daan van der Hoeven",
+      "date": "2027-03-16",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "Al meer dan veertig jaar een vaste waarde in de Nederlandstalige popmuziek",
-      "price": 56.5,
+      "description": "Weergaloze improvisaties en interacties met het publiek",
+      "price": 25.5,
       "currency": "EUR",
-      "availability": "SoldOut",
+      "availability": "InStock",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/clouseau-3/",
-      "source_url": "https://www.spotgroningen.nl/programma/clouseau-3/",
+      "schema_url": "https://www.spotgroningen.nl/programma/daan-van-der-hoeven-2/",
+      "source_url": "https://www.spotgroningen.nl/programma/daan-van-der-hoeven-2/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/trinity-in-technoland/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "za 27.3 Trinity in Technoland 1997-2027",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/32999/tangarine-ijsselconcert-laat",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33126/the-bruceband-plays-best-of-springsteen-the-e-street-band",
       "source_venue": "Hedon Zwolle",
-      "link_title": "ma 21 jun. TANGARINE IJSSELCONCERT LAAT Uitverkocht UNIEKE SHOW AAN DE OEVERS VAN DE IJSSEL Uitverkocht",
+      "link_title": "vr 24 sep. 18:30 THE BRUCEBAND PLAYS BEST OF SPRINGSTEEN & THE E-STREET BAND",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "NILE &amp; Guests: REDSPHERE &#x2B; INTREPID &#x2B; ORECUS",
-      "date": "2026-12-11",
-      "venue": "Saxion Stage, Enschede",
-      "city": "Enschede",
+      "name": "Violent Night 2 (16 jr.)",
+      "date": "2026-12-03",
+      "venue": "",
+      "city": "",
       "performer": "",
-      "description": "Maak je klaar voor een avond waarop deathmetal alle ruimte krijgt om te ontsporen. Op vrijdag 11 december komt NILE naar Enschede voor een nietsontziende trip langs duistere Egyptische mythologie. Met REDSPHERE (Frankrijk), ORECUS (Zweden) en INTREPID (Estland) gezelschap staat er en internationale line-up klaar die geen genade kent.NILE behoort al sinds 1993 tot de invloedrijkste namen binnen de extreme metal. Met hun unieke mix van technische deathmetal en Egyptische mythologie hebben ze een geheel eigen plek in het genre veroverd. Tijdens deze show spelen ze nummers van hun meest recente album The Underworld Awaits Us All &#xE9;n een stevige selectie klassiekers uit hun indrukwekkende discografie. Ook staan enkele fanfavorieten op de setlist die al jaren niet meer live zijn gespeeld.Het Franse REDSPHERE combineert brute deathmetal met groove, emotie en een flinke dosis maatschappijkritiek. Ge&#xEF;nspireerd door een dystopische wereld waarin de thema&#x2019;s uit Orwell en Huxley steeds dichter bij de werkelijkheid komen, klinkt hun muziek als een waarschuwing: word wakker en ontsnap aan de neerwaartse spiraal.Het Zweedse Orecus brengt moderne deathmetal met een ouderwetse dosis",
+      "description": "Ontdek Violent Night 2 (16 jr.) bij De Nieuwe Kolk in Assen. Bekijk deze film op het grote doek en plan je bioscoopbezoek.",
       "price": null,
       "currency": null,
       "availability": null,
       "event_type": [
         "TheaterEvent"
       ],
-      "schema_url": "https://metropool.nl/agenda/nile-guests-redsphere-intrepid-orecus",
-      "source_url": "https://metropool.nl/agenda/nile-guests-redsphere-intrepid-orecus",
-      "source_venue": "Metropool",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "source_url": "https://podium34.nl/mec-category/concert/",
-      "source_venue": "Podium34",
-      "link_title": "Concert",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "Asterix: Het Koninkrijk van Nubië",
-      "date": "2026-12-09",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Asterix: Het Koninkrijk van Nubië - Beleef het avontuur in De Nieuwe Kolk. Kaarten online beschikbaar. Magie, humor en spektakel voor het hele gezin.",
-      "price": 9.25,
-      "currency": "EUR",
-      "availability": "InStock",
-      "event_type": [
-        "TheaterEvent"
-      ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/asterix-het-koninkrijk-van-nubie",
+      "source_url": "https://denieuwekolk.nl/bios/agenda/violent-night-2",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "source_url": "https://alteweberei.de/produktion/niklas-siepen-2/",
+      "name": "Violent Night 2 (16 jr.)",
+      "date": "2026-12-04",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Ontdek Violent Night 2 (16 jr.) bij De Nieuwe Kolk in Assen. Bekijk deze film op het grote doek en plan je bioscoopbezoek.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/violent-night-2",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "name": "Violent Night 2 (16 jr.)",
+      "date": "2026-12-05",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Ontdek Violent Night 2 (16 jr.) bij De Nieuwe Kolk in Assen. Bekijk deze film op het grote doek en plan je bioscoopbezoek.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/violent-night-2",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "source_url": "https://alteweberei.de/produktion/the-fantastic-blues-brothers/",
       "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Niklas Siepen",
+      "link_title": "The Fantastic Blues Brothers",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -737,64 +1137,45 @@
       "review_required": true
     },
     {
-      "name": "Nachtwacht",
-      "date": "2027-03-09",
+      "source_url": "https://simplon.nl/events/tim-akkerman-the-ivy-league-2026/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "vr 18.12 Tim Akkerman & The Ivy League Support: NÆL | Intimate singer-songwriter pop",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "The Clarks",
+      "date": "2027-03-17",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "&quot;Nachtwacht grijpt vol naar je hart&quot; ★★★★★ de Volkskrant",
-      "price": 39.5,
+      "description": "Eerbetoon aan Golden Earring",
+      "price": 35.0,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/nachtwacht-8/",
-      "source_url": "https://www.spotgroningen.nl/programma/nachtwacht-8/",
+      "schema_url": "https://www.spotgroningen.nl/programma/the-clarks-ft-rinus-gerritsen-cesar-zuiderwijk/",
+      "source_url": "https://www.spotgroningen.nl/programma/the-clarks-ft-rinus-gerritsen-cesar-zuiderwijk/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/fiep/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "vr 2.4 FIEP Aanstekelijke, energieke indierock",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33049/new-purple-celebration-the-music-of-prince",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33124/stones-sessions",
       "source_venue": "Hedon Zwolle",
-      "link_title": "vr 1 okt. vr 1 okt. NEW PURPLE CELEBRATION - THE MUSIC OF PRINCE",
+      "link_title": "do 22 apr. 18:30 STONES SESSIONS",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "Jett Rebel",
-      "date": "2026-12-12",
-      "venue": "Leffe Stage, Enschede",
-      "city": "Enschede",
-      "performer": "",
-      "description": "Jett Rebel is niet zomaar een artiest, maar een fenomeen. Hij is een zanger, songwriter en multi-instrumentalist in &#xE9;&#xE9;n die elk podium verandert in een collectieve uitbarsting. Waar anderen leunen op backingtapes, kiest Rebel voor &#xE9;cht spel, pure emotie en een onweerstaanbare mix van funk, soul en rauwe rock-&#x2019;n-roll.Een Jett Rebel-show voelt als een ritueel: een plek waar je loslaat, viert en verbindt. Het publiek wordt onderdeel van een broeierige, pulserende gemeenschap die ieder moment kan omslaan en alles meesleurt. Je voelt het meteen: hier gebeurt iets dat je niet kunt namaken.Na een periode van soul-searching weet Rebel het zeker: zijn waarheid ligt op het podium. En daar hoort hij. Met een nieuwe band om zich heen speelt hij alsof elke noot zijn laatste is: gevaarlijk, intiem, groots en onvoorspelbaar. En met nieuwe muziek op komst is Rebel meer dan terug.",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": "https://metropool.nl/agenda/jett-rebel",
-      "source_url": "https://metropool.nl/agenda/jett-rebel",
-      "source_venue": "Metropool",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "name": "Girls Night: Juf Braaksel en het Meesterbrein - Girls Night (inloop vanaf 18:15)",
-      "date": "2026-12-11",
+      "name": "Laatbloeier",
+      "date": "2026-11-12",
       "venue": "",
       "city": "",
       "performer": "",
-      "description": "Bezoek Girls Night: Juf Braaksel en het Meesterbrein bij De Nieuwe Kolk in Assen. Geniet samen van een vrolijke filmavond vol humor en avontuur.",
+      "description": "Bezoek Laatbloeier in De Nieuwe Kolk, het culturele hart van Assen. Ontdek theater, bibliotheek en bioscoop en laat je inspireren.",
       "price": null,
       "currency": null,
       "availability": null,
@@ -802,15 +1183,53 @@
         "TheaterEvent"
       ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/girls-night-juf-braaksel-en-het-meesterbrein",
+      "source_url": "https://denieuwekolk.nl/bios/agenda/laatbloeier2",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "source_url": "https://alteweberei.de/produktion/sekt-and-the-city/",
+      "name": "Laatbloeier",
+      "date": "2026-11-12",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Bezoek Laatbloeier in De Nieuwe Kolk, het culturele hart van Assen. Ontdek theater, bibliotheek en bioscoop en laat je inspireren.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/laatbloeier2",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "name": "Laatbloeier",
+      "date": "2026-11-13",
+      "venue": "",
+      "city": "",
+      "performer": "",
+      "description": "Bezoek Laatbloeier in De Nieuwe Kolk, het culturele hart van Assen. Ontdek theater, bibliotheek en bioscoop en laat je inspireren.",
+      "price": null,
+      "currency": null,
+      "availability": null,
+      "event_type": [
+        "TheaterEvent"
+      ],
+      "schema_url": null,
+      "source_url": "https://denieuwekolk.nl/bios/agenda/laatbloeier2",
+      "source_venue": "DNK Assen",
+      "confidence": "incomplete",
+      "review_required": true
+    },
+    {
+      "source_url": "https://alteweberei.de/produktion/nordhorner-nacht-der-champions/",
       "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Sekt and the City",
+      "link_title": "Nordhorner Nacht der Champions",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -834,61 +1253,61 @@
       "review_required": true
     },
     {
-      "name": "Noord Nederlands Orkest",
-      "date": "2027-02-03",
+      "source_url": "https://simplon.nl/events/beste-van-groningse-bodem-2026/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "za 19.12 Beste van Groningse Bodem 3voor12 Groningen presenteert Vanity Box // Praatstoel // Sabine // Bruno Storm // DJ Floris",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Introdans",
+      "date": "2027-03-17",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "Een onvergetelijk en monumentaal pianoconcert ",
-      "price": 52.5,
+      "description": "Introdans eert het kunstenaarschap van meesterchoreograaf Jirí Kylián",
+      "price": 29.5,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-247/",
-      "source_url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-247/",
+      "schema_url": "https://www.spotgroningen.nl/programma/introdans-8/",
+      "source_url": "https://www.spotgroningen.nl/programma/introdans-8/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/plonki/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "vr 9.4 plonki Immersive and dreamy indie rock",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/32817/tankstation-festival-2026",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33125/90s-now",
       "source_venue": "Hedon Zwolle",
-      "link_title": "",
+      "link_title": "za 13 feb. 20:00 90'S NOW",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "Dune: Part One - Dune Night",
-      "date": "2026-12-12",
+      "name": "Inleiding Scapino Ballet - La Mer",
+      "date": "2026-12-08",
       "venue": "",
       "city": "",
       "performer": "",
-      "description": "Beleef Dune: Part One tijdens de marathon bij De Nieuwe Kolk in Assen. Geniet van film in het culturele hart van de stad.",
-      "price": 11.5,
+      "description": "Verdiep je voorafgaand aan La Mer van Scapino Ballet in het verhaal en de achtergrond tijdens de inleiding. Stel ook je vragen.",
+      "price": 5.0,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "TheaterEvent"
       ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/dune-part-one",
+      "source_url": "https://denieuwekolk.nl/theater/agenda/inleiding-scapino-ballet",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "source_url": "https://alteweberei.de/produktion/kleidertauschparty-11/",
+      "source_url": "https://alteweberei.de/produktion/nightwash/",
       "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Kleidertauschparty #11",
+      "link_title": "NightWash",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -912,99 +1331,61 @@
       "review_required": true
     },
     {
-      "name": "Erik Bosgraaf &amp;#038; Cordevento",
-      "date": "2027-02-04",
+      "source_url": "https://simplon.nl/events/eva-van-manen-2027/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "vr 8.1 Eva van Manen Support: Luka | Een poëtische adempauze",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Oscar Smit",
+      "date": "2027-03-17",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "17e-eeuwse muziek uit de Spaanse gebieden door drie internationale topmusici",
-      "price": 34.75,
+      "description": "Oscar fileert op geestige wijze de overspannen woningmarkt",
+      "price": 15.0,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/erik-bosgraaf-cordevento/",
-      "source_url": "https://www.spotgroningen.nl/programma/erik-bosgraaf-cordevento/",
+      "schema_url": "https://www.spotgroningen.nl/programma/oscar-smit/",
+      "source_url": "https://www.spotgroningen.nl/programma/oscar-smit/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/sven-cilliers-2027/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "za 10.4 Sven Cilliers Intimate singer-songwriter pop",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33140/80s-verantwoord",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33123/maquina",
       "source_venue": "Hedon Zwolle",
-      "link_title": "za 03 apr. 18:00 80'S VERANTWOORD",
+      "link_title": "vr 05 feb. 19:30 MAQUINA.",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "André Rieu's 2026 Christmas Concert: Let It Snow - Music",
-      "date": "2026-12-12",
+      "name": "Huub Stapel - Mannen komen van Mars, vrouwen van Venus",
+      "date": "2026-12-09",
       "venue": "",
       "city": "",
       "performer": "",
-      "description": "",
-      "price": null,
-      "currency": null,
-      "availability": null,
+      "description": "Huub Stapel speelt 'Mannen komen van Mars, vrouwen van Venus' - een hilarische kijk op relaties. Een avondje lachen in De Nieuwe Kolk.",
+      "price": 17.5,
+      "currency": "EUR",
+      "availability": "InStock",
       "event_type": [
         "TheaterEvent"
       ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/andre-rieus-2026-christmas-concert-let-it-snow",
+      "source_url": "https://denieuwekolk.nl/theater/agenda/huub-stapel",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "name": "André Rieu's 2026 Christmas Concert: Let It Snow - Music",
-      "date": "2026-12-13",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/andre-rieus-2026-christmas-concert-let-it-snow",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "name": "André Rieu's 2026 Christmas Concert: Let It Snow - Music",
-      "date": "2026-12-13",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/andre-rieus-2026-christmas-concert-let-it-snow",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "source_url": "https://alteweberei.de/produktion/geheimer-act/",
+      "source_url": "https://alteweberei.de/produktion/sven-bensmann/",
       "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Hi! Spencer",
+      "link_title": "Sven Bensmann",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -1028,61 +1409,61 @@
       "review_required": true
     },
     {
-      "name": "Remko Vrijdag",
-      "date": "2027-02-04",
+      "source_url": "https://simplon.nl/events/metal-battle-voorronde-2027/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "vr 8.1 Metal Battle Voorronde 2027",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Pokey Lafarge",
+      "date": "2027-03-18",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "Een onvoorspelbare avond vol absurde wendingen",
-      "price": 27.5,
+      "description": "Authentieke en tijdloze mix van blues, jazz, rock-’n-roll, country en soul",
+      "price": 30.5,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/remko-vrijdag-2/",
-      "source_url": "https://www.spotgroningen.nl/programma/remko-vrijdag-2/",
+      "schema_url": "https://www.spotgroningen.nl/programma/pokey-lafarge-5/",
+      "source_url": "https://www.spotgroningen.nl/programma/pokey-lafarge-5/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/ao/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "za 10.4 ÃO Mesmerising mix of Portuguese artpop and alternative Latin",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33160/bluesz-more",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33122/lois-lane",
       "source_venue": "Hedon Zwolle",
-      "link_title": "zo 07 nov. 13:30 BLUESZ & MORE",
+      "link_title": "vr 26 feb. 19:30 LOÏS LANE",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "Dune: Part Two - Dune Night",
+      "name": "David Linszen - Striptease Van De Dood",
       "date": "2026-12-12",
       "venue": "",
       "city": "",
       "performer": "",
-      "description": "Beleef Dune: Part Two tijdens Dune Night bij De Nieuwe Kolk in Assen. Geniet van het epische sciencefictionavontuur op het grote doek.",
-      "price": 11.5,
+      "description": "David Linszen - Striptease Van De Dood: muzikale comedyshow. Puntje-van-je-stoelcomedy met eigenheid. Een avondvullend debuut vol entertainment.",
+      "price": 22.0,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "TheaterEvent"
       ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/dune-part-two",
+      "source_url": "https://denieuwekolk.nl/theater/agenda/david-linszen",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "source_url": "https://alteweberei.de/produktion/tanzfieber/",
+      "source_url": "https://alteweberei.de/produktion/dizzy-disco/",
       "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Tanzfieber",
+      "link_title": "Dizzy Disco",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -1106,61 +1487,61 @@
       "review_required": true
     },
     {
-      "name": "Alex Ploeg",
-      "date": "2027-02-04",
+      "source_url": "https://simplon.nl/events/no-barrier-januari-2027/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "za 9.1 NO BARRIER Pop Goes Punk (DJ-ONLY)",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Yentl &amp;#038; De Boer",
+      "date": "2026-12-06",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "Vlijmscherpe grappen, persoonlijke verhalen en meeslepende gitaarliedjes",
-      "price": 15.0,
+      "description": "Winnaars Poelifinario Kleinkunst",
+      "price": 29.5,
       "currency": "EUR",
       "availability": "SoldOut",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/alex-ploeg-10/",
-      "source_url": "https://www.spotgroningen.nl/programma/alex-ploeg-10/",
+      "schema_url": "https://www.spotgroningen.nl/programma/yentl-de-boer-3/",
+      "source_url": "https://www.spotgroningen.nl/programma/yentl-de-boer-3/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/alexander-moto-vinyl-release-2027/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "vr 16.4 Alexander Moto Introspectieve Fries- en Nederlandstalige hiphop",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33133/kensington",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33046/jan-van-duikeren-marcel-veenendaal-theater-de-spiegel",
       "source_venue": "Hedon Zwolle",
-      "link_title": "vr 14 mei 18:30 KENSINGTON",
+      "link_title": "ma 7 dec. ma 7 dec. JAN VAN DUIKEREN & MARCEL VEENENDAAL (THEATER DE SPIEGEL) DEAR SON TOUR",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "We zijn toch familie - Paul de Leeuw, Annick Boer, Martijn Kardol e.a.",
-      "date": "2026-12-12",
+      "name": "Muziekkamer Assen | Nikola Meeuwsen - Magiër op het podium!",
+      "date": "2026-12-13",
       "venue": "",
       "city": "",
       "performer": "",
-      "description": "We zijn toch familie - Paul de Leeuw, Annick Boer, Martijn Kardol e.a. in De Nieuwe Kolk Assen.",
-      "price": 20.75,
+      "description": "Muziekkamer Assen met Nikola Meeuwsen. Magiër op het podium! Beleef een unieke muziekervaring in De Nieuwe Kolk, het culturele hart van Assen.",
+      "price": 28.0,
       "currency": "EUR",
       "availability": "InStock",
       "event_type": [
         "TheaterEvent"
       ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/theater/agenda/we-zijn-toch-familie",
+      "source_url": "https://denieuwekolk.nl/theater/agenda/muziekkamer-assen-nikola-meeuwsen",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
     },
     {
-      "source_url": "https://alteweberei.de/produktion/retro-vinyl-disco/",
+      "source_url": "https://alteweberei.de/produktion/dreigroschenoper-jugendtheater-3/",
       "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Retro-Vinyl-Disco",
+      "link_title": "Dreigroschenoper",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
@@ -1184,45 +1565,45 @@
       "review_required": true
     },
     {
-      "name": "The Tallest Man on Earth",
-      "date": "2027-02-05",
+      "source_url": "https://simplon.nl/events/alice-olsthoorn/",
+      "source_venue": "Simplon Groningen",
+      "link_title": "za 9.1 Alice Olsthoorn Aanstekelijke hyperpop meets club muziek",
+      "review_required": true,
+      "reason": "no_music_event_schema"
+    },
+    {
+      "name": "Kingfishr",
+      "date": "2026-12-06",
       "venue": "SPOT Groningen",
       "city": "",
       "performer": "",
-      "description": "Zweedse folk muzikant komt met nieuw album",
+      "description": "Meeslepende folkrock met Ierse roots",
       "price": 40.0,
       "currency": "EUR",
-      "availability": "InStock",
+      "availability": "SoldOut",
       "event_type": [
         "Event"
       ],
-      "schema_url": "https://www.spotgroningen.nl/programma/the-tallest-man-on-earth-2/",
-      "source_url": "https://www.spotgroningen.nl/programma/the-tallest-man-on-earth-2/",
+      "schema_url": "https://www.spotgroningen.nl/programma/kingfishr-3/",
+      "source_url": "https://www.spotgroningen.nl/programma/kingfishr-3/",
       "source_venue": "SPOT Groningen",
       "confidence": "review_schema",
       "review_required": true
     },
     {
-      "source_url": "https://simplon.nl/events/garth/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "za 17.4 Garth. An Afrofuturist journey through rock, soul and R&B",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33161/daisies-the-party",
+      "source_url": "https://www.hedon-zwolle.nl/voorstelling/32994/razorlight",
       "source_venue": "Hedon Zwolle",
-      "link_title": "vr 26 feb. 21:00 DAISIES (THE PARTY)",
+      "link_title": "di 8 dec. di 8 dec. RAZORLIGHT America 20th Anniversary Tour",
       "review_required": true,
       "reason": "no_music_event_schema"
     },
     {
-      "name": "L'Amour Et Les Forêts - Orange the World",
-      "date": "2026-12-09",
+      "name": "Inleiding NITE - Oersoep",
+      "date": "2026-12-15",
       "venue": "",
       "city": "",
       "performer": "",
-      "description": "Bekijk L'Amour Et Les Forêts bij De Nieuwe Kolk tijdens Orange the World. Een aangrijpend verhaal over liefde, controle en geweld.",
+      "description": "De Nieuwe Kolk Assen biedt theater, bibliotheek en bioscoop. Laat je inspireren en ontmoet elkaar in het culturele hart van Assen.",
       "price": 5.0,
       "currency": "EUR",
       "availability": "InStock",
@@ -1230,372 +1611,10 @@
         "TheaterEvent"
       ],
       "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/lamour-et-les-forets",
+      "source_url": "https://denieuwekolk.nl/theater/agenda/inleiding-nite",
       "source_venue": "DNK Assen",
       "confidence": "incomplete",
       "review_required": true
-    },
-    {
-      "source_url": "https://alteweberei.de/produktion/kinderkonzert-mit-randale/",
-      "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Kinderkonzert mit Randale",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "Das Phantom der Oper",
-      "date": "2027-01-14",
-      "venue": "Theater Meppen",
-      "city": "Meppen",
-      "performer": "Organization",
-      "description": "&lt;p&gt;Die Originalproduktion von Sasson/Sautter - nach dem Roman von Gaston Leroux mit internationaler Starbesetzung! Ein  [...]&lt;/p&gt;\\n",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.meppen-theater.de/termin/das-phantom-der-oper-2/",
-      "source_url": "https://www.meppen-theater.de/termin/das-phantom-der-oper-2/",
-      "source_venue": "Theater Meppen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "name": "Noord Nederlands Orkest en Nikola Meeuwsen",
-      "date": "2027-02-05",
-      "venue": "SPOT Groningen",
-      "city": "",
-      "performer": "",
-      "description": "Een onvergetelijk en monumentaal pianoconcert ",
-      "price": 44.5,
-      "currency": "EUR",
-      "availability": "InStock",
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-225/",
-      "source_url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-225/",
-      "source_venue": "SPOT Groningen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "source_url": "https://simplon.nl/events/volviers/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "za 24.4 Volviers Schunnig rapduo",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33154/morpheus",
-      "source_venue": "Hedon Zwolle",
-      "link_title": "vr 19 mrt. 19:30 MORPHEUS",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "Liefdesbrieven - Anne Wil Blankers en Hans Croiset",
-      "date": "2026-12-13",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Liefdesbrieven: Anne Wil Blankers en Hans Croiset spelen Gurney's klassieker over een hartstochtelijke briefwisseling die een halve eeuw bestrijkt. Twee theatergrootmeesters.",
-      "price": 34.5,
-      "currency": "EUR",
-      "availability": "InStock",
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/theater/agenda/liefdesbrieven",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "source_url": "https://alteweberei.de/produktion/dr-pop/",
-      "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Dr. Pop",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "Heimsuchung",
-      "date": "2027-01-15",
-      "venue": "Theater Meppen",
-      "city": "Meppen",
-      "performer": "Organization",
-      "description": "&lt;p&gt;Multimedia-Performance nach dem Roman von Jenny Erpenbeck Inszenierung: Daniel Schüßler &amp; Hanna Held Darstellende: Ensemble  [...]&lt;/p&gt;\\n",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.meppen-theater.de/termin/heimsuchung/",
-      "source_url": "https://www.meppen-theater.de/termin/heimsuchung/",
-      "source_venue": "Theater Meppen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "name": "Ruud Smulders",
-      "date": "2027-02-06",
-      "venue": "SPOT Groningen",
-      "city": "",
-      "performer": "",
-      "description": "Winnaar Poelifinario in de categorie Entertainment",
-      "price": 22.5,
-      "currency": "EUR",
-      "availability": "InStock",
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.spotgroningen.nl/programma/ruud-smulders/",
-      "source_url": "https://www.spotgroningen.nl/programma/ruud-smulders/",
-      "source_venue": "SPOT Groningen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "source_url": "https://simplon.nl/events/blackbird-2027/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "za 24.4 Blackbird Melodious vintage pop",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33147/gimme-gimme-gimme-abba-tribute",
-      "source_venue": "Hedon Zwolle",
-      "link_title": "vr 21 mei 18:30 GIMME! GIMME! GIMME! ABBA TRIBUTE",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-18",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Bekijk The Hunger Games: Sunrise on the Reaping bij De Nieuwe Kolk, het culturele hart van Assen. Ontdek de film en beleef een spannend bioscoopbezoek.",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/the-hunger-games-sunrise-on-the-reaping",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "name": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-19",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Bekijk The Hunger Games: Sunrise on the Reaping bij De Nieuwe Kolk, het culturele hart van Assen. Ontdek de film en beleef een spannend bioscoopbezoek.",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/the-hunger-games-sunrise-on-the-reaping",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "name": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-19",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Bekijk The Hunger Games: Sunrise on the Reaping bij De Nieuwe Kolk, het culturele hart van Assen. Ontdek de film en beleef een spannend bioscoopbezoek.",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/the-hunger-games-sunrise-on-the-reaping",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "source_url": "https://alteweberei.de/produktion/nordhorner-deathfest-2027/",
-      "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Nordhorner Deathfest 2027",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "Jesus liebt mich",
-      "date": "2027-01-17",
-      "venue": "Theater Meppen",
-      "city": "Meppen",
-      "performer": "Organization",
-      "description": "&lt;p&gt;Eine wahrhaft göttliche Komödie Regie: Jochen Sautter Darstellende: Marget Flach, Gabriele Graf, Wowo Habdank, Lesley  [...]&lt;/p&gt;\\n",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.meppen-theater.de/termin/jesus-liebt-mich/",
-      "source_url": "https://www.meppen-theater.de/termin/jesus-liebt-mich/",
-      "source_venue": "Theater Meppen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "name": "Erwin Nyhoff &amp;#038; The Prodigal Sons",
-      "date": "2027-02-06",
-      "venue": "SPOT Groningen",
-      "city": "",
-      "performer": "",
-      "description": " Bluesy Southern Rock met klassiekers van de band aangevuld met solowerk",
-      "price": 35.0,
-      "currency": "EUR",
-      "availability": "InStock",
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.spotgroningen.nl/programma/erwin-nyhoff-the-prodigal-sons/",
-      "source_url": "https://www.spotgroningen.nl/programma/erwin-nyhoff-the-prodigal-sons/",
-      "source_venue": "SPOT Groningen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "source_url": "https://simplon.nl/events/woody-grooves-bakbeest/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "do 29.4 Simplon UP Woody Grooves + Bakbeest Dansbaar en humoristisch",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "source_url": "https://www.hedon-zwolle.nl/voorstelling/33132/bezerkus-bingo",
-      "source_venue": "Hedon Zwolle",
-      "link_title": "vr 04 jun. 18:00 BEZERKUS BINGO",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "Disney's Hexed NL",
-      "date": "2026-11-25",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Disney's Hexed NL - Beleef het sprookje in De Nieuwe Kolk. Theater, bioscoop en cultuur in het hart van Assen. Boek nu je tickets online!",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/disneys-hexed-nl",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "name": "Disney's Hexed NL",
-      "date": "2026-11-26",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Disney's Hexed NL - Beleef het sprookje in De Nieuwe Kolk. Theater, bioscoop en cultuur in het hart van Assen. Boek nu je tickets online!",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/disneys-hexed-nl",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "name": "Disney's Hexed NL",
-      "date": "2026-11-27",
-      "venue": "",
-      "city": "",
-      "performer": "",
-      "description": "Disney's Hexed NL - Beleef het sprookje in De Nieuwe Kolk. Theater, bioscoop en cultuur in het hart van Assen. Boek nu je tickets online!",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "TheaterEvent"
-      ],
-      "schema_url": null,
-      "source_url": "https://denieuwekolk.nl/bios/agenda/disneys-hexed-nl",
-      "source_venue": "DNK Assen",
-      "confidence": "incomplete",
-      "review_required": true
-    },
-    {
-      "source_url": "https://alteweberei.de/produktion/simon-staeblein/",
-      "source_venue": "Alte Weberei Nordhorn",
-      "link_title": "Simon Stäblein",
-      "review_required": true,
-      "reason": "no_music_event_schema"
-    },
-    {
-      "name": "Classic vs. Pop",
-      "date": "2027-01-23",
-      "venue": "Theater Meppen",
-      "city": "Meppen",
-      "performer": "Organization",
-      "description": "&lt;p&gt;Das Erfolgsevent geht für Euch in die neunte Runde! Schnappt Euch Eure Freunde und erlebt  [...]&lt;/p&gt;\\n",
-      "price": null,
-      "currency": null,
-      "availability": null,
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.meppen-theater.de/termin/classic-vs-pop-6/",
-      "source_url": "https://www.meppen-theater.de/termin/classic-vs-pop-6/",
-      "source_venue": "Theater Meppen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "name": "FEUERENGEL- A Tribute To Rammstein",
-      "date": "2027-02-06",
-      "venue": "SPOT Groningen",
-      "city": "",
-      "performer": "",
-      "description": "Een vurige tributeband",
-      "price": 39.0,
-      "currency": "EUR",
-      "availability": "SoldOut",
-      "event_type": [
-        "Event"
-      ],
-      "schema_url": "https://www.spotgroningen.nl/programma/feuerengel/",
-      "source_url": "https://www.spotgroningen.nl/programma/feuerengel/",
-      "source_venue": "SPOT Groningen",
-      "confidence": "review_schema",
-      "review_required": true
-    },
-    {
-      "source_url": "https://simplon.nl/events/josua-peter-2027/",
-      "source_venue": "Simplon Groningen",
-      "link_title": "vr 30.4 Josua Peter Dynamic indie folk and pop",
-      "review_required": true,
-      "reason": "no_music_event_schema"
     }
   ]
 }
