@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:57:22.625138+00:00",
+  "generated_at": "2026-12-07T20:12:09.494672+00:00",
   "status": "suggestions_only_manual_confirmation_required",
   "count": 3,
   "suggestions": [
@@ -18,8 +18,8 @@
       "date": "2027-03-15",
       "current_url": "https://www.spotgroningen.nl/",
       "url": "https://www.spotgroningen.nl/programma/alvin-youngblood-hart/",
-      "evidence": "title_and_date_on_official_site",
-      "title": "Alvin Youngblood Hart GRAMMY-winnende countryblues-gitarist ma 15 mrt"
+      "evidence": "structured_event_name_and_date",
+      "title": "Alvin Youngblood Hart"
     },
     {
       "id": "pokey-lafarge-20270318",
@@ -27,8 +27,8 @@
       "date": "2027-03-18",
       "current_url": "https://www.spotgroningen.nl/",
       "url": "https://www.spotgroningen.nl/programma/pokey-lafarge-5/",
-      "evidence": "title_and_date_on_official_site",
-      "title": "Pokey Lafarge Authentieke en tijdloze mix van blues, jazz, rock-’n-roll, country en soul do 18 mrt"
+      "evidence": "structured_event_name_and_date",
+      "title": "Pokey Lafarge"
     }
   ]
 }
