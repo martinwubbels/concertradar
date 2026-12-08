@@ -949,7 +949,8 @@
       "link_status": "event_page",
       "link_source": "Official venue page",
       "source_checked_at": "2026-12-08",
-      "source_venue": "Hedon Zwolle"
+      "source_venue": "Hedon Zwolle",
+      "verification": "manual_verified"
     },
     {
       "id": "geel-ran-over-rotzorg-20261210",
