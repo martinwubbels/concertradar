@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T21:46:26.555838+00:00",
+  "generated_at": "2026-12-08T20:18:48.955140+00:00",
   "description": "Only strict official music event matches auto-added; all others remain separate.",
-  "checked_records": 112,
+  "checked_records": 116,
   "approved": 0,
   "skipped": {
     "missing_name_venue_or_city": 16,
-    "unconfirmed_schema": 77,
+    "unconfirmed_schema": 81,
     "nonmusic_keyword": 2,
     "not_approved_specific_event_url": 15,
     "event_slug_name_mismatch": 1,
