@@ -4,6 +4,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from datetime import date
 from unittest.mock import patch
 
 import discover_venues as discover
@@ -88,6 +89,29 @@ class SourceCoverageTests(unittest.TestCase):
                 self.assertEqual(two["stats"]["selected_by_venue"], {"A": 1, "B": 1})
         finally:
             extract.INPUT, extract.CATALOG, extract.OUT, extract.MAX_PAGES = old
+
+
+    def test_hedon_html_fallback_without_schema(self):
+        page = extract.Metadata()
+        page.feed("""<h1>RAZORLIGHT</h1><p>America 20th Anniversary Tour</p>
+        <dl><dt>Datum</dt><dd>di 8 dec.</dd><dt>Prijs</dt><dd>€ 50,50</dd>
+        <dt>Locatie</dt><dd>Hedon - Grote Zaal</dd></dl>
+        <p>Britse indie-rockband speelt het album integraal.</p>
+        <h2>Meer als RAZORLIGHT</h2><p>Datum wo 9 dec.</p>""")
+        url = "https://www.hedon-zwolle.nl/voorstelling/32994/razorlight"
+        event = extract.hedon_html_event(page, url, date(2026, 12, 1))
+        self.assertIsNotNone(event)
+        self.assertEqual(event["name"], "Razorlight")
+        self.assertEqual(event["date"], "2026-12-08")
+        self.assertEqual(event["city"], "Zwolle")
+        self.assertEqual(event["price"], 50.5)
+        self.assertEqual(event["confidence"], "review_html")
+        self.assertTrue(event["date_year_inferred"])
+        self.assertIsNone(event["availability"])
+        self.assertEqual(event["event_type"], [])
+        self.assertIsNone(extract.hedon_html_event(page, url.replace("razorlight", "other-band"), date(2026, 12, 1)))
+        self.assertIsNone(extract.hedon_html_event(page, url.replace("www.hedon-zwolle.nl", "example.org"), date(2026, 12, 1)))
+        self.assertIsNone(extract.hedon_html_event(page, url, date(2026, 12, 9)))
 
     def test_verified_official_agendas_and_venue_patterns(self):
         sites = dict(discover.VENUES)
