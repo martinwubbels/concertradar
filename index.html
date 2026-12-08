@@ -312,6 +312,7 @@ let venueLocations={};
 let discoveryEvents=[];
 let discoveriesUpdated='';
 let discoverySourceHealth={generated_at:'',venues:{},summary:{}};
+let discoveryAudit=null;
 let officialPhotos={};
 let lastCatalogUpdate='';
 let catalogError='';
@@ -356,6 +357,16 @@ async function loadPublishedData(){
     initializeNotices();
     render();
     startPhotoFetch();
+    // Optional reports must never make the main catalog fail.
+    Promise.allSettled(['event-review.json','promotion-report.json'].map(async name=>{
+      const response=await fetch('./data/'+name,{cache:'no-store'});
+      if(!response.ok)throw Error('HTTP '+response.status);
+      return response.json();
+    })).then(([review,promotion])=>{
+      discoveryAudit={review:review.status==='fulfilled'?review.value:null,
+        promotion:promotion.status==='fulfilled'?promotion.value:null};
+      render();
+    });
   }catch(e){catalogError='De centrale concertlijst is tijdelijk niet bereikbaar.';render();console.warn('Centrale concertlijst niet bereikbaar, ingebouwde lijst blijft beschikbaar.',e)}
 }
 const PHOTO_KEY='concertradar-photo-cache-v1';
@@ -1453,6 +1464,34 @@ function candidateProposalUrl(e){
  return 'https://github.com/martinwubbels/concertradar/issues/new?title='+
     encodeURIComponent(title)+'&body='+encodeURIComponent(body);
 }
+function radarAuditMarkup(){
+ const audit=typeof discoveryAudit==='undefined'?null:discoveryAudit;
+ if(!audit)return '<p class="muted">Detailcontrole van ontdekkingen nog niet geladen.</p>';
+ if(!audit.review)return '<p class="muted">Detailcontrole niet beschikbaar. Geen bewijs van volledige dekking.</p>';
+ const report=audit.review, stats=report.stats||{};
+ const canonical=url=>{
+   try{const u=new URL(url);return u.protocol==='https:'?u.hostname.replace(/^www\./,'').toLowerCase()+u.pathname.replace(/\/$/,'').toLowerCase():'';}catch{return ''}
+ };
+ const covered=new Set([...all(),...discoveryEvents].map(e=>canonical(e.url)).filter(Boolean));
+ const pending=new Map();
+ for(const row of report.results||[]){
+   const key=canonical(row.source_url);
+   if(!key||covered.has(key)||!row.reason)continue;
+   if(!pending.has(key))pending.set(key,row);
+ }
+ const rows=[...pending.values()];
+ const stamp=String(report.generated_at||'');
+ const age=stamp?Math.floor((Date.now()-Date.parse(stamp))/86400000):NaN;
+ const skipped=audit.promotion?.skipped||{};
+ return '<details class="source-coverage"><summary>Controle op gemiste concerten: '+rows.length+' onopgeloste bronlinks</summary>'+
+ '<p>Laatste detailscan: '+h(stamp.slice(0,16).replace('T',' ')||'onbekend')+' UTC'+
+ (Number.isFinite(age)&&age>2?' · broncontrole verouderd':'')+
+ '. '+Number(stats.checked||0)+' pagina’s gecontroleerd; '+Number(stats.failed||0)+' leesfouten. Een onopgeloste link is nog geen bevestigd concert.</p>'+
+ (audit.promotion?'<p>'+Number(audit.promotion.approved||0)+' automatisch opgenomen; '+Object.values(skipped).reduce((a,b)=>a+Number(b||0),0)+' geweigerde records. Redenen: '+h(Object.entries(skipped).map(([k,v])=>k+' ('+v+')').join(', '))+'</p>':'<p>Opnamerapport niet beschikbaar.</p>')+
+ '<p>Deze links staan nog niet in de masterlijst of ontdekkingen. Controleer de officiële pagina; een fout betekent niet dat het concert is geannuleerd.</p>'+
+ '<div class="source-venues">'+rows.map(row=>'<div class="source-venue"><strong>'+h(row.link_title||row.name||row.source_venue||'Onbekend optreden')+'</strong><span>'+h(row.source_venue||'')+' · '+h(row.reason||'')+'</span><a href="'+h(row.source_url)+'" target="_blank" rel="noopener noreferrer">Controleer bron</a></div>').join('')+'</div>'+
+ '<p>Onafhankelijke webzoekacties en de wekelijkse audit zijn ingericht in de ChatGPT-taak. Dit rapport toont alleen de GitHub-podiumscan en is geen volledige twaalfmaandengarantie.</p></details>';
+}
 function sourceCoverageMarkup(){
  const data=discoverySourceHealth||{};
  const entries=Object.entries(data.venues||{});
@@ -1572,7 +1611,7 @@ function newMarkup(){
     '<option value="rejected"'+(state.newDecision==='rejected'?' selected':'')+'>Afgewezen</option></select></label>'+
    '<label>Sortering <select id="newOrder"><option value="found"'+(state.newOrder==='found'?' selected':'')+'>Recent opgenomen eerst</option>'+
     '<option value="event"'+(state.newOrder==='event'?' selected':'')+'>Concertdatum eerst</option></select></label></div></section>'+
-  sourceCoverageMarkup()+reviewQueueIntro()+
+  sourceCoverageMarkup()+radarAuditMarkup()+reviewQueueIntro()+
   (showConcerts?'<section class="new-overview-section"><h3>Nieuwe concertvondsten ('+concerts.length+')</h3>'+
    '<div class="new-events">'+(concerts.map(newEntryMarkup).join('')||
     '<p class="empty">Geen nieuwe concertvondsten in deze selectie. Bekijk ook de masterlijst.</p>')+'</div></section>':'')+
@@ -1663,7 +1702,7 @@ function noticeCandidates(){
  const alerts=(sourceChecks.alerts||[]).filter(a=>a&&a.id&&isBooked(all().find(e=>e.id===a.id)||{id:a.id})&&!seen.has('alert:'+a.id+':'+a.kind+':'+a.fingerprint)&&!dismissed.has('alert:'+a.id+':'+a.kind+':'+a.fingerprint));
  return [
  ...alerts.map(a=>({id:'alert:'+a.id+':'+a.kind+':'+a.fingerprint,title:a.name||'Wijziging',text:'Gecontroleerde broninformatie kan afwijken: '+a.message,url:a.url||'',kind:'alert'})),
- ...newEvents.sort((a,b)=>tasteResult(b).score-tasteResult(a).score).slice(0,15).map(e=>({id:noticeKey(e),title:e.name,text:e.date+' · '+e.venue+' · smaak '+tasteResult(e).score.toFixed(1)+(e.verification==='candidate_unverified'?' · kandidaat, bron controleren':''),url:concertLink(e),kind:'concert'}))
+ ...newEvents.sort((a,b)=>tasteResult(b).score-tasteResult(a).score).slice(0,15).map(e=>({id:noticeKey(e),title:e.name,text:(tasteResult(e).score>=9?'TOPMATCH · ':'')+e.date+' · '+e.venue+' · smaak '+tasteResult(e).score.toFixed(1)+(e.verification==='candidate_unverified'?' · kandidaat, bron controleren':''),url:concertLink(e),kind:'concert'}))
  ].slice(0,20);
 }
 function initializeNotices(){
@@ -1680,7 +1719,7 @@ function dismissNotice(id){
 function noticeMarkup(){
  const notices=noticeCandidates();
  return '<section class="dash-panel"><h3>Nieuwe signalen <span class="notification-count">'+notices.length+'</span></h3>'+
- '<p class="muted">Eenmalige meldingen, alleen bij nieuwe sterke matches of relevante bronwijzigingen van geboekte concerten. Geen pushberichten.</p>'+
+ '<p class="muted">Eenmalige signalen bij nieuwe sterke matches of bronwijzigingen van geboekte concerten. Vanaf 9,0 herkenbaar als TOPMATCH. Dit zijn appmeldingen; de aparte ChatGPT-taak controleert viermaal per dag.</p>'+
  (notices.length?notices.map(n=>'<article class="notice-item"><div><strong>'+h(n.title)+'</strong><div class="muted">'+h(n.text)+'</div></div><div class="toolbar"><a class="btn" href="'+h(n.url||'#')+'" target="_blank" rel="noopener noreferrer">Controleer</a><button class="btn" type="button" data-dismiss-notice="'+h(n.id)+'">Gelezen</button></div></article>').join(''):'<p class="muted">Geen nieuwe meldingen.</p>')+'</section>';
 }
 function travelSettings(){
