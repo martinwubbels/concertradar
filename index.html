@@ -1437,11 +1437,11 @@ function newEntrySource(item){
 const MASTER_REVIEW_WORKFLOW='https://github.com/martinwubbels/concertradar/actions/workflows/review-candidate.yml';
 function candidateEvidence(e){
  const types=Array.isArray(e.schema_types)?e.schema_types:[];
- const kind=types.includes('MusicEvent')?'MusicEvent-gegevens':types.includes('Festival')?'Festivalschema':
+ const kind=e.source_method==='official_html'?'Officiële webpagina zonder evenementenschema':types.includes('MusicEvent')?'MusicEvent-gegevens':types.includes('Festival')?'Festivalschema':
   types.includes('TheaterEvent')?'Algemeen theaterschema':'Algemeen evenementenschema';
  const check=e.source_checked_at?String(e.source_checked_at).slice(0,10):'datum niet beschikbaar';
  const city=e.city_source==='venue_location'?'Plaats afgeleid van de bekende podiumlocatie':'';
- return kind+' · bron gelezen '+check+(city?' · '+city:'')+' · optreden nog niet inhoudelijk bevestigd';
+ return kind+' · bron gelezen '+check+(city?' · '+city:'')+(e.date_year_inferred?' · jaartal afgeleid, controleren':'')+' · optreden nog niet inhoudelijk bevestigd';
 }
 function candidateProposalUrl(e){
  if(!/^suggestion-\d{4}-\d{2}-\d{2}-[a-z0-9-]{2,80}$/.test(e.id||''))return MASTER_REVIEW_WORKFLOW;
@@ -1650,11 +1650,20 @@ function noticeCandidates(){
  const opts=notifySettings();
  if(!opts.initialized)return [];
  const seen=new Set(opts.seen||[]),dismissed=new Set(opts.dismissed||[]);
- const newEvents=all().filter(e=>e.date>=today&&e.verification==='auto_verified_schema'&&(tasteResult(e).score>=8||tasteManualEffect(e).matched.some(w=>w.kind==='artiest'&&w.weight>0))&&statusOf(e)===''&& !seen.has(noticeKey(e))&&!dismissed.has(noticeKey(e)));
+ const byIdentity=new Map();
+ for(const e of [...all(),...discoveryEvents]){
+   if(!e||!e.id||e.date<today||statusOf(e)!==''||e.availability_hint==='SoldOut'||e.priority==='UITVERKOCHT')continue;
+   if(!['auto_verified_schema','manual_verified','candidate_unverified'].includes(e.verification))continue;
+   if(!(tasteResult(e).score>=8||tasteManualEffect(e).matched.some(w=>w.kind==='artiest'&&w.weight>0)))continue;
+   if(seen.has(noticeKey(e))||dismissed.has(noticeKey(e)))continue;
+   const key=suggestionIdentity(e);
+   if(!byIdentity.has(key))byIdentity.set(key,e);
+ }
+ const newEvents=[...byIdentity.values()];
  const alerts=(sourceChecks.alerts||[]).filter(a=>a&&a.id&&isBooked(all().find(e=>e.id===a.id)||{id:a.id})&&!seen.has('alert:'+a.id+':'+a.kind+':'+a.fingerprint)&&!dismissed.has('alert:'+a.id+':'+a.kind+':'+a.fingerprint));
  return [
  ...alerts.map(a=>({id:'alert:'+a.id+':'+a.kind+':'+a.fingerprint,title:a.name||'Wijziging',text:'Gecontroleerde broninformatie kan afwijken: '+a.message,url:a.url||'',kind:'alert'})),
- ...newEvents.sort((a,b)=>tasteResult(b).score-tasteResult(a).score).slice(0,15).map(e=>({id:noticeKey(e),title:e.name,text:e.date+' · '+e.venue+' · smaak '+tasteResult(e).score.toFixed(1),url:concertLink(e),kind:'concert'}))
+ ...newEvents.sort((a,b)=>tasteResult(b).score-tasteResult(a).score).slice(0,15).map(e=>({id:noticeKey(e),title:e.name,text:e.date+' · '+e.venue+' · smaak '+tasteResult(e).score.toFixed(1)+(e.verification==='candidate_unverified'?' · kandidaat, bron controleren':''),url:concertLink(e),kind:'concert'}))
  ].slice(0,20);
 }
 function initializeNotices(){
