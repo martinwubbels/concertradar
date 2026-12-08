@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-08",
   "events": [
     {
       "id": "early-james-20261116",
@@ -931,6 +931,25 @@
       "source_checked_at": "2026-12-03T10:09:37.676656+00:00",
       "source_venue": "Metropool",
       "id": "suggestion-2026-12-08-davidellefsonbasswarrior"
+    },
+    {
+      "id": "razorlight-20261208",
+      "name": "Razorlight",
+      "date": "2026-12-08",
+      "venue": "Hedon · Grote Zaal",
+      "city": "Zwolle",
+      "genre": "Indie / rock",
+      "price": 50.5,
+      "quality": 9.4,
+      "value": null,
+      "priority": "TIP",
+      "match": "Britse indierock",
+      "reason": "America 20th Anniversary Tour: het album Razorlight (2006) integraal. Eerdere persoonlijke aanbeveling; opnieuw gecontroleerd op de officiële concertpagina. Hedon vermeldt aanvang 19.30 uur; controleer actuele speeltijden en beschikbaarheid bij het podium.",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32994/razorlight",
+      "link_status": "event_page",
+      "link_source": "Official venue page",
+      "source_checked_at": "2026-12-08",
+      "source_venue": "Hedon Zwolle"
     },
     {
       "id": "geel-ran-over-rotzorg-20261210",
