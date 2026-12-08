@@ -36,14 +36,15 @@ def norm(s):
 
 def cleanurl(s):
     p = urlsplit(str(s or ""))
-    return (p.netloc.lower() + p.path.rstrip("/")).lower()
+    return (p.netloc.lower().removeprefix("www.") + p.path.rstrip("/")).lower()
 
 def build():
     review = json.loads(REVIEW.read_text(encoding="utf-8"))
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
-    known_urls = {cleanurl(e.get("url")) for e in catalog.get("events", [])}
+    known_urls = {cleanurl(e.get("url")) for e in catalog.get("events", []) if e.get("url")}
     known_names = {(norm(e.get("name")), e.get("date")) for e in catalog.get("events", [])}
     seen = set()
+    seen_urls = set()
     found = []
     today = date.today().isoformat()
     now = datetime.now(timezone.utc).isoformat()
@@ -55,7 +56,8 @@ def build():
     # Existing feed entries were known no later than its last generation.
     previous_cutoff = previous.get("updated_at") or now
     for raw in review.get("results", []):
-        if raw.get("confidence") != "review_schema":
+        is_html = raw.get("confidence") == "review_html" and raw.get("source_method") == "official_html"
+        if raw.get("confidence") != "review_schema" and not is_html:
             continue
         name = html.unescape(str(raw.get("name") or "")).strip()
         day = str(raw.get("date") or "")[:10]
@@ -66,18 +68,19 @@ def build():
             continue
         if day < today or EXCLUDE.search(name):
             continue
-        if not any(t in types for t in ("MusicEvent", "Event", "TheaterEvent", "Festival")):
+        if not is_html and not any(t in types for t in ("MusicEvent", "Event", "TheaterEvent", "Festival")):
             continue
         if urlsplit(url).scheme != "https" or not urlsplit(url).hostname:
             continue
         key = (norm(name), day)
-        if key in known_names or cleanurl(url) in known_urls or key in seen:
+        if key in known_names or cleanurl(url) in known_urls or key in seen or cleanurl(url) in seen_urls:
             continue
         seen.add(key)
+        seen_urls.add(cleanurl(url))
         source_venue = str(raw.get("source_venue") or "")
         parsed_city = html.unescape(str(raw.get("city") or "")).strip()
         city = parsed_city or VENUE_CITIES.get(source_venue, "")
-        city_source = "official_page_schema" if parsed_city else ("venue_location" if city else "unknown")
+        city_source = "venue_location" if is_html else ("official_page_schema" if parsed_city else ("venue_location" if city else "unknown"))
         price = raw.get("price") if raw.get("currency") in ("EUR", "€") else None
         if not isinstance(price, (int, float)) or not 0 <= price <= 10000:
             price = None
@@ -93,17 +96,34 @@ def build():
             "city": city, "city_source": city_source,
             "source_venue": source_venue,
             "schema_types": types,
+            "source_method": "official_html" if is_html else "schema",
+            "date_year_inferred": bool(raw.get("date_year_inferred")),
             "source_checked_at": review.get("generated_at") or now,
             "verification": "candidate_unverified",
             "url": url, "price": price,
             "availability_hint": raw.get("availability"),
             "review_required": True,
         })
+    # A rotating scan is not a deletion signal. Keep dated, still-future
+    # candidates until promoted or expired, without refreshing last_seen_at.
+    for prior in previous.get("events", []):
+        name = prior.get("name") or ""
+        day = prior.get("date") or ""
+        url = prior.get("url") or ""
+        key = (norm(name), day)
+        if not (prior.get("id") and name and prior.get("venue") and urlsplit(url).scheme == "https"
+                and urlsplit(url).hostname and re.fullmatch(r"\d{4}-\d{2}-\d{2}", day)):
+            continue
+        if day < today or EXCLUDE.search(name) or key in seen or key in known_names or cleanurl(url) in known_urls or cleanurl(url) in seen_urls:
+            continue
+        seen.add(key)
+        seen_urls.add(cleanurl(url))
+        found.append(prior)
     found.sort(key=lambda e: (e["date"], e["name"]))
     output = {
         "updated_at": now,
         "status": "suggestions_not_confirmed_or_ranked",
-        "events": found[:150],
+        "events": found,
     }
     OUTPUT.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(output['events'])} unverified possible discoveries. No events added to masterlist.")
