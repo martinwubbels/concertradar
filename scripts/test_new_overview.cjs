@@ -18,6 +18,7 @@ const prefix=[
  'const discoveryEvents=ctx.discovery,discoveriesUpdated=ctx.updated;',
  'const state=ctx.state,all=()=>ctx.catalog;',
  'const discoverySourceHealth=ctx.health||{generated_at:"2026-11-27T09:00:00Z",venues:{"Test podium":{status:"ok",links_seen:5,url:"https://example.org/agenda"}}};',
+ 'const discoveryAudit=ctx.audit||null;',
  'const statusOf=e=>ctx.status[e.id]||"";',
  'const suggestionIdentity=e=>String(e.name||"").toLowerCase().replace(/[^a-z0-9]/g,"")+"|"+e.date;',
  'const h=x=>String(x??"").replace(/&/g,"&amp;").replace(/</g,"&lt;");',
@@ -27,7 +28,8 @@ const prefix=[
  'const hasDirectConcertLink=e=>Boolean(e.url);',
  'const concertLink=e=>e.url||"https://example.org/search";'
 ].join('\n');
-const fn=new Function('ctx',prefix+'\n'+script.slice(first,last)+'\nreturn {isFestivalEvent,newOverviewData,newDashboardMarkup,newMarkup,newEntryMarkup,shortlistMarkup,candidateProposalUrl};')(ctx);
+ctx.audit={review:{generated_at:'2026-11-27T09:00:00Z',stats:{checked:3,failed:1},results:[{source_url:'https://example.org/event/missing',link_title:'Missing band',source_venue:'Testpodium',reason:'no_music_event_schema'},{source_url:'https://example.org/event/a',link_title:'Already listed',reason:'no_music_event_schema'},{source_url:'javascript:alert(1)',link_title:'Unsafe',reason:'error'}]},promotion:{approved:0,skipped:{unconfirmed_schema:2}}};
+const fn=new Function('ctx',prefix+'\n'+script.slice(first,last)+'\nreturn {isFestivalEvent,newOverviewData,newDashboardMarkup,newMarkup,newEntryMarkup,shortlistMarkup,candidateProposalUrl,radarAuditMarkup};')(ctx);
 const e=(id,name,date,opts={})=>({id,name,date,venue:'Testpodium',city:'Groningen',genre:'Americana',url:'https://example.org/event/'+id,...opts});
 ctx.liveEvents.push(e('f','TakeRoot 2027','2027-11-06',{verification:'historical_unverified'}));
 ctx.catalog.push(...ctx.liveEvents,e('a','New Americana Show','2027-01-03',{verification:'auto_verified_schema',source_checked_at:'2026-11-27T08:00:00Z'}));
@@ -49,6 +51,11 @@ assert(markup.includes('Aankomende festivals (2)'));
 assert(markup.includes('Kandidaat uit podiumagenda'));
 assert(markup.includes('Beoordelingswachtrij'));
 assert(markup.includes('Broncontrole: 1/1'));
+assert(markup.includes('Controle op gemiste concerten: 1 onopgeloste bronlinks'));
+assert(markup.includes('Missing band'));
+assert(!fn.radarAuditMarkup().includes('Already listed'));
+assert(!fn.radarAuditMarkup().includes('javascript:alert'));
+assert(markup.includes('unconfirmed_schema (2)'));
 assert(markup.includes('Voorstel voor masterlijst'));
 assert(markup.includes('review-candidate.yml'),'Invalid sample ID does not trigger an issue');
 assert(fn.candidateProposalUrl({id:'suggestion-2027-04-04-freshcountryact',name:'Fresh Country Act',date:'2027-04-04',venue:'Podium',url:'https://example.org/event'})
