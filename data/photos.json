@@ -1,491 +1,498 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:39:02.927834+00:00",
+  "updated_at": "2026-12-09T22:36:02.157897+00:00",
   "photos": {
     "daniel-norgren-20270417": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/10/Daniel_Norgren_max_2280.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/daniel-norgren-2027/",
       "source_host": "www.spotgroningen.nl",
       "title": "Daniel Norgren - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:52.394698+00:00"
+      "checked_at": "2026-12-09T22:35:50.629183+00:00"
     },
     "davy-knowles-20270924": {
       "url": "https://metropool.nl/cache/davy-knowles.30148/davy-knowles-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/davy-knowles",
       "source_host": "metropool.nl",
       "title": "Davy Knowles - Blues, rock en gitaarspel van wereldklasse",
-      "checked_at": "2026-12-08T19:39:01.193394+00:00"
+      "checked_at": "2026-12-09T22:35:56.442361+00:00"
     },
     "the-tibbs-20270306": {
       "url": "https://metropool.nl/cache/the-tibbs.10164/the-tibbs-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/the-tibbs",
       "source_host": "metropool.nl",
       "title": "The Tibbs - Soul, funk en rhythm-'n-blues met een flinke dosis energie",
-      "checked_at": "2026-12-08T19:38:46.378236+00:00"
+      "checked_at": "2026-12-09T22:35:47.535318+00:00"
     },
     "dawn-brothers-20261120": {
       "url": "https://hedon-zwolle.nl/media/50-years-last-waltz-27-hessel-stuut-1920x1080.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/32854/50-years-last-waltz-met-dawn-brothers",
       "source_host": "www.hedon-zwolle.nl",
       "title": "50 YEARS LAST WALTZ MET DAWN BROTHERS - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:37:15.229608+00:00"
+      "checked_at": "2026-12-09T22:34:34.753987+00:00"
     },
     "my-darling-clementine-20261119": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/06/FN2P2995-Edit-Edit-2-1024x683.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/my-darling-clementine/",
       "source_host": "www.spotgroningen.nl",
       "title": "My Darling Clementine - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:37:13.671104+00:00"
+      "checked_at": "2026-12-09T22:34:33.526828+00:00"
     },
     "the-veils-20261128": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/02/resized_rgb_image.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/the-veils-2/",
       "source_host": "www.spotgroningen.nl",
       "title": "The Veils - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:37:50.277718+00:00"
+      "checked_at": "2026-12-09T22:35:04.400739+00:00"
     },
     "tom-mcrae-20261123": {
       "url": "https://hedon-zwolle.nl/media/TomMcRae2026POSTERhi_res.png",
       "source_url": "https://productiehuis.hedon-zwolle.nl/voorstelling/32887/tom-mcrae",
       "source_host": "productiehuis.hedon-zwolle.nl",
       "title": "TOM MCRAE - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:37:31.664711+00:00"
+      "checked_at": "2026-12-09T22:34:48.078475+00:00"
     },
     "jake-vaadeland-20270224": {
       "url": "https://hedon-zwolle.nl/media/JakeVaadeland_PhotoCredit_AvaWild_03.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/33119/jake-vaadeland",
       "source_host": "www.hedon-zwolle.nl",
       "title": "JAKE VAADELAND - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:44.920820+00:00"
+      "checked_at": "2026-12-09T22:35:46.829308+00:00"
     },
     "truckfighters-20270307": {
       "url": "https://metropool.nl/cache/truckfighters.29535/truckfighters-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/truckfighters",
       "source_host": "metropool.nl",
       "title": "Truckfighters - Zweedse stonerrockers met een kenmerkende fuzzsound",
-      "checked_at": "2026-12-08T19:38:48.057697+00:00"
+      "checked_at": "2026-12-09T22:35:48.500575+00:00"
     },
     "dylan-leblanc-20261218": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/04/dylanleblanc-070.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/dylan-leblanc-3/",
       "source_host": "www.spotgroningen.nl",
       "title": "Dylan LeBlanc - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:17.497931+00:00"
+      "checked_at": "2026-12-09T22:35:27.316897+00:00"
     },
     "after-easter-20270403": {
       "url": "https://alteweberei.de/wp-content/uploads/2026/08/AEFCoverReservix.png",
       "source_url": "https://alteweberei.de/produktion/after-easter-festival/",
       "source_host": "alteweberei.de",
       "title": "After Easter Festival – Alte Weberei Nordhorn",
-      "checked_at": "2026-12-08T19:38:49.772711+00:00"
+      "checked_at": "2026-12-09T22:35:49.731776+00:00"
     },
     "suggestion-2026-11-19-fleshcrawlavulsed": {
       "url": "https://metropool.nl/cache/fleshcrawl-avulsed.25691/fleshcrawl-avulsed-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/fleshcrawl-avulsed",
       "source_host": "metropool.nl",
       "title": "Fleshcrawl + Avulsed - Internationale metalmassacre uit drie hoeken van Europa",
-      "checked_at": "2026-12-08T19:37:10.839254+00:00"
+      "checked_at": "2026-12-09T22:34:31.649102+00:00"
     },
     "iron-jinn-temple-fang-20261120": {
       "url": "https://hedon-zwolle.nl/media/TEMPLE FANG  IRON JINN COMBI FOTO.png",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/32980/iron-jinn-temple-fang",
       "source_host": "www.hedon-zwolle.nl",
       "title": "IRON JINN + TEMPLE FANG - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:37:16.729149+00:00"
+      "checked_at": "2026-12-09T22:34:36.235506+00:00"
     },
     "trixie-whitley-20261120": {
       "url": "https://metropool.nl/cache/trixie-whitley.24095/trixie-whitley-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/trixie-whitley",
       "source_host": "metropool.nl",
       "title": "Trixie Whitley - Een genre-overstijgende sound waarin soul, rock en elektronica samenkomen",
-      "checked_at": "2026-12-08T19:37:18.301289+00:00"
+      "checked_at": "2026-12-09T22:34:37.087225+00:00"
     },
     "suggestion-2026-11-21-dekift": {
       "url": "https://metropool.nl/cache/de-kift.25986/de-kift-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/de-kift",
       "source_host": "metropool.nl",
       "title": "De Kift - Een voorstelling vol weemoed, euforie en ontregeling",
-      "checked_at": "2026-12-08T19:37:19.271920+00:00"
+      "checked_at": "2026-12-09T22:34:38.241837+00:00"
     },
     "suggestion-2026-11-21-frankmeijerkampvuuravondexperience": {
       "url": "https://metropool.nl/cache/frank-meijer-kampvuuravond-experience.27054/frank-meijer-kampvuuravond-experience-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/frank-meijer-kampvuuravond-experience",
       "source_host": "metropool.nl",
       "title": "Frank Meijer Kampvuuravond Experience - Samen zingen bij het kampvuur, maar dan lekker warm binnen",
-      "checked_at": "2026-12-08T19:37:20.719228+00:00"
+      "checked_at": "2026-12-09T22:34:39.430431+00:00"
     },
     "suggestion-2026-11-21-noahderksen": {
       "url": "https://metropool.nl/cache/noah-derksen.25883/noah-derksen-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/noah-derksen",
       "source_host": "metropool.nl",
       "title": "Noah Derksen - Eerlijke muziek recht uit het hart van Canada",
-      "checked_at": "2026-12-08T19:37:22.152877+00:00"
+      "checked_at": "2026-12-09T22:34:40.655677+00:00"
     },
     "suggestion-2026-11-21-poprondeeyesoressemuta": {
       "url": "https://metropool.nl/cache/popronde-eyesores-semuta.29749/popronde-eyesores-semuta-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/popronde-eyesores-semuta",
       "source_host": "metropool.nl",
       "title": "Popronde: Eyesores + Semuta - De binnenstad van Hengelo vult zich met de meest veelbelovende acts van dit moment",
-      "checked_at": "2026-12-08T19:37:23.853685+00:00"
+      "checked_at": "2026-12-09T22:34:41.995030+00:00"
     },
     "suggestion-2026-11-21-spanishheat": {
       "url": "https://metropool.nl/cache/spanish-heat.28786/spanish-heat-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/spanish-heat",
       "source_host": "metropool.nl",
       "title": "Spanish Heat - Een gloednieuwe clubnacht in Enschede met reggaeton, Latin en hits",
-      "checked_at": "2026-12-08T19:37:25.351750+00:00"
+      "checked_at": "2026-12-09T22:34:43.155581+00:00"
     },
     "bluesz-more-festival-20261122": {
       "url": "https://hedon-zwolle.nl/media/HEADER-BLUES.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/32921/bluesfestival-bluesz-more-2026",
       "source_host": "www.hedon-zwolle.nl",
       "title": "BLUESFESTIVAL BLUESZ & MORE 2026 - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:37:27.083014+00:00"
+      "checked_at": "2026-12-09T22:34:44.376346+00:00"
     },
     "suggestion-2026-11-22-jameswalshstarsailor": {
       "url": "https://metropool.nl/cache/james-walsh-starsailor.28170/james-walsh-starsailor-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/james-walsh-starsailor",
       "source_host": "metropool.nl",
       "title": "James Walsh (Starsailor) - De stem achter Starsailor komt naar Enschede",
-      "checked_at": "2026-12-08T19:37:28.524062+00:00"
+      "checked_at": "2026-12-09T22:34:45.550755+00:00"
     },
     "suggestion-2026-11-22-jazzrockcafemrfusion": {
       "url": "https://metropool.nl/cache/jazzrock-cafe-mr-fusion.27515/jazzrock-cafe-mr-fusion-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/jazzrock-cafe-mr-fusion",
       "source_host": "metropool.nl",
       "title": "JazzRock Café - Mr. Fusion - De band speelt de mooiste fusion songs aller tijden",
-      "checked_at": "2026-12-08T19:37:30.119208+00:00"
+      "checked_at": "2026-12-09T22:34:46.960093+00:00"
     },
     "jp-den-tex-tineke-schoemaker-20261127": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/06/a3c7e995-4cc3-4f67-aef1-333832ff5832-e1782822427450.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/jp-den-tex-tineke-schoemaker/",
       "source_host": "www.spotgroningen.nl",
       "title": "JP Den Tex & Tineke Schoemaker - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:37:38.939364+00:00"
+      "checked_at": "2026-12-09T22:34:54.015759+00:00"
     },
     "subterranean-street-society-esther-de-jong-20261128": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/05/Main-Photo-SSS-Edward-Freije-1024x683.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/subterranean-street-society-2/",
       "source_host": "www.spotgroningen.nl",
       "title": "Subterranean Street Society - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:37:47.729149+00:00"
+      "checked_at": "2026-12-09T22:35:01.972485+00:00"
     },
     "matthew-and-the-atlas-ak-patterson-20261201": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/06/MATA-press-1-e1780315212695.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/matthew-and-the-atlas-3/",
       "source_host": "www.spotgroningen.nl",
       "title": "Matthew and the Atlas - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:37:52.433587+00:00"
+      "checked_at": "2026-12-09T22:35:06.069414+00:00"
     },
     "dawn-brothers-friends-the-last-waltz-20261204": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/02/50-years-last-waltz-27-hessel-stuut-1920x1080-1.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/dawn-brothers-friends-50-years-the-last-waltz/",
       "source_host": "www.spotgroningen.nl",
       "title": "Dawn Brothers & Friends presenteren - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:00.218229+00:00"
+      "checked_at": "2026-12-09T22:35:13.068430+00:00"
     },
     "geel-ran-over-rotzorg-20261210": {
       "url": "https://hedon-zwolle.nl/media/TGTE_IG_B.png",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/33013/these-go-to-eleven",
       "source_host": "www.hedon-zwolle.nl",
       "title": "THESE GO TO ELEVEN - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:10.036968+00:00"
+      "checked_at": "2026-12-09T22:35:20.848157+00:00"
     },
     "dewolff-full-moon-ritual-20270108": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/03/VOORKEUR-IMG_8246-2-1-e1774259814900-1024x509.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/dewolff-8/",
       "source_host": "www.spotgroningen.nl",
       "title": "DeWolff - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:20.004771+00:00"
+      "checked_at": "2026-12-09T22:35:28.802335+00:00"
     },
     "the-black-atlantic-20270120": {
       "url": "https://hedon-zwolle.nl/media/2 - The Black Atlantic_solo_close-up_portrait_with_guitar.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/32919/the-black-atlantic",
       "source_host": "www.hedon-zwolle.nl",
       "title": "THE BLACK ATLANTIC - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:21.469583+00:00"
+      "checked_at": "2026-12-09T22:35:30.114685+00:00"
     },
     "noah-gundersen-20270123": {
       "url": "https://metropool.nl/cache/noah-gundersen.29520/noah-gundersen-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/noah-gundersen",
       "source_host": "metropool.nl",
       "title": "Noah Gundersen - Deze Amerikaanse singer-songwriter speelde met o.a. Phoebe Bridgers",
-      "checked_at": "2026-12-08T19:38:22.459971+00:00"
+      "checked_at": "2026-12-09T22:35:30.832651+00:00"
     },
     "vanwyck-20270127": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/05/Kik-VanWyck-Thin-Places-©-Robin-de-Puy_staand.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/vanwyck-3/",
       "source_host": "www.spotgroningen.nl",
       "title": "VanWyck - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:23.708990+00:00"
+      "checked_at": "2026-12-09T22:35:32.519656+00:00"
     },
     "vanderlinde-king-of-the-world-ruben-hoeke-20270129": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/03/Website_RGB-e1773328266223.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/vanderlinde-king-of-the-world-ruben-hoeke/",
       "source_host": "www.spotgroningen.nl",
       "title": "VanderLinde + King Of The World + Ruben Hoeke - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:26.305401+00:00"
+      "checked_at": "2026-12-09T22:35:34.245129+00:00"
     },
     "steve-wynn-20270131": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/10/Steve-Wynn-2-zonder-witte-rand.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/steve-wynn/",
       "source_host": "www.spotgroningen.nl",
       "title": "Steve Wynn - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:28.509672+00:00"
+      "checked_at": "2026-12-09T22:35:36.168062+00:00"
     },
     "wende-20270205": {
       "url": "https://hedon-zwolle.nl/media/Wende-square_02.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/33054/wende",
       "source_host": "www.hedon-zwolle.nl",
       "title": "WENDE - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:30.009718+00:00"
+      "checked_at": "2026-12-09T22:35:37.224244+00:00"
     },
     "wende-20270206": {
       "url": "https://hedon-zwolle.nl/media/Wende-square_03.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/33055/wende",
       "source_host": "www.hedon-zwolle.nl",
       "title": "WENDE - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:31.462707+00:00"
+      "checked_at": "2026-12-09T22:35:38.273941+00:00"
     },
     "jan-henk-de-groot-reinout-douma-tiepelzinneg-20270211": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/04/persfoto-1-e1775563042755-1024x623.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/jan-henk-de-groot-reinout-douma/",
       "source_host": "www.spotgroningen.nl",
       "title": "Jan Henk de Groot & Reinout Douma - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:33.878273+00:00"
+      "checked_at": "2026-12-09T22:35:40.035707+00:00"
     },
     "josh-ritter-solo-20270217": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/09/Josh-Ritter_CUTOUT.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/josh-ritter/",
       "source_host": "www.spotgroningen.nl",
       "title": "Josh Ritter - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:36.473583+00:00"
+      "checked_at": "2026-12-09T22:35:41.437939+00:00"
     },
     "tramhaus-20270219": {
       "url": "https://hedon-zwolle.nl/media/R1-04116-0028-2.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/32959/tramhaus",
       "source_host": "www.hedon-zwolle.nl",
       "title": "TRAMHAUS - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:37.966891+00:00"
+      "checked_at": "2026-12-09T22:35:42.484468+00:00"
     },
     "jake-vaadeland-the-sturgeon-river-boys-20270223": {
       "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/11/JakeVaadeland_PhotoCredit_AvaWild_01-e1794227374675-935x1024.jpg",
       "source_url": "https://www.spotgroningen.nl/programma/jake-vaadeland/",
       "source_host": "www.spotgroningen.nl",
       "title": "Jake Vaadeland and The Sturgeon River Boys - Spot Groningen - SPOT Groningen",
-      "checked_at": "2026-12-08T19:38:43.212059+00:00"
+      "checked_at": "2026-12-09T22:35:45.778292+00:00"
     },
     "felipe-baldomir-20270508": {
       "url": "https://hedon-zwolle.nl/media/Felipe Baldomir - Beach Day World Tour TICKET LINK PHOTO (Humanitix 3200x1600) by Cass J Visuals.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/33111/felipe-baldomir",
       "source_host": "www.hedon-zwolle.nl",
       "title": "FELIPE BALDOMIR - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:53.849648+00:00"
+      "checked_at": "2026-12-09T22:35:51.571619+00:00"
     },
     "conor-mclain-20270520": {
       "url": "https://hedon-zwolle.nl/media/Copy of Copy of 20261009 - Conor McLain - Luxor Live - WEBSIZE - Shots Fired NL-4.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/33106/conor-mclain",
       "source_host": "www.hedon-zwolle.nl",
       "title": "CONOR MCLAIN - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:55.507111+00:00"
+      "checked_at": "2026-12-09T22:35:52.522100+00:00"
     },
     "mood-bored-20270521": {
       "url": "https://hedon-zwolle.nl/media/DSC02036-2.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/33052/mood-bored",
       "source_host": "www.hedon-zwolle.nl",
       "title": "MOOD BORED - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:56.817347+00:00"
+      "checked_at": "2026-12-09T22:35:53.739202+00:00"
     },
     "rantanplan-20270522": {
       "url": "https://alteweberei.de/wp-content/uploads/2026/11/ranta_tix_apokalyptischereise-nordhorn_png.jpg",
       "source_url": "https://alteweberei.de/produktion/rantanplan/",
       "source_host": "alteweberei.de",
       "title": "Rantanplan – Alte Weberei Nordhorn",
-      "checked_at": "2026-12-08T19:38:58.253718+00:00"
+      "checked_at": "2026-12-09T22:35:54.763644+00:00"
     },
     "bluefinger-festival-2027-20270919": {
       "url": "https://hedon-zwolle.nl/media/Bluefinger 2027 1200x630.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/33056/bluefinger-festival-2027",
       "source_host": "www.hedon-zwolle.nl",
       "title": "BLUEFINGER FESTIVAL 2027 - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:59.731547+00:00"
+      "checked_at": "2026-12-09T22:35:55.735741+00:00"
     },
     "trockener-kecks-20271105": {
       "url": "https://hedon-zwolle.nl/media/Trockener Kecks 26 ©MarcelLennartz edit R.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/33082/trockener-kecks",
       "source_host": "www.hedon-zwolle.nl",
       "title": "TRÖCKENER KECKS - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:39:02.677372+00:00"
+      "checked_at": "2026-12-09T22:35:57.977568+00:00"
     },
     "suggestion-2026-11-25-metropoolmuziekquizenschede": {
       "url": "https://metropool.nl/cache/metropool-muziekquiz-enschede.29493/metropool-muziekquiz-enschede-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/metropool-muziekquiz-enschede-25-nov",
       "source_host": "metropool.nl",
       "title": "Metropool Muziekquiz - Enschede - Een van onze leukste maandelijks terugkerende avonden",
-      "checked_at": "2026-12-08T19:37:32.635605+00:00"
+      "checked_at": "2026-12-09T22:34:49.294853+00:00"
     },
     "suggestion-2026-11-25-metropoolmuziekquizhengelo": {
       "url": "https://metropool.nl/cache/metropool-muziekquiz-hengelo.29494/metropool-muziekquiz-hengelo-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/metropool-muziekquiz-hengelo-25-nov",
       "source_host": "metropool.nl",
       "title": "Metropool Muziekquiz - Hengelo - Een van onze leukste maandelijks terugkerende avonden",
-      "checked_at": "2026-12-08T19:37:34.400989+00:00"
+      "checked_at": "2026-12-09T22:34:50.645910+00:00"
     },
     "suggestion-2026-11-26-singit": {
       "url": "https://metropool.nl/cache/sing-it.29188/sing-it-s1920x1080.png",
       "source_url": "https://metropool.nl/agenda/sing-it-26-nov",
       "source_host": "metropool.nl",
       "title": "Sing it! - De showcase voor Studio15 zangtalent ",
-      "checked_at": "2026-12-08T19:37:35.916370+00:00"
+      "checked_at": "2026-12-09T22:34:51.843963+00:00"
     },
     "suggestion-2026-11-27-kruidkoekjoostoomen": {
       "url": "https://metropool.nl/cache/kruidkoek-joost-oomen.24693/kruidkoek-joost-oomen-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/kruidkoek-joost-oomen",
       "source_host": "metropool.nl",
       "title": "Kruidkoek & Joost Oomen - Een unieke mix van punkjazz en poëzie",
-      "checked_at": "2026-12-08T19:37:40.158889+00:00"
+      "checked_at": "2026-12-09T22:34:55.454120+00:00"
     },
     "suggestion-2026-11-27-palindroomfestival": {
       "url": "https://metropool.nl/cache/palindroom-festival.30558/palindroom-festival-s1920x1080.png",
       "source_url": "https://metropool.nl/agenda/palindroom-festival",
       "source_host": "metropool.nl",
       "title": "Palindroom Festival - Een muzikale brug tussen Oost-Nederland en de Randstad",
-      "checked_at": "2026-12-08T19:37:41.700182+00:00"
+      "checked_at": "2026-12-09T22:34:56.756443+00:00"
     },
     "suggestion-2026-11-27-snelle": {
       "url": "https://metropool.nl/cache/snelle.21994/snelle-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/snelle",
       "source_host": "metropool.nl",
       "title": "Snelle - Deze singer-songrapper weet persoonlijke teksten moeiteloos te combineren met pop en hiphop",
-      "checked_at": "2026-12-08T19:37:42.665588+00:00"
+      "checked_at": "2026-12-09T22:34:57.473679+00:00"
     },
     "suggestion-2026-11-28-classicrbhiphop": {
       "url": "https://metropool.nl/cache/classic-rb-hiphop.25252/classic-rb-hiphop-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/classic-rb-hiphop-28-nov",
       "source_host": "metropool.nl",
       "title": "CLASSIC (R&B & Hiphop) - De lekkerste r&b-, hiphop-, swingbeat- en soul-klassiekers in één grote mix",
-      "checked_at": "2026-12-08T19:37:44.296732+00:00"
+      "checked_at": "2026-12-09T22:34:58.750321+00:00"
     },
     "suggestion-2026-11-28-nobarrier": {
       "url": "https://metropool.nl/cache/no-barrier.24689/no-barrier-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/no-barrier",
       "source_host": "metropool.nl",
       "title": "No Barrier - Punk, rock, metalcore en meer: alles komt samen bij deze alternatieve clubnacht",
-      "checked_at": "2026-12-08T19:37:45.263830+00:00"
+      "checked_at": "2026-12-09T22:34:59.932975+00:00"
     },
     "suggestion-2026-12-02-monkeyjam": {
       "url": "https://metropool.nl/cache/monkeyjam.27249/monkeyjam-s1920x1080.png",
       "source_url": "https://metropool.nl/agenda/monkeyjam-2-dec",
       "source_host": "metropool.nl",
       "title": "Monkeyjam - De gezelligste jamsessie van heel Twente",
-      "checked_at": "2026-12-08T19:37:53.861053+00:00"
+      "checked_at": "2026-12-09T22:35:07.287459+00:00"
     },
     "suggestion-2026-12-02-sbkbenefietconcert2026": {
       "url": "https://metropool.nl/cache/sbk-benefietconcert-2026.29718/sbk-benefietconcert-2026-s1920x1080.png",
       "source_url": "https://metropool.nl/agenda/sbk-benefietconcert-2026",
       "source_host": "metropool.nl",
       "title": "SBK Benefietconcert 2026 - Drie studentenbands, één doel: zoveel mogelijk ophalen voor KiKa",
-      "checked_at": "2026-12-08T19:37:55.263969+00:00"
+      "checked_at": "2026-12-09T22:35:08.485109+00:00"
     },
     "suggestion-2026-12-03-stevenseagulls": {
       "url": "https://metropool.nl/cache/steve-n-seagulls.24201/steve-n-seagulls-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/steve-n-seagulls",
       "source_host": "metropool.nl",
       "title": "Steve 'n' Seagulls - Bluegrass, Finse folkrock en metal komen samen in een energieke show",
-      "checked_at": "2026-12-08T19:37:56.369416+00:00"
+      "checked_at": "2026-12-09T22:35:09.335831+00:00"
     },
     "suggestion-2026-12-04-90sloves00s": {
       "url": "https://metropool.nl/cache/90s-loves-00s.28541/90s-loves-00s-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/90s-loves-00s-4-dec",
       "source_host": "metropool.nl",
       "title": "90's loves 00's - Dans op het beste uit de nineties en zero’s",
-      "checked_at": "2026-12-08T19:37:57.787360+00:00"
+      "checked_at": "2026-12-09T22:35:10.505195+00:00"
     },
     "suggestion-2026-12-04-qmusictheparty4uurfout": {
       "url": "https://metropool.nl/cache/qmusic-the-party-4-uur-fout.22597/qmusic-the-party-4-uur-fout-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/qmusic-the-party-4-uur-fout",
       "source_host": "metropool.nl",
       "title": "QMusic The Party - 4 uur Fout - Gezelligheid vanaf de eerste minuut",
-      "checked_at": "2026-12-08T19:38:01.346014+00:00"
+      "checked_at": "2026-12-09T22:35:14.030046+00:00"
     },
     "suggestion-2026-12-04-roundaboutseprelease": {
       "url": "https://metropool.nl/cache/roundabouts-ep-release.27323/roundabouts-ep-release-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/roundabouts-ep-release",
       "source_host": "metropool.nl",
       "title": "Roundabouts - EP release - Van Paaspop en Dauwpop naar een eigen releaseshow in Hengelo",
-      "checked_at": "2026-12-08T19:38:02.572991+00:00"
+      "checked_at": "2026-12-09T22:35:15.335536+00:00"
     },
     "suggestion-2026-12-04-thedirtydaddies": {
       "url": "https://metropool.nl/cache/the-dirty-daddies.22069/the-dirty-daddies-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/the-dirty-daddies-4-dec",
       "source_host": "metropool.nl",
       "title": "The Dirty Daddies - Onderdeel van de Let The Good Times Roll-tour",
-      "checked_at": "2026-12-08T19:38:03.538162+00:00"
+      "checked_at": "2026-12-09T22:35:16.050540+00:00"
     },
     "suggestion-2026-12-05-gotujim": {
       "url": "https://metropool.nl/cache/gotu-jim.26210/gotu-jim-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/gotu-jim",
       "source_host": "metropool.nl",
       "title": "Gotu Jim - Studentenkoning, internet-sensatie en stijlicoon",
-      "checked_at": "2026-12-08T19:38:04.933051+00:00"
+      "checked_at": "2026-12-09T22:35:16.773019+00:00"
     },
     "suggestion-2026-12-06-mostlyautumn": {
       "url": "https://metropool.nl/cache/mostly-autumn.26635/mostly-autumn-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/mostly-autumn",
       "source_host": "metropool.nl",
       "title": "Mostly Autumn - Britse progrock vol Keltische sferen, symfonische grandeur en emotioneel gitaarspel ",
-      "checked_at": "2026-12-08T19:38:05.896356+00:00"
+      "checked_at": "2026-12-09T22:35:17.973767+00:00"
     },
     "suggestion-2026-12-08-davidellefsonbasswarrior": {
       "url": "https://metropool.nl/cache/david-ellefson-bass-warrior.27240/david-ellefson-bass-warrior-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/david-ellefson-bass-warrior",
       "source_host": "metropool.nl",
       "title": "David Ellefson - Bass Warrior - Megadeth-icoon brengt Countdown To Extinction integraal live",
-      "checked_at": "2026-12-08T19:38:06.918531+00:00"
+      "checked_at": "2026-12-09T22:35:18.688679+00:00"
     },
     "suggestion-2026-12-10-haevn": {
       "url": "https://metropool.nl/cache/haevn.23952/haevn-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/haevn",
       "source_host": "metropool.nl",
       "title": "Haevn - De filmische pop van HAEVN komt tot leven in het Muziekcentrum",
-      "checked_at": "2026-12-08T19:38:11.027419+00:00"
+      "checked_at": "2026-12-09T22:35:21.558754+00:00"
     },
     "suggestion-2026-12-11-nileguestsredsphereintrepidorecus": {
       "url": "https://metropool.nl/cache/nile-guests-redsphere-intrepid-orecus.28252/nile-guests-redsphere-intrepid-orecus-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/nile-guests-redsphere-intrepid-orecus",
       "source_host": "metropool.nl",
       "title": "NILE & Guests: REDSPHERE + INTREPID + ORECUS - Onderdeel van de Underworld East Europe Tour - Part II",
-      "checked_at": "2026-12-08T19:38:11.985492+00:00"
+      "checked_at": "2026-12-09T22:35:22.269046+00:00"
     },
     "suggestion-2026-12-12-jettrebel": {
       "url": "https://metropool.nl/cache/jett-rebel.25342/jett-rebel-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/jett-rebel",
       "source_host": "metropool.nl",
       "title": "Jett Rebel - Een alleskunner die elk podium naar zijn hand zet met een mix van funk, soul en rauwe rock-’n-roll",
-      "checked_at": "2026-12-08T19:38:12.941895+00:00"
+      "checked_at": "2026-12-09T22:35:22.976080+00:00"
     },
     "suggestion-2026-12-12-maitehontele": {
       "url": "https://metropool.nl/cache/maite-hontele.25213/maite-hontele-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/maite-hontele",
       "source_host": "metropool.nl",
       "title": "Maite Hontelé - De internationaal gelauwerde trompettist presenteert haar gloednieuwe project LA NOVIA",
-      "checked_at": "2026-12-08T19:38:13.905444+00:00"
+      "checked_at": "2026-12-09T22:35:23.683553+00:00"
     },
     "suggestion-2026-12-12-tjolkeverything80s": {
       "url": "https://metropool.nl/cache/tjolk-everything-80s.28542/tjolk-everything-80s-s1920x1080.jpg",
       "source_url": "https://metropool.nl/agenda/tjolk-everything-80s",
       "source_host": "metropool.nl",
       "title": "Tjolk! Everything 80's - In twee zalen dansen op alles uit de eighties",
-      "checked_at": "2026-12-08T19:38:15.006488+00:00"
+      "checked_at": "2026-12-09T22:35:24.524004+00:00"
     },
     "razorlight-20261208": {
       "url": "https://hedon-zwolle.nl/media/RAZORLIGHT.jpg",
       "source_url": "https://www.hedon-zwolle.nl/voorstelling/32994/razorlight",
       "source_host": "www.hedon-zwolle.nl",
       "title": "RAZORLIGHT - Hedon Zwolle",
-      "checked_at": "2026-12-08T19:38:08.590616+00:00"
+      "checked_at": "2026-12-09T22:35:19.676936+00:00"
+    },
+    "bluesz-more-festival-20271107": {
+      "url": "https://hedon-zwolle.nl/media/BLUESZ AND MORE PNG 2.png",
+      "source_url": "https://productiehuis.hedon-zwolle.nl/voorstelling/33160/bluesz-more",
+      "source_host": "productiehuis.hedon-zwolle.nl",
+      "title": "BLUESZ & MORE - Hedon Zwolle",
+      "checked_at": "2026-12-09T22:36:00.364049+00:00"
     }
   },
-  "checked": 70,
-  "found_this_run": 69
+  "checked": 73,
+  "found_this_run": 70
 }
