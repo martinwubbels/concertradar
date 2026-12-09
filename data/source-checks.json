@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-08T20:18:49.029545+00:00",
+  "checked_at": "2026-12-09T23:24:08.816890+00:00",
   "description": "Read-only evidence, rotating checks; failures never imply cancellation",
-  "checked_count": 34,
-  "eligible_count": 34,
+  "checked_count": 36,
+  "eligible_count": 36,
   "checks": {
     "my-darling-clementine-20261119": {
       "state": "confirmed",
@@ -129,163 +129,163 @@
     "geel-ran-over-rotzorg-20261210": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "dylan-leblanc-20261218": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "dewolff-full-moon-ritual-20270108": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "the-black-atlantic-20270120": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "noah-gundersen-20270123": {
       "state": "confirmed",
       "date": "2027-01-23",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://metropool.nl/agenda/noah-gundersen",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "vanwyck-20270127": {
       "state": "confirmed",
       "date": "2027-01-27",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/vanwyck-3/",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "vanderlinde-king-of-the-world-ruben-hoeke-20270129": {
       "state": "confirmed",
       "date": "2027-01-29",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/vanderlinde-king-of-the-world-ruben-hoeke/",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "steve-wynn-20270131": {
       "state": "confirmed",
       "date": "2027-01-31",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/steve-wynn/",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "wende-20270205": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "wende-20270206": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "jan-henk-de-groot-reinout-douma-tiepelzinneg-20270211": {
       "state": "confirmed",
       "date": "2027-02-11",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/jan-henk-de-groot-reinout-douma/",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "josh-ritter-solo-20270217": {
       "state": "confirmed",
       "date": "2027-02-17",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/josh-ritter/",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "tramhaus-20270219": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "jesper-lindell-20270220": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "jake-vaadeland-the-sturgeon-river-boys-20270223": {
       "state": "confirmed",
       "date": "2027-02-23",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/jake-vaadeland/",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "jake-vaadeland-20270224": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "the-tibbs-20270306": {
       "state": "confirmed",
       "date": "2027-03-06",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://metropool.nl/agenda/the-tibbs",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "truckfighters-20270307": {
       "state": "confirmed",
       "date": "2027-03-07",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://metropool.nl/agenda/truckfighters",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "after-easter-20270403": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "daniel-norgren-20270417": {
       "state": "confirmed",
       "date": "2027-04-17",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/daniel-norgren-2027/",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "felipe-baldomir-20270508": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "conor-mclain-20270520": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "mood-bored-20270521": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "rantanplan-20270522": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "bluefinger-festival-2027-20270919": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "davy-knowles-20270924": {
       "state": "confirmed",
       "date": "2027-09-24",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://metropool.nl/agenda/davy-knowles",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "trockener-kecks-20271105": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "suggestion-2026-11-22-jameswalshstarsailor": {
       "state": "confirmed",
@@ -442,44 +442,70 @@
     "suggestion-2026-12-10-haevn": {
       "state": "confirmed",
       "date": "2026-12-10",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://metropool.nl/agenda/haevn",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "suggestion-2026-12-11-nileguestsredsphereintrepidorecus": {
       "state": "confirmed",
       "date": "2026-12-11",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://metropool.nl/agenda/nile-guests-redsphere-intrepid-orecus",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "suggestion-2026-12-12-jettrebel": {
       "state": "confirmed",
       "date": "2026-12-12",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://metropool.nl/agenda/jett-rebel",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "suggestion-2026-12-12-maitehontele": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00"
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "suggestion-2026-12-12-tjolkeverything80s": {
       "state": "confirmed",
       "date": "2026-12-12",
-      "checked_at": "2026-12-08T20:18:49.029545+00:00",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
       "source_url": "https://metropool.nl/agenda/tjolk-everything-80s",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-08T20:18:49.029545+00:00"
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
     },
     "razorlight-20261208": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
       "checked_at": "2026-12-08T20:18:49.029545+00:00"
+    },
+    "suggestion-2026-12-16-metropoolmuziekquizhengelo": {
+      "state": "confirmed",
+      "date": "2026-12-16",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
+      "source_url": "https://metropool.nl/agenda/metropool-muziekquiz-hengelo-16-dec",
+      "event_status": "EventScheduled",
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
+    },
+    "sem-jansen-leif-de-leeuw-20270130": {
+      "state": "confirmed",
+      "date": "2027-01-30",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00",
+      "source_url": "https://www.drentmeester.nl/events/semjansenleifdeleeuw",
+      "event_status": "EventScheduled",
+      "last_confirmed_at": "2026-12-09T23:24:08.816890+00:00"
+    },
+    "the-teskey-brothers-20270918": {
+      "state": "unavailable",
+      "reason": "no_unique_matching_event_schema",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
+    },
+    "bluesz-more-festival-20271107": {
+      "state": "unavailable",
+      "reason": "no_unique_matching_event_schema",
+      "checked_at": "2026-12-09T23:24:08.816890+00:00"
     }
   },
   "alerts": []

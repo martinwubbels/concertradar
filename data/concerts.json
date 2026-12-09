@@ -1121,6 +1121,26 @@
       "id": "suggestion-2026-12-12-tjolkeverything80s"
     },
     {
+      "name": "Metropool Muziekquiz - Hengelo",
+      "date": "2026-12-16",
+      "venue": "Muziekcafé, Hengelo",
+      "city": "Hengelo",
+      "genre": "Muziek / nog niet ingedeeld",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Automatisch overgenomen van de officiële concertpagina. Muziekstijl, beoordeling, prijs en beschikbaarheid zelf controleren.",
+      "url": "https://metropool.nl/agenda/metropool-muziekquiz-hengelo-16-dec",
+      "link_status": "event_page",
+      "verification": "auto_verified_schema",
+      "availability_hint": null,
+      "source_checked_at": "2026-12-09T23:24:08.663636+00:00",
+      "source_venue": "Metropool",
+      "id": "suggestion-2026-12-16-metropoolmuziekquizhengelo"
+    },
+    {
       "id": "dylan-leblanc-20261218",
       "name": "Dylan LeBlanc + Barbara Forstner",
       "date": "2026-12-18",
@@ -1478,6 +1498,19 @@
       "verification": "historical_unverified",
       "link_status": "event_page",
       "link_source": "Official venue agenda"
+    },
+    {
+      "id": "sem-jansen-leif-de-leeuw-20270130",
+      "name": "Sem Jansen & Leif de Leeuw – The Guitar Museum",
+      "date": "2027-01-30",
+      "venue": "d’Rentmeester",
+      "city": "Valthermond",
+      "genre": "Americana / folk / country / blues",
+      "price": 22.5,
+      "url": "https://www.drentmeester.nl/events/semjansenleifdeleeuw",
+      "verification": "official_verified",
+      "link_status": "event_page",
+      "link_source": "Official organizer or artist"
     },
     {
       "id": "steve-wynn-20270131",
@@ -2370,6 +2403,20 @@
       "link_status": "venue_or_generic"
     },
     {
+      "id": "the-teskey-brothers-20270918",
+      "name": "The Teskey Brothers",
+      "date": "2027-09-18",
+      "venue": "Ziggo Dome",
+      "city": "Amsterdam",
+      "genre": "Soul / blues",
+      "price": 60.5,
+      "url": "https://friendlyfire.nl/events/the-teskey-brothers/",
+      "scope": "landelijk",
+      "verification": "official_verified",
+      "link_status": "event_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
       "id": "bluefinger-festival-2027-20270919",
       "name": "Bluefinger Festival 2027",
       "date": "2027-09-19",
@@ -2403,6 +2450,34 @@
       "url": "https://www.spotgroningen.nl/",
       "verification": "historical_unverified",
       "link_status": "venue_or_generic"
+    },
+    {
+      "id": "the-teskey-brothers-20270919",
+      "name": "The Teskey Brothers",
+      "date": "2027-09-19",
+      "venue": "Palladium",
+      "city": "Keulen",
+      "genre": "Soul / blues",
+      "price": null,
+      "url": "https://theteskeybrothers.os.fan/",
+      "scope": "internationaal",
+      "verification": "official_verified",
+      "link_status": "venue_or_generic",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "the-teskey-brothers-20270923",
+      "name": "The Teskey Brothers",
+      "date": "2027-09-23",
+      "venue": "Laeiszhalle · Großer Saal",
+      "city": "Hamburg",
+      "genre": "Soul / blues",
+      "price": null,
+      "url": "https://theteskeybrothers.os.fan/",
+      "scope": "internationaal",
+      "verification": "official_verified",
+      "link_status": "venue_or_generic",
+      "link_source": "Official organizer or artist"
     },
     {
       "id": "davy-knowles-20270924",
@@ -2506,6 +2581,19 @@
       "link_status": "venue_or_generic"
     },
     {
+      "id": "bluesz-more-festival-20271107",
+      "name": "Bluesz & More Festival",
+      "date": "2027-11-07",
+      "venue": "Hedon · Grote Zaal",
+      "city": "Zwolle",
+      "genre": "Blues / festival",
+      "price": 33,
+      "url": "https://productiehuis.hedon-zwolle.nl/voorstelling/33160/bluesz-more",
+      "verification": "official_verified",
+      "link_status": "event_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
       "id": "the-dead-south-20271127",
       "name": "The Dead South",
       "date": "2027-11-27",
@@ -2520,74 +2608,6 @@
       "reason": "Bluegrass met een eigen geluid.",
       "url": "https://www.spotgroningen.nl/",
       "link_status": "venue_or_generic"
-    },
-    {
-      "id": "the-teskey-brothers-20270918",
-      "name": "The Teskey Brothers",
-      "date": "2027-09-18",
-      "venue": "Ziggo Dome",
-      "city": "Amsterdam",
-      "genre": "Soul / blues",
-      "price": 60.5,
-      "url": "https://friendlyfire.nl/events/the-teskey-brothers/",
-      "scope": "landelijk",
-      "verification": "official_verified",
-      "link_status": "event_page",
-      "link_source": "Official organizer or artist"
-    },
-    {
-      "id": "the-teskey-brothers-20270919",
-      "name": "The Teskey Brothers",
-      "date": "2027-09-19",
-      "venue": "Palladium",
-      "city": "Keulen",
-      "genre": "Soul / blues",
-      "price": null,
-      "url": "https://theteskeybrothers.os.fan/",
-      "scope": "internationaal",
-      "verification": "official_verified",
-      "link_status": "venue_or_generic",
-      "link_source": "Official organizer or artist"
-    },
-    {
-      "id": "the-teskey-brothers-20270923",
-      "name": "The Teskey Brothers",
-      "date": "2027-09-23",
-      "venue": "Laeiszhalle · Großer Saal",
-      "city": "Hamburg",
-      "genre": "Soul / blues",
-      "price": null,
-      "url": "https://theteskeybrothers.os.fan/",
-      "scope": "internationaal",
-      "verification": "official_verified",
-      "link_status": "venue_or_generic",
-      "link_source": "Official organizer or artist"
-    },
-    {
-      "id": "bluesz-more-festival-20271107",
-      "name": "Bluesz & More Festival",
-      "date": "2027-11-07",
-      "venue": "Hedon · Grote Zaal",
-      "city": "Zwolle",
-      "genre": "Blues / festival",
-      "price": 33,
-      "url": "https://productiehuis.hedon-zwolle.nl/voorstelling/33160/bluesz-more",
-      "verification": "official_verified",
-      "link_status": "event_page",
-      "link_source": "Official organizer or artist"
-    },
-    {
-      "id": "sem-jansen-leif-de-leeuw-20270130",
-      "name": "Sem Jansen & Leif de Leeuw – The Guitar Museum",
-      "date": "2027-01-30",
-      "venue": "d’Rentmeester",
-      "city": "Valthermond",
-      "genre": "Americana / folk / country / blues",
-      "price": 22.5,
-      "url": "https://www.drentmeester.nl/events/semjansenleifdeleeuw",
-      "verification": "official_verified",
-      "link_status": "event_page",
-      "link_source": "Official organizer or artist"
     }
   ]
 }
