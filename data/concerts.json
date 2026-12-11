@@ -2628,6 +2628,57 @@
       "reason": "Bluegrass met een eigen geluid.",
       "url": "https://www.spotgroningen.nl/",
       "link_status": "venue_or_generic"
+    },
+    {
+      "id": "editors-20270218-amsterdam",
+      "name": "Editors + Big Sleep",
+      "date": "2027-02-18",
+      "venue": "Ziggo Dome",
+      "city": "Amsterdam",
+      "genre": "Indierock",
+      "price": 50.49,
+      "url": "https://www.mojo.nl/concerten/editors",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "Officieel bevestigd door organisator.",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null
+    },
+    {
+      "id": "greenleaf-20261217-groningen",
+      "name": "Greenleaf + 22AD",
+      "date": "2026-12-17",
+      "venue": "VERA · Mainstage",
+      "city": "Groningen",
+      "genre": "Stonerrock",
+      "price": 23,
+      "url": "https://www.vera-groningen.nl/events/greenleaf-2026/",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "Officieel bevestigd door organisator.",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null
+    },
+    {
+      "id": "etalage-roots-folk-20261216",
+      "name": "De Etalage Roots/Folk: Jenta, Lily Franc en Baby Condor",
+      "date": "2026-12-16",
+      "venue": "Hedon · Kleine Zaal",
+      "city": "Zwolle",
+      "genre": "Roots / folk",
+      "price": 0,
+      "url": "https://hedon-zwolle.nl/voorstelling/33137/de-etalage-rootsfolk",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "Officieel bevestigd door organisator.",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null
     }
   ]
 }
