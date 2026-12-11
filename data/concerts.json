@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "events": [
     {
       "id": "early-james-20261116",
@@ -1119,6 +1119,26 @@
       "source_checked_at": "2026-12-06T17:01:11.148740+00:00",
       "source_venue": "Metropool",
       "id": "suggestion-2026-12-12-tjolkeverything80s"
+    },
+    {
+      "name": "Metropool Muziekquiz - Enschede",
+      "date": "2026-12-16",
+      "venue": "Muziekcafé, Enschede",
+      "city": "Enschede",
+      "genre": "Muziek / nog niet ingedeeld",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Automatisch overgenomen van de officiële concertpagina. Muziekstijl, beoordeling, prijs en beschikbaarheid zelf controleren.",
+      "url": "https://metropool.nl/agenda/metropool-muziekquiz-enschede-16-dec",
+      "link_status": "event_page",
+      "verification": "auto_verified_schema",
+      "availability_hint": null,
+      "source_checked_at": "2026-12-11T01:28:35.961399+00:00",
+      "source_venue": "Metropool",
+      "id": "suggestion-2026-12-16-metropoolmuziekquizenschede"
     },
     {
       "name": "Metropool Muziekquiz - Hengelo",
