@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T23:40:51.759240+00:00",
+  "generated_at": "2026-12-11T01:56:02.486612+00:00",
   "type": "unverified_changes_only",
   "description": "Candidates for manual verification. Absence is not confirmation of unchanged data.",
   "stats": {
-    "checked": 36,
+    "checked": 35,
     "matched": 15,
-    "unreadable": 21,
+    "unreadable": 20,
     "mismatch": 2
   },
   "alerts": [
@@ -15,7 +15,7 @@
       "date": "2026-12-18",
       "url": "https://www.spotgroningen.nl/programma/dylan-leblanc-3/",
       "description": "Officiële metadata meldt uitverkocht",
-      "checked_at": "2026-12-09T23:40:37.184644+00:00"
+      "checked_at": "2026-12-11T01:55:38.255163+00:00"
     },
     {
       "id": "dewolff-full-moon-ritual-20270108",
@@ -23,7 +23,7 @@
       "date": "2027-01-08",
       "url": "https://www.spotgroningen.nl/programma/dewolff-8/",
       "description": "Prijs eerder €28, pagina €49.0; Officiële metadata meldt uitverkocht",
-      "checked_at": "2026-12-09T23:40:38.290523+00:00"
+      "checked_at": "2026-12-11T01:55:39.455660+00:00"
     }
   ]
 }
