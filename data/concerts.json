@@ -2679,6 +2679,23 @@
       "link_status": "event_page",
       "verification": "official_verified",
       "availability_hint": null
+    },
+    {
+      "id": "the-scratch-20261212-hoogeveen",
+      "name": "The Scratch + DUG",
+      "date": "2026-12-12",
+      "venue": "Het Podium",
+      "city": "Hoogeveen",
+      "genre": "Folkmetal / rock",
+      "price": 19,
+      "url": "https://hetpodium.nl/agenda/the-scratch-dug",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "Officieel bevestigd door organisator.",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null
     }
   ]
 }
