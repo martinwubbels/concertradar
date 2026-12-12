@@ -2909,6 +2909,57 @@
       "link_status": "venue_or_generic",
       "verification": "official_verified",
       "availability_hint": null
+    },
+    {
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "Officieel bevestigd door organisator.",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null,
+      "id": "jason-staal-20261213-eext",
+      "name": "Jason Staal",
+      "date": "2026-12-13",
+      "venue": "Atelier Geke Hoogstins",
+      "city": "Eext",
+      "genre": "Singer-songwriter",
+      "price": 15,
+      "url": "https://gekehoogstins.nl/exposities-evenementen/concerten-natuurtuin-en-galerie/"
+    },
+    {
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "Officieel bevestigd door organisator.",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null,
+      "id": "winterroots-20261219-zwolle",
+      "name": "WinterRoots: Blues & Roots",
+      "date": "2026-12-19",
+      "venue": "Grote Kerkplein",
+      "city": "Zwolle",
+      "genre": "Blues / roots / swing",
+      "price": 0,
+      "url": "https://deverhalenboot.nl/winterroots/"
+    },
+    {
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "Officieel bevestigd door organisator.",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null,
+      "id": "winterroots-20261220-zwolle",
+      "name": "WinterRoots: The Big Night Out",
+      "date": "2026-12-20",
+      "venue": "Grote Kerkplein",
+      "city": "Zwolle",
+      "genre": "Blues / roots / swing",
+      "price": 0,
+      "url": "https://deverhalenboot.nl/winterroots/"
     }
   ]
 }
