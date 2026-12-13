@@ -2980,6 +2980,23 @@
       "reason": "Bluegrass met een eigen geluid.",
       "url": "https://www.spotgroningen.nl/",
       "link_status": "venue_or_generic"
+    },
+    {
+      "id": "daniel-lohues-holland-baroque-emmen-20271210",
+      "name": "Daniël Lohues & Holland Baroque – Advent",
+      "date": "2027-12-10",
+      "venue": "ATLAS Theater · Grote Zaal",
+      "city": "Emmen",
+      "genre": "Streektaal / kleinkunst / barok",
+      "price": 36,
+      "quality": null,
+      "value": null,
+      "priority": "",
+      "match": "",
+      "reason": "Vanafprijs; samenwerking met Holland Baroque, met bestaand en nieuw repertoire.",
+      "url": "https://www.atlastheater.nl/voorstellingen/advent-daniel-lohues-en-holland-baroque-10-dec/",
+      "link_status": "event_page",
+      "availability_hint": "Ticketverkoop geopend; voorraad onbekend"
     }
   ]
 }
