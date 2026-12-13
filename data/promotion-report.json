@@ -1,21 +1,32 @@
 {
-  "generated_at": "2026-12-13T00:00:36.192151+00:00",
+  "generated_at": "2026-12-13T23:45:10.464826+00:00",
   "description": "Only strict official music event matches auto-added; all others remain separate.",
-  "checked_records": 118,
-  "approved": 1,
+  "checked_records": 101,
+  "approved": 3,
   "skipped": {
     "missing_name_venue_or_city": 16,
-    "unconfirmed_schema": 86,
-    "not_approved_specific_event_url": 13,
+    "unconfirmed_schema": 67,
     "nonmusic_keyword": 1,
-    "past_event": 1
+    "not_approved_specific_event_url": 14
   },
   "added": [
     {
-      "id": "suggestion-2026-12-18-loeckeprelease",
-      "name": "Loeck EP Release",
-      "date": "2026-12-18",
-      "url": "https://metropool.nl/agenda/loeck-ep-release"
+      "id": "suggestion-2026-12-19-ricomambo",
+      "name": "Rico Mambo",
+      "date": "2026-12-19",
+      "url": "https://metropool.nl/agenda/rico-mambo"
+    },
+    {
+      "id": "suggestion-2026-12-19-blackbirdkerstshow",
+      "name": "Blackbird Kerstshow",
+      "date": "2026-12-19",
+      "url": "https://metropool.nl/agenda/blackbird-kerstshow"
+    },
+    {
+      "id": "suggestion-2026-12-19-callitoffplaystaylorswift",
+      "name": "Call It Off plays Taylor Swift",
+      "date": "2026-12-19",
+      "url": "https://metropool.nl/agenda/call-it-off-plays-taylor-swift"
     }
   ]
 }
