@@ -2144,6 +2144,22 @@
       "link_status": "venue_or_generic"
     },
     {
+      "id": "davy-knowles-grolloo-20270228",
+      "name": "Davy Knowles",
+      "date": "2027-02-28",
+      "venue": "Café Hofsteenge",
+      "city": "Grolloo",
+      "genre": "Bluesrock / roots",
+      "price": 17.5,
+      "quality": null,
+      "value": null,
+      "priority": "",
+      "match": "",
+      "reason": "Sunday Blues",
+      "url": "https://hofsteengegrolloo.nl/events/hofsteenges-sunday-blues-davy-knowles/",
+      "link_status": "event_page"
+    },
+    {
       "id": "elles-bailey-20270306",
       "name": "Elles Bailey",
       "date": "2027-03-06",
@@ -2414,6 +2430,22 @@
       "availability_hint": null
     },
     {
+      "id": "danny-bryant-grolloo-20270328",
+      "name": "Danny Bryant",
+      "date": "2027-03-28",
+      "venue": "Café Hofsteenge",
+      "city": "Grolloo",
+      "genre": "Bluesrock",
+      "price": 17.5,
+      "quality": null,
+      "value": null,
+      "priority": "",
+      "match": "",
+      "reason": "Sunday Blues",
+      "url": "https://hofsteengegrolloo.nl/events/hofsteenges-sunday-blues-danny-bryant/",
+      "link_status": "event_page"
+    },
+    {
       "id": "after-easter-20270403",
       "name": "After Easter Festival",
       "date": "2027-04-03",
@@ -2497,6 +2529,22 @@
       "link_status": "event_page_unverified"
     },
     {
+      "id": "dom-martin-grolloo-20270418",
+      "name": "Dom Martin – A Taste of Rory",
+      "date": "2027-04-18",
+      "venue": "Café Hofsteenge",
+      "city": "Grolloo",
+      "genre": "Bluesrock",
+      "price": 17.5,
+      "quality": null,
+      "value": null,
+      "priority": "",
+      "match": "",
+      "reason": "Sunday Blues",
+      "url": "https://hofsteengegrolloo.nl/events/hofsteenges-sunday-blues-dom-martin/",
+      "link_status": "event_page"
+    },
+    {
       "id": "richard-thompson-20270423",
       "name": "Richard Thompson",
       "date": "2027-04-23",
@@ -2564,6 +2612,22 @@
       "url": "https://www.a-theater.nl/",
       "verification": "historical_unverified",
       "link_status": "venue_or_generic"
+    },
+    {
+      "id": "meryn-bevelander-grolloo-20270509",
+      "name": "Meryn Bevelander",
+      "date": "2027-05-09",
+      "venue": "Café Hofsteenge",
+      "city": "Grolloo",
+      "genre": "Bluesrock",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "",
+      "match": "",
+      "reason": "Sunday Blues",
+      "url": "https://hofsteengegrolloo.nl/events/hofsteenge-sunday-blues-the-blues-bones/",
+      "link_status": "event_page"
     },
     {
       "id": "conor-mclain-20270520",
@@ -2773,6 +2837,22 @@
       "url": "https://www.emslandarena.com/",
       "verification": "historical_unverified",
       "link_status": "venue_or_generic"
+    },
+    {
+      "id": "grolloo-blues-festival-20270806",
+      "name": "Grolloo Blues Festival",
+      "date": "2027-08-06",
+      "venue": "Grolloo Blues Festival",
+      "city": "Grolloo",
+      "genre": "Blues / bluesrock / soul / roots",
+      "price": null,
+      "quality": null,
+      "value": null,
+      "priority": "",
+      "match": "",
+      "reason": "Festival op 6 en 7 augustus 2027; line-up niet bevestigd.",
+      "url": "https://hofsteengegrolloo.nl/grolloo-bluesfestival-2027/",
+      "link_status": "event_page"
     },
     {
       "id": "the-teskey-brothers-20270918",
