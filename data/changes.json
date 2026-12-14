@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T00:29:57.939577+00:00",
+  "generated_at": "2026-12-14T00:04:59.288211+00:00",
   "type": "unverified_changes_only",
   "description": "Candidates for manual verification. Absence is not confirmation of unchanged data.",
   "stats": {
-    "checked": 42,
-    "matched": 22,
-    "unreadable": 20,
+    "checked": 48,
+    "matched": 24,
+    "unreadable": 24,
     "mismatch": 2
   },
   "alerts": [
@@ -15,7 +15,7 @@
       "date": "2027-01-08",
       "url": "https://www.spotgroningen.nl/programma/dewolff-8/",
       "description": "Prijs eerder €28, pagina €49.0; Officiële metadata meldt uitverkocht",
-      "checked_at": "2026-12-13T00:28:55.504295+00:00"
+      "checked_at": "2026-12-14T00:04:19.196244+00:00"
     },
     {
       "id": "dylan-leblanc-20261218",
@@ -23,7 +23,7 @@
       "date": "2026-12-18",
       "url": "https://www.spotgroningen.nl/programma/dylan-leblanc-3/",
       "description": "Officiële metadata meldt uitverkocht",
-      "checked_at": "2026-12-13T00:29:55.607031+00:00"
+      "checked_at": "2026-12-14T00:04:56.520601+00:00"
     }
   ]
 }
