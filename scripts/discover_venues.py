@@ -8,7 +8,7 @@ No third-party packages, accounts, secrets or paid APIs required.
 """
 import json
 import os
-from extract_event_details import Metadata, walk
+from extract_event_details import Metadata, walk, parse_html
 import re
 import urllib.error
 import urllib.parse
@@ -28,14 +28,14 @@ VENUES = [
     ("Metropool", "https://metropool.nl/agenda/"),
     ("De Amer", "https://www.cafedeamer.nl/programma/"),
     ("d'Rentmeester", "https://www.drentmeester.nl/agenda"),
-    ("De Vegafabriek", "https://www.devegafabriek.nl/"),
+    ("De Vegafabriek", "https://www.devegafabriek.nl/muzikaal-menu/"),
     ("Podium34", "https://www.podium34.nl/concerten/"),
     ("Klein Paradiso", "https://delibre.nl/klein-paradiso/"),
     ("Nijend24", "https://www.nijend24.nl/agenda/"),
     ("Podium Zuidhaege", "https://podiumzuidhaege.nl/programma/"),
     ("De Tamboer", "https://detamboer.nl/programma"),
     ("ATLAS Theater", "https://www.atlastheater.nl/"),
-    ("DNK Assen", "https://www.dnk.nl/"),
+    ("DNK Assen", "https://denieuwekolk.nl/theater/agenda"),
     ("Alte Weberei Nordhorn", "https://alteweberei.de/programm/"),
     ("EmslandArena Lingen", "https://www.emslandarena.com/"),
     ("Theater Meppen", "https://www.meppen-theater.de/termine/liste/"),
@@ -102,6 +102,9 @@ def agenda_links(html):
                     parser.links.append((node["url"], str(node.get("name") or "")))
         except ValueError:
             continue
+    # VERA nests ticket buttons inside its event anchors.
+    for href in re.findall(r'<a[^>]*class="event-link [^"]*"[^>]*href="([^"]+)"', html):
+        parser.links.append((href.replace("&amp;", "&"), ""))
     return parser.links
 
 
@@ -127,6 +130,12 @@ def collect(name, page):
             warning = "Paginering afgebroken: " + type(err).__name__
             break
         host = urllib.parse.urlsplit(base).hostname or ""
+        if name in {"De Vegafabriek", "Klein Paradiso"}:
+            rows, _ = parse_html(html, base)
+            return Scan([dict(url=base, title=name, venue=name, discovery_source=page,
+                              review_priority="review", shared_programme=True)] if rows else [])
+        if name == "Poppunt Drenthe" and "jamr.live/embed/agenda/" in html:
+            warning = "Externe Jamr-agenda zonder leesbare evenementlinks"
         # Metropool appends HTML fragments when visitors scroll down.
         if host == "metropool.nl" and "ticket-row" in html:
             numbers = re.findall(r'data-current-page="(\d+)"', html)
@@ -159,14 +168,19 @@ def select_links(name, page, links):
             continue
         url=href
         parsed=urllib.parse.urlsplit(url)
-        if parsed.scheme!="https" or EXCLUDE.search(parsed.path):
+        if parsed.scheme!="https" or "/bestel/" in parsed.path.lower() or EXCLUDE.search(parsed.path):
             continue
         path=parsed.path.lower()
+        if name == "DNK Assen" and not re.fullmatch(r"/theater/agenda/[^/]+/?", path):
+            continue
+        if name == "EmslandArena Lingen" and ("art_" in path or "vorverkaufsstellen" in path):
+            continue
+        zuid = name == "Podium Zuidhaege" and path.startswith("/a/")
         vera = name == "VERA Groningen" and "?post_type=events&p=" in normalize(url)
         nijend = (name == "Nijend24" and title.isupper() and
                   re.fullmatch(r"/[a-z0-9-]+/", path) and
                   path not in {"/over/", "/maillijst/", "/gegevens/", "/bezoekersvoorwaarden/"})
-        if path.rstrip("/").endswith(("/reserveren", "/voorstellingen", "/concerten")) or GENERIC.search(parsed.path) or not (vera or nijend or any(p in path for p in PATTERNS)):
+        if path.rstrip("/").endswith(("/reserveren", "/voorstellingen", "/concerten")) or GENERIC.search(parsed.path) or not (zuid or vera or nijend or any(p in path for p in PATTERNS)):
             continue
         if path.rstrip("/") in ("/agenda","/programma","/events","/event","/concert","/veranstaltungen"):
             continue
@@ -205,7 +219,7 @@ def main():
             else:
                 by_venue[name] = []
                 next_cursor[name] = 0
-            issue = getattr(found, "warning", "") if found else "Geen evenementlinks gevonden"
+            issue = getattr(found, "warning", "") or ("" if found else "Geen evenementlinks gevonden")
             status[name] = {
                 "status": "warning" if issue else "ok", "reason": issue, "url": url, "checked_at": now,
                 "last_ok_at": previous_ok if issue else now, "links_seen": len(found),

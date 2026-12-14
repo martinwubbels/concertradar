@@ -122,6 +122,7 @@ def eligible(raw,today):
         availability=None
     return {
         "name":name,"date":day,"venue":venue,"city":city,
+        "event_kind": "festival" if raw.get("category") == "Festival" or "Festival" in types else "concert",
         "genre":raw.get("genre") or "Muziek / nog niet ingedeeld",
         "price":price,"quality":None,"value":None,
         "priority":"UITVERKOCHT" if availability=="SoldOut" else "NIEUW · CONTROLEREN",

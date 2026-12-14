@@ -1446,7 +1446,7 @@ function newEntrySource(item){
 const MASTER_REVIEW_WORKFLOW='https://github.com/martinwubbels/concertradar/actions/workflows/review-candidate.yml';
 function candidateEvidence(e){
  const types=Array.isArray(e.schema_types)?e.schema_types:[];
- const kind=e.source_method==='official_html'?'Officiële webpagina zonder evenementenschema':types.includes('MusicEvent')?'MusicEvent-gegevens':types.includes('Festival')?'Festivalschema':
+ const kind=e.location_inferred?'Evenementenschema zonder podium':e.source_method==='official_html'?'Officiële webpagina zonder evenementenschema':types.includes('MusicEvent')?'MusicEvent-gegevens':types.includes('Festival')?'Festivalschema':
   types.includes('TheaterEvent')?'Algemeen theaterschema':'Algemeen evenementenschema';
  const check=e.source_checked_at?String(e.source_checked_at).slice(0,10):'datum niet beschikbaar';
  const city=e.city_source==='venue_location'?'Plaats afgeleid van de bekende podiumlocatie':'';
@@ -1511,9 +1511,10 @@ function watchMarkup(){
 function extractionMarkup(name){
  const data=typeof discoveryAudit==='undefined'?null:discoveryAudit?.coverage;
  const v=data?.latest?.venues?.[name];
+ if(!v)return ' · Extractie niet gecontroleerd';
  const audit=data?.audit;
  const missing=audit?.venues?.[name]?.missing||[];
- return (v?' · '+Number(v.checked)+' gecontroleerd · '+Number(v.failed)+' zonder volledige extractie · '+Number(v.pending)+' open':'')+
+ return ' · '+Number(v.events||0)+' evenementen · '+Number(v.checked)+' pagina’s gecontroleerd · '+Number(v.failed)+' zonder bruikbaar resultaat · '+Number(v.pending)+' open'+
   (missing.length?' · Geen datum gevonden in audit van '+h(audit.start)+' voor '+h(missing.join(', ')):'');
 }
 function sourceCoverageMarkup(){
@@ -1523,20 +1524,22 @@ function sourceCoverageMarkup(){
  const audit=typeof discoveryAudit==='undefined'?null:discoveryAudit?.coverage?.latest;
  const ok=entries.filter(([name,v])=>{
   const row=audit?.venues?.[name];
-  return row?row.status==='ok'&&(!row.checked||row.failed<row.checked):v.status==='ok'&&v.links_seen>0;
+  return row?.status==='ok'&&row.checked>0&&row.failed<row.checked;
  }).length;
  const failed=entries.length-ok;
  return '<details class="source-coverage"><summary>Broncontrole: '+ok+'/'+entries.length+
-  ' podia met resultaat'+(failed?' · '+failed+' aandacht nodig':'')+
+  ' podia met bruikbare extracties'+(failed?' · '+failed+' aandacht nodig':'')+
   (audit?' · '+h(audit.start):data.generated_at?' · '+h(data.generated_at.slice(0,10)):'')+'</summary>'+
   '<p>Een bereikbare agenda betekent alleen dat links konden worden gelezen. Niet dat alle concerten gevonden of bevestigd zijn.</p>'+
-  '<div class="source-venues">'+entries.map(([name,v])=>
-   '<div class="source-venue"><strong>'+h(name)+'</strong><span>'+
-   ((audit?.venues?.[name]||v).status==='failed'?'Niet bereikbaar':Number(audit?.venues?.[name]?.links_seen??v.links_seen??0)+' links'+(!(audit?.venues?.[name]?.links_seen??v.links_seen)?' · Waarschuwing, geen evenementen':''))+
-   (v.last_ok_at?' · laatst gelukt '+h(String(v.last_ok_at).slice(0,10)):'')+
+  '<div class="source-venues">'+entries.map(([name,original])=>{
+   const v={...original,...audit?.venues?.[name]};
+   return '<div class="source-venue"><strong>'+h(name)+'</strong><span>'+
+   (v.status==='failed'?'Niet bereikbaar':Number(v.links_seen||0)+' links'+
+     (!v.links_seen?' · Waarschuwing, geen evenementen':v.checked>0&&v.failed>=v.checked?' · Waarschuwing, alle extracties mislukt':''))+
+   (v.last_ok_at?' · agenda gelezen '+h(String(v.last_ok_at).slice(0,10)):'')+
    extractionMarkup(name)+(v.reason?' · '+h(String(v.reason).slice(0,100)):'')+
    '</span>'+(v.url&&/^https:\/\//.test(v.url)?'<a href="'+h(v.url)+'" target="_blank" rel="noopener noreferrer">Podiumagenda</a>':'')+
-   '</div>').join('')+'</div></details>';
+   '</div>';}).join('')+'</div></details>';
 }
 function reviewQueueIntro(){
  const items=[...newOverviewData().concerts,...newOverviewData().festivals]
@@ -1557,6 +1560,8 @@ function newEntryMarkup(item){
   '<h3>'+h(e.name)+'</h3>'+
   '<p class="new-event-where">'+h(dt(e.date))+' · '+h(e.venue||e.source_venue||'Podium onbekend')+
    (e.city?' · '+h(e.city):'')+'</p>'+
+  (e.cover_review?'<p class="new-evidence">Tribute of cover · uitvoering beoordelen</p>':'')+
+  (e.location_inferred?'<p class="new-evidence">Locatie afgeleid van de agenda · controleren</p>':'')+
   (item.origin==='candidate'?'<p class="new-evidence">'+h(candidateEvidence(e))+'</p>':'')+
   '<p class="new-event-meta">'+(item.seenAt?'Opgenomen in radar: '+h(String(item.seenAt).slice(0,10))+' · ':'')+
    (e.price==null?'Prijs niet bekend':'Bronprijs '+euro(e.price)+' (niet live)')+'</p>'+
@@ -1819,7 +1824,7 @@ function dashboardSuggestionEntries(){
    .map(suggestionIdentity)
  );
  const eligible=e=>e&&e.date>=today&&statusOf(e)===''&&!alreadyHandled.has(suggestionIdentity(e))
-  &&!/(?:\btribute(?:band|show|s)?\b|\bcover(?:band|s)?\b|\bplays\b|\bsings\b|the music of|eerbetoon aan|ode aan)/i.test(e.name)
+  &&!e.cover_review&&!/(?:\btribute(?:band|show|s)?\b|\bcover(?:band|s)?\b|\bplays\b|\bsings\b|the music of|eerbetoon aan|ode aan)/i.test(e.name)
   &&!sourceNeedsAttention(e)&&e.availability_hint!=='SoldOut'&&e.priority!=='UITVERKOCHT';
  const scoreCompare=(a,b)=>tasteResult(b).score-tasteResult(a).score||
   a.date.localeCompare(b.date)||a.name.localeCompare(b.name,'nl');

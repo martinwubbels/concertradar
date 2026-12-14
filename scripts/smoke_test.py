@@ -138,4 +138,5 @@ subprocess.run(["python","-m","unittest","discover","-s","scripts","-p","test_re
 subprocess.run(["python","-m","unittest","discover","-s","scripts","-p","test_discovery_feed.py","-v"],cwd=ROOT,check=True)
 subprocess.run(["python","-m","unittest","discover","-s","scripts","-p","test_v3.py","-v"],cwd=ROOT,check=True)
 subprocess.run(["node","scripts/test_v3.cjs"],cwd=ROOT,check=True)
+subprocess.run(["python","-m","unittest","discover","-s","scripts","-p","test_venue_pages.py","-v"],cwd=ROOT,check=True)
 print("ConcertRadar smoke tests passed:",len(concerts),"catalog records")

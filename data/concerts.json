@@ -3066,6 +3066,7 @@
     },
     {
       "name": "Booster Showcasefestival",
+      "event_kind": "festival",
       "date": "2027-04-02",
       "venue": "Saxion Stage, Enschede",
       "city": "Enschede",
@@ -3102,6 +3103,7 @@
     },
     {
       "name": "Booster Showcasefestival",
+      "event_kind": "festival",
       "date": "2027-04-03",
       "venue": "Leffe Stage, Enschede",
       "city": "Enschede",

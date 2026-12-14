@@ -121,11 +121,10 @@ def main():
                     except ValueError:
                         continue
                     dates.add(day[:7])
-                if COVER.search(title):
-                    continue
                 count += 1
                 items.setdefault((source, title.casefold(), day),
-                                 dict(source=source, title=title[:160], date=day, url=url))
+                                 dict(source=source, title=title[:160], date=day, url=url,
+                                      cover_review=bool(COVER.search(title))))
             sources[source] = dict(count=count, months=sorted(dates),
                                    issue=error or ("" if dates else "Geen gedateerde resultaten"))
     output = dict(checked=str(today), until=str(until), sources=sources,

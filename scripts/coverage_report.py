@@ -15,11 +15,30 @@ def coverage(discovery, review, catalog, today, full):
     for name, venue in discovery["venues"].items():
         rows = [r for r in review["results"] if r.get("source_venue") == name]
         checked = {r["source_url"] for r in rows}
-        usable = {r["source_url"] for r in rows if r.get("confidence") in ("review_html", "review_schema")}
-        dates = [r.get("date", "") for r in rows if r["source_url"] in usable]
+        valid = []
+        for r in rows:
+            if (r.get("confidence") not in ("review_html", "review_schema")
+                    or not r.get("name") or not r.get("venue") or r.get("cancelled")):
+                continue
+            try:
+                day = date.fromisoformat(r.get("date") or "")
+            except ValueError:
+                continue
+            if today <= day <= end:
+                valid.append(r)
+        usable = {r["source_url"] for r in valid}
+        events = {(r["name"].casefold().strip(), r["date"]) for r in valid}
+        dates = [r["date"] for r in valid]
         dates += [e["date"] for e in catalog["events"] if e.get("source_venue") == name]
         seen = {d[:7] for d in dates if str(today) <= d <= str(end)}
-        report[name] = dict(status=venue["status"], links_seen=venue.get("links_seen", 0), reason=venue.get("reason", ""),
+        status = venue["status"]
+        reason = venue.get("reason", "")
+        if status != "failed" and not usable:
+            status = "warning"
+            reason = ("Geen bruikbare extracties binnen de scanperiode" if checked
+                      else reason or "Geen detailpagina gecontroleerd")
+        report[name] = dict(status=status, links_seen=venue.get("links_seen", 0), reason=reason,
+                            events=len(events), url=venue.get("url", ""),
                             checked=len(checked), failed=len(checked - usable),
                             pending=max(0, venue["candidate_links"] - len(checked)),
                             missing=[m for m in months if m not in seen])

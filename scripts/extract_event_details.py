@@ -5,11 +5,13 @@ JSON-LD schema.org MusicEvent/Event provides names/dates/venues/offers.
 Other pages may omit fields; these stay unverified. Never invent availability.
 """
 import json
+from venue_pages import programme, fill_location
 from http.client import HTTPException
 import os
 from concurrent.futures import ThreadPoolExecutor
 import re
 import urllib.error
+import time
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
@@ -189,13 +191,32 @@ def hedon_html_event(page, url, today):
             "date_year_inferred": year is None, "description": "Kandidaat uit de zichtbare officiële concertpagina; datum en tickets controleren."}
 
 def read_page(url):
+    try:
+        return fetch_page(url)
+    except urllib.error.HTTPError as error:
+        if error.code not in (502, 503, 504):
+            raise
+        time.sleep(2)
+        return fetch_page(url)
+
+
+def fetch_page(url):
     req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=9) as response:
         if "html" not in response.headers.get("Content-Type", "").lower():
             return [], "not_html"
         final_url = response.geturl()
         html = response.read(4_000_000).decode("utf-8", "replace")
-    if urllib.parse.urlsplit(final_url).hostname.removeprefix("www.") != urllib.parse.urlsplit(url).hostname.removeprefix("www."):
+    start, end = map(urllib.parse.urlsplit, (url, final_url))
+    if end.hostname.removeprefix("www.") != start.hostname.removeprefix("www."):
+        # De Tamboer also lists Het Podium concerts. Keep cross-site evidence provisional.
+        if (start.hostname == "detamboer.nl" and end.hostname == "hetpodium.nl"
+                and end.scheme == "https" and end.path.startswith("/agenda/")
+                and start.path.rstrip("/").split("/")[-1] == end.path.rstrip("/").split("/")[-1]):
+            rows, issue = parse_html(html, final_url)
+            for row in rows:
+                row.update(confidence="review_html", source_method="official_html")
+            return rows, issue
         return [], "redirect_other_host"
     return parse_html(html, final_url)
 
@@ -285,7 +306,10 @@ def parse_html(html, final_url):
                     category = m.categories.get(compact_name(str(event["name"])))
                     if category:
                         event["category"], event["genre"] = category
+                fill_location(event, final_url, html)
                 found.append(event)
+    if not found:
+        found = programme(html, m, final_url, datetime.now(timezone.utc).date())
     if not found:
         fallback = hedon_html_event(m, final_url, datetime.now(timezone.utc).date())
         if fallback:
