@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build an explicitly UNVERIFIED discovery feed, separate from the masterlist."""
 import html
+from quality import COVER
 import json
 import re
 import unicodedata
@@ -24,7 +25,7 @@ VENUE_CITIES = {
 }
 
 EXCLUDE = re.compile(
-    r"\b(cabaret|musical|tribute|tributes|sings coldplay|rolling stones|theatercollege|"
+    r"\b(sport|film of expositie|informatief|dans|inleiding|cabaret|musical|theatercollege|"
     r"comed(y|ie)|stand.up|talkshow|kinder(show|theater)|juf braaksel|"
     r"lezing|rondleiding|workshop|hotel 3|student liedduo competition|"
     r"bert visscher|claudia de breij|het nationale theater|theater oostpool|nederlands dans theater|jimmy carr|david linszen)\b", re.I
@@ -36,7 +37,10 @@ def norm(s):
 
 def cleanurl(s):
     p = urlsplit(str(s or ""))
-    return (p.netloc.lower().removeprefix("www.") + p.path.rstrip("/")).lower()
+    key = (p.netloc.lower().removeprefix("www.") + p.path.rstrip("/")).lower()
+    if p.hostname == "www.vera-groningen.nl":
+        key += "?" + p.query
+    return key
 
 def build():
     review = json.loads(REVIEW.read_text(encoding="utf-8"))
@@ -56,6 +60,8 @@ def build():
     # Existing feed entries were known no later than its last generation.
     previous_cutoff = previous.get("updated_at") or now
     for raw in review.get("results", []):
+        if raw.get("cancelled") or EXCLUDE.search(raw.get("genre") or ""):
+            continue
         is_html = raw.get("confidence") == "review_html" and raw.get("source_method") == "official_html"
         if raw.get("confidence") != "review_schema" and not is_html:
             continue
@@ -73,10 +79,10 @@ def build():
         if urlsplit(url).scheme != "https" or not urlsplit(url).hostname:
             continue
         key = (norm(name), day)
-        if key in known_names or cleanurl(url) in known_urls or key in seen or cleanurl(url) in seen_urls:
+        if key in known_names or cleanurl(url) in known_urls or key in seen or (cleanurl(url), day) in seen_urls:
             continue
         seen.add(key)
-        seen_urls.add(cleanurl(url))
+        seen_urls.add((cleanurl(url), day))
         source_venue = str(raw.get("source_venue") or "")
         parsed_city = html.unescape(str(raw.get("city") or "")).strip()
         city = parsed_city or VENUE_CITIES.get(source_venue, "")
@@ -100,6 +106,9 @@ def build():
             "date_year_inferred": bool(raw.get("date_year_inferred")),
             "source_checked_at": review.get("generated_at") or now,
             "verification": "candidate_unverified",
+            "cover_review": any(COVER.search(str(v or "")) for v in
+                                (name, raw.get("genre"), raw.get("subtitle"))),
+            "location_inferred": bool(raw.get("location_inferred")),
             "url": url, "price": price,
             "availability_hint": raw.get("availability"),
             "review_required": True,
@@ -114,16 +123,20 @@ def build():
         if not (prior.get("id") and name and prior.get("venue") and urlsplit(url).scheme == "https"
                 and urlsplit(url).hostname and re.fullmatch(r"\d{4}-\d{2}-\d{2}", day)):
             continue
-        if day < today or EXCLUDE.search(name) or key in seen or key in known_names or cleanurl(url) in known_urls or cleanurl(url) in seen_urls:
+        if day < today or EXCLUDE.search(name) or key in seen or key in known_names or cleanurl(url) in known_urls or (cleanurl(url), day) in seen_urls:
             continue
         seen.add(key)
-        seen_urls.add(cleanurl(url))
-        found.append(prior)
+        seen_urls.add((cleanurl(url), day))
+        found.append({**prior, "cover_review": bool(prior.get("cover_review") or COVER.search(name))})
     found.sort(key=lambda e: (e["date"], e["name"]))
+    active = {e["id"] for e in found}
     output = {
         "updated_at": now,
         "status": "suggestions_not_confirmed_or_ranked",
         "events": found,
+        # Keep older IDs and first-seen timestamps accessible after promotion or expiry.
+        "archive": {key: event for key, event in {**previous.get("archive", {}), **previous_by_id}.items()
+                    if key not in active},
     }
     OUTPUT.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(output['events'])} unverified possible discoveries. No events added to masterlist.")

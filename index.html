@@ -358,12 +358,12 @@ async function loadPublishedData(){
     render();
     startPhotoFetch();
     // Optional reports must never make the main catalog fail.
-    Promise.allSettled(['event-review.json','promotion-report.json'].map(async name=>{
+    Promise.allSettled(['event-review.json','promotion-report.json','watch.json','coverage.json'].map(async name=>{
       const response=await fetch('./data/'+name,{cache:'no-store'});
       if(!response.ok)throw Error('HTTP '+response.status);
       return response.json();
-    })).then(([review,promotion])=>{
-      discoveryAudit={review:review.status==='fulfilled'?review.value:null,
+    })).then(([review,promotion,watch,coverage])=>{
+      discoveryAudit={watch:watch.value,coverage:coverage.value,review:review.status==='fulfilled'?review.value:null,
         promotion:promotion.status==='fulfilled'?promotion.value:null};
       render();
     });
@@ -796,20 +796,18 @@ function tasteResult(e){
  const comparable=String(e.match||'').toLowerCase();
  const artistSimilarity=likedArtists.some(x=>x.length>5&&comparable.includes(x))?.35:0;
  learnedValue+=artistSimilarity;
- const editorial=e.quality!=null&&Number.isFinite(Number(e.quality))?Number(e.quality):7;
  const manual=tasteManualEffect(e);
  const dna=dnaScore(e);
  const musicFeedback=listeningBoost(e)+rejectionPenalty(e);
- const editorialEffect=(editorial-7.5)*0.62;
  const learnedEffect=Math.max(-1.8,Math.min(2.0,learnedValue));
  const historyEffect=listeningHistoryBoost(e);
- const personal=Math.max(1,Math.min(10,6.5+editorialEffect+baseline+learnedEffect+manual.impact+dna.boost+musicFeedback+historyEffect));
- return {score:Math.round(personal*10)/10,dnaMatches:dna.hit,signals:profile.examples,reason:reasons.slice(0,3).join(', '),source:manual.matched.length?'Eigen voorkeuren + eerdere keuzes':profile.examples?'Persoonlijke inschatting':'Startprofiel',matched:manual.matched,breakdown:[['Startpunt',6.5],['Redactionele inschatting',editorialEffect],['Genrevoorkeur',baseline],['Eerdere keuzes en reviews',learnedEffect],['Woordwolk',manual.impact],['Muziek-DNA',dna.boost],['Luistertest en afwijzing',musicFeedback],['Luistergeschiedenis',historyEffect]]};
+ const personal=Math.max(1,Math.min(10,6.5+baseline+learnedEffect+manual.impact+dna.boost+musicFeedback+historyEffect));
+ return {score:Math.round(personal*10)/10,dnaMatches:dna.hit,signals:profile.examples,reason:reasons.slice(0,3).join(', '),source:manual.matched.length?'Eigen voorkeuren + eerdere keuzes':profile.examples?'Persoonlijke inschatting':'Startprofiel',matched:manual.matched,breakdown:[['Startpunt',6.5],['Genrevoorkeur',baseline],['Eerdere keuzes en reviews',learnedEffect],['Woordwolk',manual.impact],['Muziek-DNA',dna.boost],['Luistertest en afwijzing',musicFeedback],['Luistergeschiedenis',historyEffect]]};
 }
 function scoreDetails(e){
  const result=tasteResult(e);
  const values=result.breakdown||[];
- return '<details class="score-explanation"><summary>Waarom '+result.score.toFixed(1)+'/10?</summary><div class="score-parts">'+values.map(([name,num])=>'<div><span>'+h(name)+'</span><b>'+(num>=0?'+':'')+num.toFixed(2)+'</b></div>').join('')+'</div><p class="muted">De bijdragen worden bij elkaar opgeteld en begrensd op 1–10. Dit is een schatting op basis van beschikbare beschrijvingen, geen audioanalyse. Het startpunt van 6,5 is neutraal.</p></details>';
+ return '<details class="score-explanation"><summary>Waarom '+result.score.toFixed(1)+'/10?</summary><div class="score-parts">'+values.map(([name,num])=>'<div><span>'+h(name)+'</span><b>'+(num>=0?'+':'')+num.toFixed(2)+'</b></div>').join('')+'</div><p class="muted">De bijdragen worden bij elkaar opgeteld en begrensd op 1–10. Dit is een schatting op basis van beschikbare beschrijvingen, geen audioanalyse. Het startpunt van 6,5 is neutraal.</p><p>Kwaliteit · '+h(e.quality??'onbekend')+' &nbsp; Prijs-kwaliteit · '+h(e.value??'onbekend')+'</p></details>';
 }
 function tasteMarkup(){
  const profile=tasteProfile(),list=profile.genres.filter(g=>g.score>.12).slice(0,8);
@@ -904,7 +902,7 @@ function globalStatsMarkup(){
   '<div class="stat"><strong>'+entries.length+'</strong><span>Toekomstige concerten</span></div>'+
   '<div class="stat"><strong>'+all().filter(e=>statusOf(e)==='interested').length+'</strong><span>Interessant</span></div>'+
   '<div class="stat"><strong>'+all().filter(isBooked).length+'</strong><span>Kaarten gekocht</span></div>'+
-  '<div class="stat"><strong>'+entries.filter(e=>e.quality>=9.5).length+'</strong><span>Topmatches ≥ 9,5</span></div></div>';
+  '<div class="stat"><strong>'+entries.filter(e=>e.quality>=9.5).length+'</strong><span>Kwaliteit ≥ 9,5</span></div></div>';
 }
 
 function render(){if(state.tab==='discovery')state.tab='surprise';const entries=all().filter(e=>e.date>=today);const cities=[...new Set(all().map(e=>e.city))].sort();const genres=['Blues','Americana','Soul','Rock','Folk','Punk','Singer-songwriter','Streektaal'];const list=filtered();el.innerHTML=`<main class="wrap"><header class="top"><div><div class="brand">Concert<span>Radar</span></div><div class="sub">Noord-Oost Nederland én landelijke topconcerten</div></div><div class="pill">GitHub Pages · gratis · ${catalogLoaded?liveEvents.length+' records geladen':'Ingebouwde startlijst'}</div></header>${catalogError?`<div class="notice" role="alert">${h(catalogError)} De ingebouwde startlijst wordt gebruikt.</div>`:""}<section class="hero"><h1>Jouw concerten. Jouw keuzes.</h1><p>Bekijk nieuwe vondsten, bewaar concerten voor later en houd je geboekte optredens bij. Onbevestigde gegevens en ticketprijzen controleer je bij het podium.</p></section>${state.tab==='all'?globalStatsMarkup():''}${navigationMarkup()}${state.tab==='new'?searchNowMarkup():''}${state.tab==='updates'?updates():state.tab==='dashboard'?dashboardMarkup():state.tab==='inbox'?inboxMarkup():state.tab==='history'?historyMarkup():state.tab==='taste'?tasteMarkup():state.tab==='travel'?travelMarkup():state.tab==='surprise'?surpriseMarkup():state.tab==='urgency'?urgencyMarkup():state.tab==='trends'?tasteHistoryMarkup():state.tab==='sync'?cloudMarkup():state.tab==='map'?mapMarkup():state.tab==='calendar'?calendarMarkup():state.tab==='add'?personalAddMarkup():state.tab==='new'?newMarkup():state.tab==='shortlist'?shortlistMarkup():`<div class="toolbar"><select id="scope"><option value="all" ${state.scope==='all'?'selected':''}>Heel Nederland + grensregio</option><option value="regionaal" ${state.scope==='regionaal'?'selected':''}>Regio Noord-Oost</option><option value="landelijk" ${state.scope==='landelijk'?'selected':''}>Landelijke toppers</option></select><input id="search" placeholder="Zoek artiest, locatie of genre" value="${h(state.search)}"><select id="city"><option value="">Alle plaatsen</option>${cities.map(c=>`<option ${state.city===c?'selected':''}>${h(c)}</option>`).join('')}</select><select id="genre"><option value="">Alle genres</option>${genres.map(g=>`<option ${state.genre===g?'selected':''}>${h(g)}</option>`).join('')}</select><select id="sort"><option value="date" ${state.sort==='date'?'selected':''}>Op datum</option><option value="personal" ${state.sort==='personal'?'selected':''}>Mijn beste smaakmatch</option><option value="quality" ${state.sort==='quality'?'selected':''}>Hoogste kwaliteit</option><option value="value" ${state.sort==='value'?'selected':''}>Beste waarde</option></select><label class="pill"><input type="checkbox" id="future" ${state.onlyFuture?'checked':''}> Alleen toekomstig</label></div><label class="check-age">Bron ouder dan <select id="checkAge"><option value="7" ${Number(appSettings.checkMaxAgeDays||14)===7?'selected':''}>7 dagen</option><option value="14" ${Number(appSettings.checkMaxAgeDays||14)===14?'selected':''}>14 dagen</option><option value="30" ${Number(appSettings.checkMaxAgeDays||14)===30?'selected':''}>30 dagen</option></select></label><label class="compact-toggle"><input id="compactCards" type="checkbox" ${state.compactCards?'checked':''}> Compacte kaarten</label><div class="sub" style="margin-bottom:12px">${list.length} resultaten · prijzen en verkoopstatus niet live gecontroleerd</div><div class="legend-line" aria-label="Concertstatussen"><span class="legend-item legend-booked">Kaarten gekocht</span><span class="legend-item legend-interested">Interessant</span><span class="legend-item legend-normal">Nog geen keuze</span></div><section class="list">${list.map(card).join('')||'<div class="empty">Geen concerten gevonden. Pas de filters aan.</div>'}</section>`}<footer class="footer">ConcertRadar prototype · Startgegevens uit eerdere gesprekken · Controleer datum, prijs en beschikbaarheid altijd bij het officiële podium.</footer></main>`;bind();if(state.tab==='map')drawConcertMap();}
@@ -1448,7 +1446,7 @@ function newEntrySource(item){
 const MASTER_REVIEW_WORKFLOW='https://github.com/martinwubbels/concertradar/actions/workflows/review-candidate.yml';
 function candidateEvidence(e){
  const types=Array.isArray(e.schema_types)?e.schema_types:[];
- const kind=e.source_method==='official_html'?'Officiële webpagina zonder evenementenschema':types.includes('MusicEvent')?'MusicEvent-gegevens':types.includes('Festival')?'Festivalschema':
+ const kind=e.location_inferred?'Evenementenschema zonder podium':e.source_method==='official_html'?'Officiële webpagina zonder evenementenschema':types.includes('MusicEvent')?'MusicEvent-gegevens':types.includes('Festival')?'Festivalschema':
   types.includes('TheaterEvent')?'Algemeen theaterschema':'Algemeen evenementenschema';
  const check=e.source_checked_at?String(e.source_checked_at).slice(0,10):'datum niet beschikbaar';
  const city=e.city_source==='venue_location'?'Plaats afgeleid van de bekende podiumlocatie':'';
@@ -1492,23 +1490,56 @@ function radarAuditMarkup(){
  '<div class="source-venues">'+rows.map(row=>'<div class="source-venue"><strong>'+h(row.link_title||row.name||row.source_venue||'Onbekend optreden')+'</strong><span>'+h(row.source_venue||'')+' · '+h(row.reason||'')+'</span><a href="'+h(row.source_url)+'" target="_blank" rel="noopener noreferrer">Controleer bron</a></div>').join('')+'</div>'+
  '<p>Onafhankelijke webzoekacties en de wekelijkse audit zijn ingericht in de ChatGPT-taak. Dit rapport toont alleen de GitHub-podiumscan en is geen volledige twaalfmaandengarantie.</p></details>';
 }
+function watchMarkup(){
+ const report=typeof discoveryAudit==='undefined'?null:discoveryAudit?.watch;
+ if(!report)return '<p class="muted">Artiestencontrole nog niet beschikbaar.</p>';
+ const focus=['Willow Avalon','Henry Wagons','Razorlight','Rick Hilberts'];
+ const artists=tasteWords().filter(w=>w.kind==='artiest'&&w.weight>0).map(w=>w.term);
+ const learned=tasteSignals().filter(x=>x.signal>.8).map(x=>cleanArtist(x.e)).filter(n=>n.length>=4);
+ const terms=[...focus,...artists,...learned,'streektaal','Drentstalig','Nedersaksisch','Groningstalig','dialect','festival'].map(tasteNorm);
+ const matches=(report.unverified||[]).filter(row=>{
+   if(row.date&&row.date<today)return false;
+   const title=tasteNorm(row.title);
+   return terms.some(t=>t&&title.includes(t))||focus.includes(row.source);
+ }).sort((a,b)=>Number(focus.some(n=>b.source.includes(n)))-Number(focus.some(n=>a.source.includes(n)))||String(a.date||'').localeCompare(b.date||''));
+ const issues=Object.entries(report.sources||{}).filter(([,v])=>v.issue);
+ return '<details class="source-coverage"><summary>Artiesten en festivals · '+matches.length+' onbevestigde signalen · '+issues.length+' bronproblemen</summary>'+
+  '<p>Openbare agenda’s en tourpagina’s tot '+h(report.until)+'. Favorieten worden op dit apparaat vergeleken. Controleer datum, jaar en locatie bij de organisator.</p>'+
+  issues.map(([name,v])=>'<p class="muted">'+h(name)+' · '+h(v.issue)+'</p>').join('')+
+  matches.filter(r=>/^https:\/\//.test(r.url)).map(r=>'<p>'+h(r.date||'Datum controleren')+' · '+h(r.source)+' · <a target="_blank" rel="noopener noreferrer" href="'+h(r.url)+'">'+h(r.title)+'</a></p>').join('')+'</details>';
+}
+function extractionMarkup(name){
+ const data=typeof discoveryAudit==='undefined'?null:discoveryAudit?.coverage;
+ const v=data?.latest?.venues?.[name];
+ if(!v)return ' · Extractie niet gecontroleerd';
+ const audit=data?.audit;
+ const missing=audit?.venues?.[name]?.missing||[];
+ return ' · '+Number(v.events||0)+' evenementen · '+Number(v.checked)+' pagina’s gecontroleerd · '+Number(v.failed)+' zonder bruikbaar resultaat · '+Number(v.pending)+' open'+
+  (missing.length?' · Geen datum gevonden in audit van '+h(audit.start)+' voor '+h(missing.join(', ')):'');
+}
 function sourceCoverageMarkup(){
  const data=discoverySourceHealth||{};
  const entries=Object.entries(data.venues||{});
  if(!entries.length)return '<p class="new-source-summary">Geen betrouwbare scanstatus beschikbaar. Een lege scan betekent niet dat er geen concerten zijn.</p>';
- const ok=entries.filter(([,v])=>v.status==='ok').length;
+ const audit=typeof discoveryAudit==='undefined'?null:discoveryAudit?.coverage?.latest;
+ const ok=entries.filter(([name,v])=>{
+  const row=audit?.venues?.[name];
+  return row?.status==='ok'&&row.checked>0&&row.failed<row.checked;
+ }).length;
  const failed=entries.length-ok;
  return '<details class="source-coverage"><summary>Broncontrole: '+ok+'/'+entries.length+
-  ' podia bereikbaar'+(failed?' · '+failed+' niet bereikbaar':'')+
-  (data.generated_at?' · '+h(data.generated_at.slice(0,10)):'')+'</summary>'+
+  ' podia met bruikbare extracties'+(failed?' · '+failed+' aandacht nodig':'')+
+  (audit?' · '+h(audit.start):data.generated_at?' · '+h(data.generated_at.slice(0,10)):'')+'</summary>'+
   '<p>Een bereikbare agenda betekent alleen dat links konden worden gelezen. Niet dat alle concerten gevonden of bevestigd zijn.</p>'+
-  '<div class="source-venues">'+entries.map(([name,v])=>
-   '<div class="source-venue"><strong>'+h(name)+'</strong><span>'+
-   (v.status==='ok'?'Bereikbaar · '+Number(v.links_seen||0)+' links':'Niet bereikbaar')+
-   (v.last_ok_at?' · laatst gelukt '+h(String(v.last_ok_at).slice(0,10)):'')+
-   (v.status==='failed'&&v.reason?' · '+h(String(v.reason).slice(0,100)):'')+
+  '<div class="source-venues">'+entries.map(([name,original])=>{
+   const v={...original,...audit?.venues?.[name]};
+   return '<div class="source-venue"><strong>'+h(name)+'</strong><span>'+
+   (v.status==='failed'?'Niet bereikbaar':Number(v.links_seen||0)+' links'+
+     (!v.links_seen?' · Waarschuwing, geen evenementen':v.checked>0&&v.failed>=v.checked?' · Waarschuwing, alle extracties mislukt':''))+
+   (v.last_ok_at?' · agenda gelezen '+h(String(v.last_ok_at).slice(0,10)):'')+
+   extractionMarkup(name)+(v.reason?' · '+h(String(v.reason).slice(0,100)):'')+
    '</span>'+(v.url&&/^https:\/\//.test(v.url)?'<a href="'+h(v.url)+'" target="_blank" rel="noopener noreferrer">Podiumagenda</a>':'')+
-   '</div>').join('')+'</div></details>';
+   '</div>';}).join('')+'</div></details>';
 }
 function reviewQueueIntro(){
  const items=[...newOverviewData().concerts,...newOverviewData().festivals]
@@ -1529,6 +1560,8 @@ function newEntryMarkup(item){
   '<h3>'+h(e.name)+'</h3>'+
   '<p class="new-event-where">'+h(dt(e.date))+' · '+h(e.venue||e.source_venue||'Podium onbekend')+
    (e.city?' · '+h(e.city):'')+'</p>'+
+  (e.cover_review?'<p class="new-evidence">Tribute of cover · uitvoering beoordelen</p>':'')+
+  (e.location_inferred?'<p class="new-evidence">Locatie afgeleid van de agenda · controleren</p>':'')+
   (item.origin==='candidate'?'<p class="new-evidence">'+h(candidateEvidence(e))+'</p>':'')+
   '<p class="new-event-meta">'+(item.seenAt?'Opgenomen in radar: '+h(String(item.seenAt).slice(0,10))+' · ':'')+
    (e.price==null?'Prijs niet bekend':'Bronprijs '+euro(e.price)+' (niet live)')+'</p>'+
@@ -1611,7 +1644,7 @@ function newMarkup(){
     '<option value="rejected"'+(state.newDecision==='rejected'?' selected':'')+'>Afgewezen</option></select></label>'+
    '<label>Sortering <select id="newOrder"><option value="found"'+(state.newOrder==='found'?' selected':'')+'>Recent opgenomen eerst</option>'+
     '<option value="event"'+(state.newOrder==='event'?' selected':'')+'>Concertdatum eerst</option></select></label></div></section>'+
-  sourceCoverageMarkup()+radarAuditMarkup()+reviewQueueIntro()+
+  sourceCoverageMarkup()+watchMarkup()+radarAuditMarkup()+reviewQueueIntro()+
   (showConcerts?'<section class="new-overview-section"><h3>Nieuwe concertvondsten ('+concerts.length+')</h3>'+
    '<div class="new-events">'+(concerts.map(newEntryMarkup).join('')||
     '<p class="empty">Geen nieuwe concertvondsten in deze selectie. Bekijk ook de masterlijst.</p>')+'</div></section>':'')+
@@ -1791,6 +1824,7 @@ function dashboardSuggestionEntries(){
    .map(suggestionIdentity)
  );
  const eligible=e=>e&&e.date>=today&&statusOf(e)===''&&!alreadyHandled.has(suggestionIdentity(e))
+  &&!e.cover_review&&!/(?:\btribute(?:band|show|s)?\b|\bcover(?:band|s)?\b|\bplays\b|\bsings\b|the music of|eerbetoon aan|ode aan)/i.test(e.name)
   &&!sourceNeedsAttention(e)&&e.availability_hint!=='SoldOut'&&e.priority!=='UITVERKOCHT';
  const scoreCompare=(a,b)=>tasteResult(b).score-tasteResult(a).score||
   a.date.localeCompare(b.date)||a.name.localeCompare(b.name,'nl');
@@ -1813,7 +1847,8 @@ function dashboardSuggestionEntries(){
    used.add(identity);usedArtists.add(artist);result.push({event:e,kind});n--;
   }
  };
- add(known,4,'catalog');
+ add(known.filter(e=>e.quality>=9).sort((a,b)=>b.quality-a.quality),1,'catalog');
+ add(known,4-result.length,'catalog');
  add(newFromVenues,2,'new');
  add(discovery,2,'candidate');
  add(fallback,6-result.length,'catalog');

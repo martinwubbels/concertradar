@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://www.vera-groningen.nl/events/downstage-extra-no-screaming-at-pigeons/",
+    "html": "<div class=\"date\">            <h4 class=\"pretitle\">\n                <span>\n                    TRAMHAUS AFTERSHOW                </span>\n            </h4>\n             Friday 18 December</div>\n                    <h3 class=\"artist \">No Screaming At Pigeons<sup class=\"origin \">NL</sup></h3>",
+    "name": "No Screaming At Pigeons",
+    "date": "2026-12-18"
+  },
+  {
+    "url": "https://www.devegafabriek.nl/muzikaal-menu/",
+    "html": "<h2><span color=\"#2ed16e\" style=\"color: #2ed16e;\"><span style=\"caret-color: #2ed16e; font-weight: normal;\"><span>vrijdag 22 januari 2027</span></span></span></h2>\n<h1><span></span></h1>\n<h1><span>Job Roggeveen &#038; Edward Capel</span><br />\n<span></span></h1>\n<p><span></span></p>\n<div class=\"\"></div>\n<div class=\"\"></div>\n<div class=\"\"></div>\n<div class=\"\"></div>\n<div class=\"\"></div>\n<div class=\"\">Aanvang concert:",
+    "name": "Job Roggeveen & Edward Capel",
+    "date": "2027-01-22"
+  },
+  {
+    "url": "https://delibre.nl/klein-paradiso/",
+    "html": "<p class=\"has-text-align-center has-large-font-size\"><strong> DOLLHUIS </strong></p>\n\n\n\n<p class=\"has-text-align-center has-medium-font-size\"><strong>ZATERDAG 23 JANUARI 20:00</strong> Entree 15,= per persoon</p>",
+    "name": "DOLLHUIS",
+    "date": "2027-01-23"
+  },
+  {
+    "url": "https://alteweberei.de/produktion/lets-swing-for-xmas-2026/",
+    "html": "<h1 class=\"elementor-heading-title elementor-size-default\">Let´s Swing for Xmas 2026</h1><div class=\"aw-dates-single__date\">Samstag, 19. Dezember 2026</div>",
+    "name": "Let´s Swing for Xmas 2026",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.nijend24.nl/jodymoon/",
+    "html": "<h1 class='entry-title'>Jodymoon<BR>23 januari</h1>",
+    "name": "Jodymoon",
+    "date": "2027-01-23"
+  },
+  {
+    "url": "https://www.atlastheater.nl/voorstellingen/on-a-cold-winters-night-anuna-16-dec/",
+    "html": "<div class=\"performance-artist\">ANÚNA </div>\r\n\t\t\t\t\t\t\t\t\t\t<div class=\"performance-title\"> On a Cold Winter's Night</div>\r\n\t\t\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t\t\t<span class=\"performance-genre\">Muziek</span>\r\n\t\t\t\t\t\t\t\t\t<span class=\"perf-date perf-page\">\r\n\t\t\t\t\t\t\t\t\t\tWO 16 DEC 2026\r\n\t\t\t\t\t\t\t\t\t\t",
+    "name": "ANÚNA – On a Cold Winter's Night",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://podiumzuidhaege.nl/a/concert-muziekkamer-nieuwjaarsconcert/",
+    "html": "<script type=\"application/ld+json\">{\"@type\": \"Event\", \"startDate\": \"2027-01-17 15:00:00\", \"name\": \"Concert Muziekkamer: Nieuwjaarsconcert\"}</script>",
+    "name": "Concert Muziekkamer: Nieuwjaarsconcert",
+    "date": "2027-01-17"
+  },
+  {
+    "url": "https://www.emslandarena.com/events_tickets_1/jethro_tull_2.html",
+    "html": "<h1 lang=\"de\"\r\n    style=\"white-space:normal !important;\r\n           overflow-wrap:anywhere !important;\r\n           word-break:normal !important;\r\n           hyphens:auto !important;\r\n           -webkit-hyphens:auto !important;\r\n           -ms-hyphens:auto !important;\r\n           margin:0;\r\n           line-height:1.15;\">\r\nJETHRO TULL</h1><div class=\"event-header\"><div class=\"pull-left event-date\">\r\n                                    Di<br />\r\n                                    <strong>02</strong><br />\r\n                                    <div style=\"line-height: 20px;\">\r\n                                        Feb<br />\r\n                                        2027                                    </div>",
+    "name": "JETHRO TULL",
+    "date": "2027-02-02"
+  },
+  {
+    "url": "https://denieuwekolk.nl/theater/agenda/muziekkamer-assen-nieuwjaarsconcert",
+    "html": "<script type=\"application/ld+json\">{\"@type\": \"TheaterEvent\", \"startDate\": \"2027-01-17T14:00:00Z\", \"name\": \"Muziekkamer Assen | Nieuwjaarsconcert - Grachtenfestival in Assen\"}</script>",
+    "name": "Muziekkamer Assen | Nieuwjaarsconcert - Grachtenfestival in Assen",
+    "date": "2027-01-17"
+  }
+]

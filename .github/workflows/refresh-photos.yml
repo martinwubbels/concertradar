@@ -26,5 +26,6 @@ jobs:
           git add data/photos.json
           if ! git diff --cached --quiet; then
             git commit -m "Automatische update officiële concertfoto's"
+            git pull --rebase
             git push
           fi

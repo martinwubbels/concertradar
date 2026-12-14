@@ -1,12 +1,10 @@
-name: ConcertRadar dagelijkse agenda-controle
+name: ConcertRadar losse agenda-controle
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "45 6 * * *"
 permissions:
   contents: write
 concurrency:
-  group: concertradar-discovery
+  group: concertradar-data
   cancel-in-progress: false
 jobs:
   discover:
