@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-14T00:04:59.288211+00:00",
+  "generated_at": "2026-12-14T10:55:59.389018+00:00",
   "type": "unverified_changes_only",
   "description": "Candidates for manual verification. Absence is not confirmation of unchanged data.",
   "stats": {
-    "checked": 48,
-    "matched": 24,
-    "unreadable": 24,
+    "checked": 65,
+    "matched": 57,
+    "unreadable": 8,
     "mismatch": 2
   },
   "alerts": [
-    {
-      "id": "dewolff-full-moon-ritual-20270108",
-      "name": "DeWolff: Full Moon Ritual",
-      "date": "2027-01-08",
-      "url": "https://www.spotgroningen.nl/programma/dewolff-8/",
-      "description": "Prijs eerder €28, pagina €49.0; Officiële metadata meldt uitverkocht",
-      "checked_at": "2026-12-14T00:04:19.196244+00:00"
-    },
     {
       "id": "dylan-leblanc-20261218",
       "name": "Dylan LeBlanc + Barbara Forstner",
       "date": "2026-12-18",
       "url": "https://www.spotgroningen.nl/programma/dylan-leblanc-3/",
       "description": "Officiële metadata meldt uitverkocht",
-      "checked_at": "2026-12-14T00:04:56.520601+00:00"
+      "checked_at": "2026-12-14T10:55:53.281498+00:00"
+    },
+    {
+      "id": "dewolff-full-moon-ritual-20270108",
+      "name": "DeWolff: Full Moon Ritual",
+      "date": "2027-01-08",
+      "url": "https://www.spotgroningen.nl/programma/dewolff-8/",
+      "description": "Prijs eerder €28, pagina €49.0; Officiële metadata meldt uitverkocht",
+      "checked_at": "2026-12-14T10:55:59.238928+00:00"
     }
   ]
 }
