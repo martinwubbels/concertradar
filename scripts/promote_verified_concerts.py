@@ -7,6 +7,7 @@ or change an existing ID. No external dependencies, API keys or personal data.
 """
 import hashlib
 import html
+from quality import COVER
 import json
 import re
 import unicodedata
@@ -30,12 +31,12 @@ OFFICIAL_HOSTS={
 # Metropool uses TheaterEvent even for its gigs. Other venues need MusicEvent.
 MUSIC_ONLY_THEATER_EVENT_HOSTS={"metropool.nl"}
 EXCLUDE=re.compile(
-    r"\b(cabaret|musical|tribute|tributes|sings coldplay|rolling stones|"
+    r"\b(cabaret|musical|open mic|monkeyjam|tribute|tributes|sings coldplay|rolling stones|"
     r"comed(?:y|ie)|stand.?up|talkshow|lezing|rondleiding|workshop|"
     r"juf braaksel|theatercollege|student liedduo competition|"
     r"bert visscher|claudia de breij|dansvoorstelling|toneel|filmfestival)\b",re.I
 )
-EVENT_PATHS=("/agenda/","/programma/","/voorstelling/","/events/","/event/","/produktion/","/productie/","/concert/")
+EVENT_PATHS=("/agenda/","/programma/","/voorstelling/","/events/","/event/","/produktion/","/productie/","/concert/","/termin/")
 STOP={"the","and","with","met","van","en","de","het","een","support","plus","ft","feat","live"}
 
 def normalized(value):
@@ -66,7 +67,7 @@ def slug_matches_title(name,url):
     return any(w in slug.split() for w in words[:3])
 
 def primary_name(name):
-    name=normalized(name).split(" support ")[0]
+    name=normalized(str(name or "").split(" + ")[0]).split(" support ")[0]
     name=re.split(r"\s+(?:\+|with|feat|ft)\s+",name,1)[0]
     return name
 
@@ -85,6 +86,7 @@ def duplicates(existing,event):
     return False
 
 def eligible(raw,today):
+    if raw.get("cancelled"):return None,"cancelled_or_postponed"
     if raw.get("confidence")!="review_schema":return None,"unconfirmed_schema"
     name=html.unescape(str(raw.get("name") or "")).strip()
     day=str(raw.get("date") or "")
@@ -96,13 +98,19 @@ def eligible(raw,today):
     try:
         if date.fromisoformat(day)<today:return None,"past_event"
     except (ValueError,TypeError):return None,"invalid_date"
-    if EXCLUDE.search(name):return None,"nonmusic_keyword"
+    if COVER.search(name) or EXCLUDE.search(name):return None,"nonmusic_keyword"
+    if COVER.search(raw.get("genre") or "") or re.search(r"\b(?:tributebands?|coverbands?|tribute act|eerbetoon aan|ode aan)\b", raw.get("description") or "", re.I):
+        return None,"cover_or_tribute"
+    if "category" in raw and raw["category"] not in ("Concert", "Festival"):
+        return None,"not_a_concert"
     if not official_page(url):return None,"not_approved_specific_event_url"
     if simple_url(schema_url)!=simple_url(url):return None,"schema_url_does_not_match_page"
     if not slug_matches_title(name,url):return None,"event_slug_name_mismatch"
     types=raw.get("event_type") or []
     if isinstance(types,str):types=[types]
     host=urlsplit(url).hostname.lower().removeprefix("www.")
+    if host == "metropool.nl" and raw.get("source_method") == "schema" and not raw.get("category"):
+        return None,"unconfirmed_concert_category"
     music=("MusicEvent" in types or (host in MUSIC_ONLY_THEATER_EVENT_HOSTS and "TheaterEvent" in types))
     if not music:return None,"music_type_not_confirmed"
     # Price is metadata, not a current booking quote.
@@ -114,7 +122,7 @@ def eligible(raw,today):
         availability=None
     return {
         "name":name,"date":day,"venue":venue,"city":city,
-        "genre":"Muziek / nog niet ingedeeld",
+        "genre":raw.get("genre") or "Muziek / nog niet ingedeeld",
         "price":price,"quality":None,"value":None,
         "priority":"UITVERKOCHT" if availability=="SoldOut" else "NIEUW · CONTROLEREN",
         "match":"",

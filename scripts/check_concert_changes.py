@@ -5,6 +5,7 @@ Changes are suggestions, never automatic edits to ticket prices or bookings.
 Uses schema.org event data where available. Generic venue home pages are ignored.
 """
 import json
+import os
 import sys
 import re
 import unicodedata
@@ -49,6 +50,8 @@ def main():
     # Stable rotation across days: check a different slice on each run.
     pivot = int(datetime.now(timezone.utc).strftime("%j")) % max(1,len(events))
     selected = (events[pivot:] + events[:pivot])[:MAX_CHECKS]
+    if os.getenv("FULL_AUDIT"):
+        selected = events
     alerts, stats = [], {"checked":0,"matched":0,"unreadable":0,"mismatch":0}
     for e in selected:
         stats["checked"] += 1

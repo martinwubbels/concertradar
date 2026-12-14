@@ -37,7 +37,7 @@ jobs:
           REVIEW_INPUT: ${{ inputs.candidate_id || '' }}
           REVIEW_BODY: ${{ github.event.issue.body || '' }}
         run: |
-          python -m unittest discover -s scripts -p 'test_review_candidate.py' -v
+          python -m unittest discover -s scripts -v
           python scripts/review_candidate.py
           python scripts/smoke_test.py
       - name: Open afzonderlijk PR-voorstel in plaats van direct te publiceren

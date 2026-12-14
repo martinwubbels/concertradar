@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build an explicitly UNVERIFIED discovery feed, separate from the masterlist."""
 import html
+from quality import COVER
 import json
 import re
 import unicodedata
@@ -56,6 +57,8 @@ def build():
     # Existing feed entries were known no later than its last generation.
     previous_cutoff = previous.get("updated_at") or now
     for raw in review.get("results", []):
+        if raw.get("cancelled") or COVER.search(raw.get("genre") or "") or COVER.search(raw.get("subtitle") or ""):
+            continue
         is_html = raw.get("confidence") == "review_html" and raw.get("source_method") == "official_html"
         if raw.get("confidence") != "review_schema" and not is_html:
             continue
@@ -66,7 +69,7 @@ def build():
         types = raw.get("event_type") or []
         if not (name and venue and re.fullmatch(r"\d{4}-\d{2}-\d{2}", day)):
             continue
-        if day < today or EXCLUDE.search(name):
+        if day < today or COVER.search(name) or EXCLUDE.search(name):
             continue
         if not is_html and not any(t in types for t in ("MusicEvent", "Event", "TheaterEvent", "Festival")):
             continue
@@ -114,16 +117,20 @@ def build():
         if not (prior.get("id") and name and prior.get("venue") and urlsplit(url).scheme == "https"
                 and urlsplit(url).hostname and re.fullmatch(r"\d{4}-\d{2}-\d{2}", day)):
             continue
-        if day < today or EXCLUDE.search(name) or key in seen or key in known_names or cleanurl(url) in known_urls or cleanurl(url) in seen_urls:
+        if day < today or COVER.search(name) or EXCLUDE.search(name) or key in seen or key in known_names or cleanurl(url) in known_urls or cleanurl(url) in seen_urls:
             continue
         seen.add(key)
         seen_urls.add(cleanurl(url))
         found.append(prior)
     found.sort(key=lambda e: (e["date"], e["name"]))
+    active = {e["id"] for e in found}
     output = {
         "updated_at": now,
         "status": "suggestions_not_confirmed_or_ranked",
         "events": found,
+        # Keep older IDs and first-seen timestamps accessible after promotion or expiry.
+        "archive": {key: event for key, event in {**previous.get("archive", {}), **previous_by_id}.items()
+                    if key not in active},
     }
     OUTPUT.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(output['events'])} unverified possible discoveries. No events added to masterlist.")

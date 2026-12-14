@@ -2,7 +2,10 @@ name: ConcertRadar controle van bekende concerten
 on:
   workflow_dispatch:
   schedule:
-    - cron: "35 8 * * *"
+    - cron: "35 9 * * 0,2-6"
+    - cron: "35 9 * * 1"
+env:
+  FULL_AUDIT: ${{ github.event.schedule == '35 9 * * 1' && '1' || '' }}
 permissions:
   contents: write
 concurrency:

@@ -7,6 +7,8 @@ requires an event with the same performer/title on the same event URL.
 No catalog or personal settings are modified.
 """
 import json
+import os
+from concurrent.futures import ThreadPoolExecutor
 import re
 import urllib.error
 import urllib.parse
@@ -99,16 +101,18 @@ def read(url):
     p=JsonLd();p.feed(source)
     return p.blocks
 
-def build(concerts,previous,fetch,when):
+def build(concerts,previous,fetch,when,full=False):
     checks=dict(previous.get("checks") or {})
     alerts=[]
     future=[e for e in concerts if e.get("date","")>=when[:10] and e.get("link_status") in ("event_page","event_page_unverified") and is_direct(e.get("url",""))]
     # Least-recently checked events are monitored first, not the same fixed 35.
     future.sort(key=lambda e:((checks.get(e["id"],{}).get("checked_at") or ""),e.get("date",""),e.get("id","")))
-    selected=future[:MAX_PAGES]
+    selected=future if full else future[:MAX_PAGES]
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        pages = {e["url"]: pool.submit(fetch, e["url"]) for e in selected}
     retained={a["id"]:a for a in previous.get("alerts",[]) if any(e.get("id")==a.get("id") for e in future)}
     for e in selected:
-        try:result=evaluate(e,fetch(e["url"]),when)
+        try:result=evaluate(e,pages[e["url"]].result(),when)
         except (urllib.error.URLError,OSError,TimeoutError,ValueError) as err:
             result={"state":"unavailable","checked_at":when,"reason":type(err).__name__}
         prior=checks.get(e["id"],{})
@@ -128,7 +132,7 @@ def build(concerts,previous,fetch,when):
 def main():
     catalog=json.loads(CATALOG.read_text(encoding="utf-8"))
     previous=json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
-    result=build(catalog.get("events",[]),previous,read,datetime.now(timezone.utc).isoformat())
+    result=build(catalog.get("events",[]),previous,read,datetime.now(timezone.utc).isoformat(),full=bool(os.getenv("FULL_AUDIT")))
     OUTPUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("Official event pages checked:",result["checked_count"],"possible changes:",len(result["alerts"]))
 
