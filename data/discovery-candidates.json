@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T02:39:38.921809+00:00",
+  "generated_at": "2026-12-16T17:36:23.756881+00:00",
   "type": "unverified_links_not_events",
   "summary": {
     "venues_total": 20,
     "venues_ok": 16,
     "venues_warning": 2,
     "venues_failed": 2,
-    "candidates": 496,
+    "candidates": 499,
     "policy": "Unverified venue links; not confirmations, tickets or a complete calendar"
   },
   "venues": {
@@ -14,17 +14,17 @@
       "status": "ok",
       "reason": "",
       "url": "https://www.spotgroningen.nl/programma/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
-      "links_seen": 440,
-      "candidate_links": 419
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
+      "links_seen": 441,
+      "candidate_links": 420
     },
     "VERA Groningen": {
       "status": "ok",
       "reason": "",
       "url": "https://www.vera-groningen.nl/programma/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 20,
       "candidate_links": 20
     },
@@ -32,25 +32,25 @@
       "status": "ok",
       "reason": "",
       "url": "https://simplon.nl/programma/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
-      "links_seen": 57,
-      "candidate_links": 57
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
+      "links_seen": 58,
+      "candidate_links": 58
     },
     "Hedon Zwolle": {
       "status": "ok",
       "reason": "",
       "url": "https://www.hedon-zwolle.nl/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
-      "links_seen": 112,
-      "candidate_links": 79
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
+      "links_seen": 114,
+      "candidate_links": 81
     },
     "Metropool": {
       "status": "warning",
       "reason": "Paginalimiet bereikt",
       "url": "https://metropool.nl/agenda/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
       "last_ok_at": "2026-12-14T10:55:02.587811+00:00",
       "links_seen": 40,
       "candidate_links": 23
@@ -59,8 +59,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://www.cafedeamer.nl/programma/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 63,
       "candidate_links": 61
     },
@@ -68,8 +68,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://www.drentmeester.nl/agenda",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 18,
       "candidate_links": 13
     },
@@ -77,8 +77,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://www.devegafabriek.nl/muzikaal-menu/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 1,
       "candidate_links": 1
     },
@@ -86,8 +86,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://www.podium34.nl/concerten/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 6,
       "candidate_links": 6
     },
@@ -95,8 +95,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://delibre.nl/klein-paradiso/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 1,
       "candidate_links": 1
     },
@@ -104,8 +104,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://www.nijend24.nl/agenda/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 11,
       "candidate_links": 10
     },
@@ -113,15 +113,15 @@
       "status": "ok",
       "reason": "",
       "url": "https://podiumzuidhaege.nl/programma/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 13,
       "candidate_links": 13
     },
     "De Tamboer": {
       "status": "failed",
       "url": "https://detamboer.nl/programma",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
       "last_ok_at": null,
       "links_seen": 0,
       "candidate_links": 0,
@@ -131,8 +131,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://www.atlastheater.nl/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 7,
       "candidate_links": 7
     },
@@ -140,8 +140,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://denieuwekolk.nl/theater/agenda",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 31,
       "candidate_links": 31
     },
@@ -149,8 +149,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://alteweberei.de/programm/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 31,
       "candidate_links": 29
     },
@@ -158,8 +158,8 @@
       "status": "ok",
       "reason": "",
       "url": "https://www.emslandarena.com/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 16,
       "candidate_links": 16
     },
@@ -167,15 +167,15 @@
       "status": "ok",
       "reason": "",
       "url": "https://www.meppen-theater.de/termine/liste/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
-      "last_ok_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
+      "last_ok_at": "2026-12-16T17:36:23.756881+00:00",
       "links_seen": 29,
       "candidate_links": 29
     },
     "Het Podium Hoogeveen": {
       "status": "failed",
       "url": "https://detamboer.nl/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
       "last_ok_at": null,
       "links_seen": 0,
       "candidate_links": 0,
@@ -185,14 +185,14 @@
       "status": "warning",
       "reason": "Externe Jamr-agenda zonder leesbare evenementlinks",
       "url": "https://poppuntdrenthe.nl/agenda/",
-      "checked_at": "2026-12-16T02:39:38.921809+00:00",
+      "checked_at": "2026-12-16T17:36:23.756881+00:00",
       "last_ok_at": "2026-12-13T22:14:50.152474+00:00",
       "links_seen": 0,
       "candidate_links": 0
     }
   },
   "cursor_by_venue": {
-    "SPOT Groningen": 155,
+    "SPOT Groningen": 255,
     "VERA Groningen": 0,
     "Simplon Groningen": 0,
     "Hedon Zwolle": 19,
@@ -215,11 +215,11 @@
   },
   "candidates": [
     {
-      "url": "https://www.spotgroningen.nl/programma/pynarello-7/",
-      "title": "Pynarello Macho's Barok met spierballen: een battle tussen bravoure en breekbaarheid za 23 jan",
+      "url": "https://www.spotgroningen.nl/programma/jeroens-clan-3/",
+      "title": "Jeroens Clan JUK Muzikaal, slim, scherp, kwetsbaar en bovenal retegrappig zapcabaret ma 1 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
+      "review_priority": "low_nonmusic"
     },
     {
       "url": "https://www.vera-groningen.nl/?post_type=events&p=155989",
@@ -336,8 +336,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/pink-project-the-band/",
-      "title": "Pink Project The Band The Story of Floyd Later Works Ode aan de muzikale nalatenschap van Pink Floyd za 23 jan",
+      "url": "https://www.spotgroningen.nl/programma/guy-davis-3/",
+      "title": "Guy Davis Dé internationale ambassadeur van akoestische blues Net bevestigd ma 1 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -441,8 +441,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/paulien-cornelisse-micha-wertheim-2/",
-      "title": "Echt Gebeurd op Tour! Mooie, bijzondere of grappige verhalen met presentatie door Micha Wertheim Uitverkocht zo 24 jan",
+      "url": "https://www.spotgroningen.nl/programma/nachtwacht/",
+      "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek \"Nachtwacht grijpt vol naar je hart\" ★★★★★ de Volkskrant di 2 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -546,8 +546,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/malebox/",
-      "title": "Man Glen Faria | Theater Rotterdam | ZO! Gospel Choir | Priscilla Vaudelle Een rauw en persoonlijk theaterconcert van Glen Faria o",
+      "url": "https://www.spotgroningen.nl/programma/selma-visscher-2/",
+      "title": "Selma Visscher Trekvogel Satijnen stem en slimme, spitse grappen di 2 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -651,8 +651,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/nationaal-jeugdorkest/",
-      "title": "Nationaal Jeugdorkest Wintertournee met Liza Ferschtman Muziek van Britten, Sjostakovitsj en Prokofjev Geannuleerd zo 24 jan",
+      "url": "https://www.spotgroningen.nl/programma/bushmans-revenge/",
+      "title": "Bushman's Revenge Noors powertrio combineert de energie van rock met de vrijheid van jazz di 2 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -672,8 +672,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33169/bluesworld-cafe-lowland-drive",
-      "title": "di 5 jan. di 5 jan. BLUESWORLD CAFÉ: LOWLAND DRIVE GRATIS TOEGANKELIJK!",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33109/hedon-nye-2026",
+      "title": "do 31 dec. do 31 dec. HEDON NYE 2026",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -756,8 +756,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/cappella-amsterdam-lavinia-meijer/",
-      "title": "Cappella Amsterdam & Lavinia Meijer Glass 90 Muziek van Philip Glass, bewerkt voor harp en koor di 26 jan",
+      "url": "https://www.spotgroningen.nl/programma/nachtwacht-3/",
+      "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek \"Nachtwacht grijpt vol naar je hart\" ★★★★★ de Volkskrant wo 3 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -777,8 +777,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33130/logbait-x-heren",
-      "title": "wo 6 jan. wo 6 jan. LOGBAIT X HEREN Uitverkocht DELTION RESIDENTIE EINDSHOW Uitverkocht",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33169/bluesworld-cafe-lowland-drive",
+      "title": "di 5 jan. di 5 jan. BLUESWORLD CAFÉ: LOWLAND DRIVE GRATIS TOEGANKELIJK!",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -861,11 +861,11 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/ita-3/",
-      "title": "ITA Ensemble Wuthering Heights \"IJzersterk geacteerde toneelbewerking\" ★★★★ NRC di 26 jan",
+      "url": "https://www.spotgroningen.nl/programma/flip-noorman-2/",
+      "title": "Flip Noorman Bonobo Theaterconcert vechtend tegen de bierkaai, op het scherp van de tijdgeest wo 3 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "low_nonmusic"
+      "review_priority": "review"
     },
     {
       "url": "https://www.vera-groningen.nl/?post_type=events&p=156166",
@@ -882,8 +882,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32984/hedon-zwaar-nieuwjaar",
-      "title": "za 9 jan. za 9 jan. HEDON ZWAAR NIEUWJAAR VIER HET NIEUWE JAAR MET EEN FLINKE DOSIS METAL",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33130/logbait-x-heren",
+      "title": "wo 6 jan. wo 6 jan. LOGBAIT X HEREN Uitverkocht DELTION RESIDENTIE EINDSHOW Uitverkocht",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -959,15 +959,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/david-van-rosmalen/",
-      "title": "David van Rosmalen Als ik jou was Intelligente mix van (woord)grappen, spoken word, pianoliedjes en nederhiphop Uitverkocht wo 27 ",
+      "url": "https://www.spotgroningen.nl/programma/coffee-break-ism-prins-claus-conservatorium-19/",
+      "title": "Coffee Break ism Prins Claus Conservatorium Trakteer jezelf op koffie en muziek van aanstormend talent op de donderdagochtend do 4",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.vera-groningen.nl/?post_type=events&p=155673",
-      "title": "",
+      "url": "https://www.vera-groningen.nl/?post_type=events&p=156177",
+      "title": "Friday 15 January Eurosonic 2027 Spacestation IS Île de Garde FRA Grote Geelstaart NL COCKHOUSE SWE Hetta PT Mainstage | doors: 19",
       "venue": "VERA Groningen",
       "discovery_source": "https://www.vera-groningen.nl/programma/",
       "review_priority": "review"
@@ -980,8 +980,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33065/hedon-academy-van-volgers-naar-fans-bouw-je-eigen-community",
-      "title": "ma 11 jan. ma 11 jan. HEDON ACADEMY: VAN VOLGERS NAAR FANS: BOUW JE EIGEN COMMUNITY GRATIS TOEGANKELIJK",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32984/hedon-zwaar-nieuwjaar",
+      "title": "za 9 jan. za 9 jan. HEDON ZWAAR NIEUWJAAR VIER HET NIEUWE JAAR MET EEN FLINKE DOSIS METAL",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1050,11 +1050,11 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/ita-ensemble/",
-      "title": "ITA Ensemble Wuthering Heights \"Ijzersterk geacteerde toneelbewerking\" ★★★★ NRC wo 27 jan",
+      "url": "https://www.spotgroningen.nl/programma/amatis-trio/",
+      "title": "Amatis Trio Myths & Legends Jong, internationaal toptrio speelt werk van Schubert, Liszt en Mendelssohn do 4 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "low_nonmusic"
+      "review_priority": "review"
     },
     {
       "url": "https://www.vera-groningen.nl/?post_type=events&p=153032",
@@ -1064,15 +1064,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/eurosonic-donderdag-2027/",
-      "title": "do 14.1 Eurosonic dottír.x // PALO CANTO // JERSEY & more",
+      "url": "https://simplon.nl/events/epex-2027-donderdag/",
+      "title": "do 14.1 The European Poster Explosion EPEX 2027 VERA / SIMPLON / PICTURA PRESENT",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33148/these-go-to-eleven",
-      "title": "do 14 jan. do 14 jan. THESE GO TO ELEVEN DAISY DAISY + DEAD DOG ISLAND + PET.",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33065/hedon-academy-van-volgers-naar-fans-bouw-je-eigen-community",
+      "title": "ma 11 jan. ma 11 jan. HEDON ACADEMY: VAN VOLGERS NAAR FANS: BOUW JE EIGEN COMMUNITY GRATIS TOEGANKELIJK",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1141,8 +1141,8 @@
       "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/dutch-classical-talent-fee-suzanne-de-ruiter/",
-      "title": "Dutch Classical Talent: Fee Suzanne de Ruiter SPOT Lunchbreak Een van de rijzende sterren van het Nederlandse vocalistenlegioen do",
+      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-236/",
+      "title": "Noord Nederlands Orkest Mahler 5 Van rouw naar liefde in Mahlers Vijfde symfonie do 4 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1155,15 +1155,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/epex-2027-donderdag/",
-      "title": "do 14.1 The European Poster Explosion EPEX 2027 VERA / SIMPLON / PICTURA PRESENT",
+      "url": "https://simplon.nl/events/eurosonic-donderdag-2027/",
+      "title": "do 14.1 Eurosonic dottír.x // PALO CANTO // JERSEY & more",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33003/physical-graffiti-led-zeppelin-over-europe",
-      "title": "vr 15 jan. vr 15 jan. PHYSICAL GRAFFITI - LED ZEPPELIN OVER EUROPE",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33148/these-go-to-eleven",
+      "title": "do 14 jan. do 14 jan. THESE GO TO ELEVEN DAISY DAISY + DEAD DOG ISLAND + PET.",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1232,8 +1232,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/nhung-dam-3/",
-      "title": "Nhung Dam Legende van de witte slang Wonderlijk muziektheater vol humor, ontroering, zelfspot en prachtige liedjes Geannuleerd do ",
+      "url": "https://www.spotgroningen.nl/programma/nachtwacht-2/",
+      "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek \"Nachtwacht grijpt vol naar je hart\" ★★★★★ de Volkskrant vr 5 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1253,8 +1253,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33128/4am",
-      "title": "za 16 jan. za 16 jan. 4AM.",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33003/physical-graffiti-led-zeppelin-over-europe",
+      "title": "vr 15 jan. vr 15 jan. PHYSICAL GRAFFITI - LED ZEPPELIN OVER EUROPE",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1316,8 +1316,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/toonkunstkoor-bekker-en-nno-3/",
-      "title": "Toonkunstkoor Bekker en NNO Verdi's Requiem Dramatische dodenmis met opera-achtige kracht vr 29 jan",
+      "url": "https://www.spotgroningen.nl/programma/personal-trainer/",
+      "title": "Personal Trainer + support: Djalan Djalan Speelse indierock vol energie vr 5 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1337,8 +1337,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33146/babyconcert-ochtend",
-      "title": "za 23 jan. za 23 jan. BABYCONCERT OCHTEND BABYCONCERT IN SAMENWERKING MET DOOMIJN KINDEROPVANG",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33128/4am",
+      "title": "za 16 jan. za 16 jan. 4AM.",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1400,8 +1400,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/young-gun-silver-fox-4/",
-      "title": "Young Gun Silver Fox an evening with Laid back jaren 70 westcoastpop met een vleugje eighties vr 29 jan",
+      "url": "https://www.spotgroningen.nl/programma/estonian-philharmonic-chamber-choir-3/",
+      "title": "Estonian Philharmonic Chamber Choir Van een twintigste-eeuws meesterwerk tot springlevende Estse traditie Wereldklasse vr 5 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1421,8 +1421,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33144/babyconcert-middag",
-      "title": "za 23 jan. BABYCONCERT MIDDAG BABYCONCERT IN SAMENWERKING MET DOOMIJN KINDEROPVANG",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33171/the-black-atlantic",
+      "title": "wo 20 jan. wo 20 jan. THE BLACK ATLANTIC Gewijzigd WORK IN THE DARK",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1484,8 +1484,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/brodsky-quartet-2/",
-      "title": "Brodsky Quartet Beethoven Festival Duik een dag lang in zes van Beethovens beroemdste meesterwerken Wereldklasse za 30 jan",
+      "url": "https://www.spotgroningen.nl/programma/vrije-keuze-abonnement/",
+      "title": "Vrije Keuze Abonnement Stel zelf je ideale klassieke abonnement samen Geniet met dit vrijekeuzeabonnement van geselecteerd aanbod ",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1498,15 +1498,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/velvet-januari-2027/",
-      "title": "vr 22.1 VELVET Queer Club Night",
+      "url": "https://simplon.nl/events/klezmagic/",
+      "title": "vr 22.1 Klezmagic Energetic Balkan and Klezmer",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32693/the-fortunate-sons",
-      "title": "za 23 jan. THE FORTUNATE SONS CREEDENCE CLEARWATER REVIVAL TRIBUTE",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33146/babyconcert-ochtend",
+      "title": "za 23 jan. za 23 jan. BABYCONCERT OCHTEND BABYCONCERT IN SAMENWERKING MET DOOMIJN KINDEROPVANG",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1554,8 +1554,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/julien-clerc-2/",
-      "title": "Julien Clerc Franse chansonnier met iconisch repertoire Laatste kaarten za 30 jan",
+      "url": "https://www.spotgroningen.nl/programma/kamelot/",
+      "title": "Kamelot + support CYHRA / Dark Asylum World Tour Amerikaanse metalgiganten behoren al decennialang tot de top van de symfonische m",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1568,15 +1568,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/klezmagic/",
-      "title": "vr 22.1 Klezmagic Energetic Balkan and Klezmer",
+      "url": "https://simplon.nl/events/velvet-januari-2027/",
+      "title": "vr 22.1 VELVET Queer Club Night",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33064/hedon-academy-de-nieuwe-notie",
-      "title": "ma 25 jan. ma 25 jan. HEDON ACADEMY: DE NIEUWE NOTIE GRATIS TOEGANKELIJK",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33144/babyconcert-middag",
+      "title": "za 23 jan. BABYCONCERT MIDDAG BABYCONCERT IN SAMENWERKING MET DOOMIJN KINDEROPVANG",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1624,8 +1624,8 @@
       "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/banger-dan-ik-7/",
-      "title": "Banger dan ik (7+) HNTjong Fantasierijke familievoorstelling over dapper zijn als je tegelijk ook bang bent zo 31 jan",
+      "url": "https://www.spotgroningen.nl/programma/nachtwacht-4/",
+      "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek \"Nachtwacht grijpt vol naar je hart\" ★★★★★ de Volkskrant za 6 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1638,15 +1638,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/spit-for-the-masses-maulkorb/",
-      "title": "do 28.1 Simplon UP Spit For The Masses + Maulkorb Ruthless black metal and hardcore punk",
+      "url": "https://simplon.nl/events/bassface-januari-2027/",
+      "title": "za 23.1 Bassface Waeys // Nymfo // Harley D // Zuverah",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32861/dewolff-theater-de-spiegel",
-      "title": "do 28 jan. do 28 jan. DEWOLFF / THEATER DE SPIEGEL FULL MOON RITUAL | IN THEATER DE SPIEGEL",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32693/the-fortunate-sons",
+      "title": "za 23 jan. THE FORTUNATE SONS CREEDENCE CLEARWATER REVIVAL TRIBUTE",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1694,8 +1694,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/rayen-panday-4/",
-      "title": "Rayen Panday Grip Zelfspot, scherpe observaties en ontwapenende verhalen Laatste kaarten zo 31 jan",
+      "url": "https://www.spotgroningen.nl/programma/omar-souleyman-2/",
+      "title": "Omar Souleyman + support: DJ BulgurKing Syrische EDM-cultheld za 6 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1708,15 +1708,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/good-times-januari-2027/",
-      "title": "vr 29.1 Good Times Avond vol 80, 90 en 00s throwbacks en gezelligheid",
+      "url": "https://simplon.nl/events/spit-for-the-masses-maulkorb/",
+      "title": "do 28.1 Simplon UP Spit For The Masses + Maulkorb Ruthless black metal and hardcore punk",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32830/the-dirty-daddies",
-      "title": "vr 29 jan. vr 29 jan. THE DIRTY DADDIES Uitverkocht LET THE GOOD TIMES ROLL Uitverkocht",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33064/hedon-academy-de-nieuwe-notie",
+      "title": "ma 25 jan. ma 25 jan. HEDON ACADEMY: DE NIEUWE NOTIE GRATIS TOEGANKELIJK",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1757,8 +1757,8 @@
       "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/heather-nova-2/",
-      "title": "Heather Nova Verbindende singer-songwriter ma 1 feb",
+      "url": "https://www.spotgroningen.nl/programma/umi-05-2/",
+      "title": "Umi (0,5) Wonderland Collectief/Makiko ito Interactieve dans- en muziekervaring voor het allerjongste publiek zo 7 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1771,15 +1771,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/braai-januari-2027/",
-      "title": "za 30.1 Braai",
+      "url": "https://simplon.nl/events/good-times-januari-2027/",
+      "title": "vr 29.1 Good Times Avond vol 80, 90 en 00s throwbacks en gezelligheid",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32831/the-dirty-daddies",
-      "title": "za 30 jan. za 30 jan. THE DIRTY DADDIES Uitverkocht LET THE GOOD TIMES ROLL Uitverkocht",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32861/dewolff-theater-de-spiegel",
+      "title": "do 28 jan. do 28 jan. DEWOLFF / THEATER DE SPIEGEL FULL MOON RITUAL | IN THEATER DE SPIEGEL",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1820,8 +1820,8 @@
       "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/maya-fridman-elisabeth-hetherington-e-a/",
-      "title": "Maya Fridman, Elisabeth Hetherington e.a. Maya Fridman & Voices Twee voorstellingen op één avond ma 1 feb",
+      "url": "https://www.spotgroningen.nl/programma/umi-05/",
+      "title": "Umi (0,5) Wonderland Collectief/Makiko ito Interactieve dans- en muziekervaring voor het allerjongste publiek zo 7 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1834,15 +1834,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/starfish-3/",
-      "title": "vr 5.2 Starfish Sun soaked mix of reggae pop and surf rock",
+      "url": "https://simplon.nl/events/braai-januari-2027/",
+      "title": "za 30.1 Braai",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33170/bluesworld-cafe-the-handsome-hound-dogs",
-      "title": "di 2 feb. di 2 feb. BLUESWORLD CAFÉ: THE HANDSOME HOUND DOGS GRATIS TOEGANKELIJK!",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32830/the-dirty-daddies",
+      "title": "vr 29 jan. vr 29 jan. THE DIRTY DADDIES Uitverkocht LET THE GOOD TIMES ROLL Uitverkocht",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1883,8 +1883,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/maite-vermeulen/",
-      "title": "Maite Vermeulen (De Correspondent) Welkom in Nederland - Het ware verhaal achter de asielcrisis Journalistiek en theater komen sam",
+      "url": "https://www.spotgroningen.nl/programma/angelique-kidjo-metropole-orkest/",
+      "title": "Angélique Kidjo & Metropole Orkest Topzangeres en -orkest eren de grote stemmen van het Afrikaanse continent zo 7 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -1897,15 +1897,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/vuurdoop-februari-2027/",
-      "title": "za 6.2 VUURDOOP",
+      "url": "https://simplon.nl/events/starfish-3/",
+      "title": "vr 5.2 Starfish Sun soaked mix of reggae pop and surf rock",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33123/maquina",
-      "title": "vr 5 feb. MAQUINA. BODY TRANSMISSION '27 TOUR",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32831/the-dirty-daddies",
+      "title": "za 30 jan. za 30 jan. THE DIRTY DADDIES Uitverkocht LET THE GOOD TIMES ROLL Uitverkocht",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -1946,22 +1946,22 @@
       "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/richard-groenendijk-5/",
-      "title": "Richard Groenendijk Gelukkig heb je mij nog Grof, subtiel, innemend, gevoelig, ernstig en bovenal oergeestig Uitverkocht di 2 feb",
+      "url": "https://www.spotgroningen.nl/programma/jools-holland-2/",
+      "title": "Jools Holland Britse pianist, componist, bandleider en presentator zo 7 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/rafting-goods/",
-      "title": "za 6.2 Rafting Goods // SPATADER // GroenWit // DJ Julez // Avond vol hiphop legends en nieuw talent",
+      "url": "https://simplon.nl/events/vuurdoop-februari-2027/",
+      "title": "za 6.2 VUURDOOP",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33120/lux-caribbean-carnaval",
-      "title": "za 6 feb. LUX: CARIBBEAN CARNAVAL",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33170/bluesworld-cafe-the-handsome-hound-dogs",
+      "title": "di 2 feb. di 2 feb. BLUESWORLD CAFÉ: THE HANDSOME HOUND DOGS GRATIS TOEGANKELIJK!",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2002,22 +2002,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/alex-ploeg-8/",
-      "title": "Alex Ploeg Niks Persoonlijks (try-out) Vlijmscherpe grappen, persoonlijke verhalen en meeslepende gitaarliedjes Uitverkocht di 2 f",
+      "url": "https://www.spotgroningen.nl/programma/dox-4/",
+      "title": "DOX The Desire Club Een rauwe, humoristische en zintuiglijke zoektocht naar identiteit en vrijheid ma 8 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/yong-yello/",
-      "title": "vr 12.2 Yong Yello Support: Alexander Moto | Soulvolle en meeslepende Vlaamse hiphop",
+      "url": "https://simplon.nl/events/rafting-goods/",
+      "title": "za 6.2 Rafting Goods // SPATADER // GroenWit // DJ Julez // Avond vol hiphop legends en nieuw talent",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33063/hedon-academysubsidies-fondsen-en-verdienmodellen",
-      "title": "ma 8 feb. ma 8 feb. HEDON ACADEMY:SUBSIDIES, FONDSEN EN VERDIENMODELLEN GRATIS TOEGANKELIJK",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33123/maquina",
+      "title": "vr 5 feb. MAQUINA. BODY TRANSMISSION '27 TOUR",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2058,22 +2058,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/cabarestafette-presenteert/",
-      "title": "Cabarestafette presenteert: NIEUW GELUID! De lekkerste lokroep uit de comedykelders wo 3 feb",
+      "url": "https://www.spotgroningen.nl/programma/clouseau-3/",
+      "title": "Clouseau Al meer dan veertig jaar een vaste waarde in de Nederlandstalige popmuziek Uitverkocht ma 8 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "low_nonmusic"
+      "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/vision-februari-2027/",
-      "title": "za 13.2 50 jaar Simplon VISION NOISIA + more tba",
+      "url": "https://simplon.nl/events/yong-yello/",
+      "title": "vr 12.2 Yong Yello Support: Alexander Moto | Soulvolle en meeslepende Vlaamse hiphop",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33149/these-go-to-eleven",
-      "title": "do 11 feb. do 11 feb. THESE GO TO ELEVEN CLITTEBAND + CRASHING + SCATTERHEAD",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33120/lux-caribbean-carnaval",
+      "title": "za 6 feb. LUX: CARIBBEAN CARNAVAL",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2114,22 +2114,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/marlene-bakker-noordpool-orkest/",
-      "title": "Marlene Bakker & Noordpool Orkest Marlene // Meldine Een magische muziekvoorstelling onder begeleiding van het Noordpool Orkest wo",
+      "url": "https://www.spotgroningen.nl/programma/nachtwacht-8/",
+      "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek \"Nachtwacht grijpt vol naar je hart\" ★★★★★ de Volkskrant di 9 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/comedy-tunes-17-2/",
-      "title": "wo 17.2 Comedytunes Comedynight Tim Kroezen // Gerrie Smits // Wilko Terwijn // Jacob Spoelstra",
+      "url": "https://simplon.nl/events/vision-februari-2027/",
+      "title": "za 13.2 50 jaar Simplon VISION NOISIA + more tba",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
-      "review_priority": "low_nonmusic"
+      "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33125/90s-now",
-      "title": "za 13 feb. za 13 feb. 90'S NOW De Enige Echte",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33063/hedon-academysubsidies-fondsen-en-verdienmodellen",
+      "title": "ma 8 feb. ma 8 feb. HEDON ACADEMY:SUBSIDIES, FONDSEN EN VERDIENMODELLEN GRATIS TOEGANKELIJK",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2163,22 +2163,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/alex-ploeg-9/",
-      "title": "Alex Ploeg Niks Persoonlijks (try-out) Vlijmscherpe grappen, persoonlijke verhalen en meeslepende gitaarliedjes Uitverkocht wo 3 f",
+      "url": "https://www.spotgroningen.nl/programma/klassieke-muziek-4-de-20e-eeuw/",
+      "title": "Cursus Klassieke Muziek 4 De 20e eeuw Ga mee op een inspirerende reis door de muziekgeschiedenis! di 9 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/the-skints-2026/",
-      "title": "vr 26.2 The Skints East-London Reggae",
+      "url": "https://simplon.nl/events/comedy-tunes-17-2/",
+      "title": "wo 17.2 Comedytunes Comedynight Tim Kroezen // Gerrie Smits // Wilko Terwijn // Jacob Spoelstra",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
-      "review_priority": "review"
+      "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33083/kans",
-      "title": "vr 19 feb. KANS I NEED SOMETHING MORE",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33149/these-go-to-eleven",
+      "title": "do 11 feb. do 11 feb. THESE GO TO ELEVEN CLITTEBAND + CRASHING + SCATTERHEAD",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2212,22 +2212,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-247/",
-      "title": "Noord Nederlands Orkest Tussen het orkest Een onvergetelijk en monumentaal pianoconcert wo 3 feb",
+      "url": "https://www.spotgroningen.nl/programma/klassieke-muziek-4-de-20e-eeuw-2/",
+      "title": "Cursus Klassieke Muziek 4 De 20e eeuw Ga mee op een inspirerende reis door de muziekgeschiedenis! wo 10 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/oh-voyage-2026/",
-      "title": "vr 26.2 Oh Voyage Anatolian psych dance",
+      "url": "https://simplon.nl/events/the-skints-2026/",
+      "title": "vr 26.2 The Skints East-London Reggae",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33117/kiioto",
-      "title": "zo 21 feb. zo 21 feb. KIIŌTŌ FEATURING LOU RHODES OF LAMB",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33125/90s-now",
+      "title": "za 13 feb. za 13 feb. 90'S NOW De Enige Echte",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2261,22 +2261,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/erik-bosgraaf-cordevento/",
-      "title": "Erik Bosgraaf & Cordevento 17e-eeuwse muziek uit de Spaanse gebieden door drie internationale topmusici do 4 feb",
+      "url": "https://www.spotgroningen.nl/programma/nachtwacht-5/",
+      "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek \"Nachtwacht grijpt vol naar je hart\" ★★★★★ de Volkskrant wo 10 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/aili-orson/",
-      "title": "zo 28.2 Aili & Orson Leftfield electronica mixed with Japanese 80s synthpop",
+      "url": "https://simplon.nl/events/oh-voyage-2026/",
+      "title": "vr 26.2 Oh Voyage Anatolian psych dance",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33116/refreshed-orchestra-the-neptunes",
-      "title": "zo 21 feb. RE:FRESHED ORCHESTRA: THE NEPTUNES ORKESTRAAL EERBETOON AAN DE MUZIKALE ERFENIS VAN HIPHOP, R&B EN POP!",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33083/kans",
+      "title": "vr 19 feb. KANS I NEED SOMETHING MORE",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2310,22 +2310,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/remko-vrijdag-2/",
-      "title": "Remko Vrijdag Marko Maandag Een onvoorspelbare avond vol absurde wendingen do 4 feb",
+      "url": "https://www.spotgroningen.nl/programma/kirill-gerstein/",
+      "title": "Kirill Gerstein Van Mendelssohn tot Liszt: fris, direct en verrassend toegankelijk Wereldklasse wo 10 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/kans/",
-      "title": "vr 5.3 Kans Warme, emotionele r&b en hiphop",
+      "url": "https://simplon.nl/events/aili-orson/",
+      "title": "zo 28.2 Aili & Orson Leftfield electronica mixed with Japanese 80s synthpop",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33129/18-years-of-deep-chris-liebing-3-hour-set",
-      "title": "za 27 feb. za 27 feb. 18 YEARS OF DEEP: CHRIS LIEBING 3 HOUR SET",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33117/kiioto",
+      "title": "zo 21 feb. zo 21 feb. KIIŌTŌ FEATURING LOU RHODES OF LAMB",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2359,22 +2359,22 @@
       "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/alex-ploeg-10/",
-      "title": "Alex Ploeg Niks Persoonlijks (try-out) Vlijmscherpe grappen, persoonlijke verhalen en meeslepende gitaarliedjes Uitverkocht do 4 f",
+      "url": "https://www.spotgroningen.nl/programma/ronald-snijders-6/",
+      "title": "Ronald Snijders Leven met humor Absurd, talig en droog, soms op de rand van melig wo 10 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/tape-toy-2027/",
-      "title": "za 6.3 TAPE TOY Hyperactive grungepop and punky shoegaze",
+      "url": "https://simplon.nl/events/kans/",
+      "title": "vr 5.3 Kans Warme, emotionele r&b en hiphop",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32979/the-doors-rising",
-      "title": "za 6 mrt. za 6 mrt. THE DOORS RISING",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33116/refreshed-orchestra-the-neptunes",
+      "title": "zo 21 feb. RE:FRESHED ORCHESTRA: THE NEPTUNES ORKESTRAAL EERBETOON AAN DE MUZIKALE ERFENIS VAN HIPHOP, R&B EN POP!",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2408,11 +2408,11 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/conny-janssen-danst-9/",
-      "title": "Conny Janssen Danst Behind the Wall Meeslepende dansvoorstelling met livemuziek van Roufaida vr 5 feb",
+      "url": "https://www.spotgroningen.nl/programma/the-surpriseshow/",
+      "title": "The Surpriseshow Via Rudolphi Producties | TOBAL | Nazanin Taheri Rauwe, ontroerende en humoristische solovoorstelling wo 10 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "low_nonmusic"
+      "review_priority": "review"
     },
     {
       "url": "https://simplon.nl/events/systematic/",
@@ -2422,8 +2422,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33121/sterke-koffie",
-      "title": "za 6 mrt. STERKE KOFFIE I BET YOU LOOK GOOD ON THE DANCEFLOOR",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33129/18-years-of-deep-chris-liebing-3-hour-set",
+      "title": "za 27 feb. za 27 feb. 18 YEARS OF DEEP: CHRIS LIEBING 3 HOUR SET",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2443,8 +2443,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-225/",
-      "title": "Noord Nederlands Orkest en Nikola Meeuwsen Rachmaninoff & Sjostakovitsj Een onvergetelijk en monumentaal pianoconcert Wereldklasse",
+      "url": "https://www.spotgroningen.nl/programma/dutch-classical-talent-martin-string-quartet/",
+      "title": "Dutch Classical Talent: Martin String Quartet SPOT Lunchbreak Een van de meest veelbelovende nieuwe Nederlandse strijkkwartetten d",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -2457,8 +2457,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33118/world-of-dance-netherlands-regional-qualifier-2",
-      "title": "zo 7 mrt. zo 7 mrt. WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2 WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32979/the-doors-rising",
+      "title": "za 6 mrt. za 6 mrt. THE DOORS RISING",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2478,22 +2478,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/ruud-smulders/",
-      "title": "Ruud Smulders RÜDSICHTSLOS Winnaar Poelifinario in de categorie Entertainment Prijswinnend za 6 feb",
+      "url": "https://www.spotgroningen.nl/programma/au-pairs/",
+      "title": "Au Pairs Dansbare Britse post-punk met funk en rock do 11 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/dominic-donner/",
-      "title": "vr 12.3 Dominic Donner Dark pop and melancholic electronica",
+      "url": "https://simplon.nl/events/tape-toy-2027/",
+      "title": "za 6.3 TAPE TOY Hyperactive grungepop and punky shoegaze",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33062/hedon-academy-releaseplanningen-en-muziek-uitbrengen-in-eigen-beheer",
-      "title": "ma 8 mrt. ma 8 mrt. HEDON ACADEMY: RELEASEPLANNINGEN EN MUZIEK UITBRENGEN IN EIGEN BEHEER GRATIS TOEGANKELIJK",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33121/sterke-koffie",
+      "title": "za 6 mrt. STERKE KOFFIE I BET YOU LOOK GOOD ON THE DANCEFLOOR",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2506,22 +2506,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/erwin-nyhoff-the-prodigal-sons/",
-      "title": "Erwin Nyhoff & The Prodigal Sons Bluesy Southern Rock met klassiekers van de band aangevuld met solowerk za 6 feb",
+      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-237/",
+      "title": "Noord Nederlands Orkest Beethoven 5 Een programma vol variatie: van alarmerend begin tot uitbundige finale do 11 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/stephen-sire/",
-      "title": "za 13.3 STEPHEN SIRE 2Strijd EP-release",
+      "url": "https://simplon.nl/events/dominic-donner/",
+      "title": "vr 12.3 Dominic Donner Dark pop and melancholic electronica",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33041/erwin-nyhoff-the-prodigal-sons",
-      "title": "do 11 mrt. ERWIN NYHOFF & THE PRODIGAL SONS",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33118/world-of-dance-netherlands-regional-qualifier-2",
+      "title": "zo 7 mrt. zo 7 mrt. WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2 WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2534,22 +2534,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/feuerengel/",
-      "title": "FEUERENGEL- A Tribute To Rammstein Een vurige tributeband Uitverkocht za 6 feb",
+      "url": "https://www.spotgroningen.nl/programma/nachtwacht-6/",
+      "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek \"Nachtwacht grijpt vol naar je hart\" ★★★★★ de Volkskrant vr 12 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/politie-warnsveld-2027/",
-      "title": "vr 19.3 Politie Warnsveld Support: WABR | Compromisloze skapunk",
+      "url": "https://simplon.nl/events/stephen-sire/",
+      "title": "za 13.3 STEPHEN SIRE 2Strijd EP-release",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33051/extince",
-      "title": "vr 12 mrt. vr 12 mrt. EXTINCE Uitverkocht 30 JAAR SPRAAKWATER Uitverkocht",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33062/hedon-academy-releaseplanningen-en-muziek-uitbrengen-in-eigen-beheer",
+      "title": "ma 8 mrt. ma 8 mrt. HEDON ACADEMY: RELEASEPLANNINGEN EN MUZIEK UITBRENGEN IN EIGEN BEHEER GRATIS TOEGANKELIJK",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2562,22 +2562,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/misfit-x-spot-groningen/",
-      "title": "Misfit Queer dansavond met drag, performances en dj's Net bevestigd za 6 feb",
+      "url": "https://www.spotgroningen.nl/programma/theater-utrecht-9/",
+      "title": "Theater Utrecht Woyzeck: In de TBS Een onderzoek met tbs-patiënten, medewerkers en professionele acteurs. vr 12 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/mcscallyfest-2027/",
-      "title": "za 20.3 McScallyfest Minifestival en EP-release vol feestelijke folkpunk",
+      "url": "https://simplon.nl/events/politie-warnsveld-2027/",
+      "title": "vr 19.3 Politie Warnsveld Support: WABR | Compromisloze skapunk",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33042/chefspecial",
-      "title": "za 13 mrt. za 13 mrt. CHEF'SPECIAL Uitverkocht Uitverkocht",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33041/erwin-nyhoff-the-prodigal-sons",
+      "title": "do 11 mrt. ERWIN NYHOFF & THE PRODIGAL SONS",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2590,22 +2590,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/om-en-om-en-om-15-3-jaar/",
-      "title": "Om en Om en Om (1,5-3 jaar) Het Laagland Nog een keer! Uitverkocht zo 7 feb",
+      "url": "https://www.spotgroningen.nl/programma/andre-kuipers-kamerata-zuid/",
+      "title": "André Kuipers & Kamerata Zuid Een muzikale ruimtereis vr 12 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/karel/",
-      "title": "vr 26.3 Karel Eccentric synthpop producer returns with new sound",
+      "url": "https://simplon.nl/events/mcscallyfest-2027/",
+      "title": "za 20.3 McScallyfest Minifestival en EP-release vol feestelijke folkpunk",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33104/final-chapter-albumrelease",
-      "title": "za 13 mrt. FINAL CHAPTER ALBUMRELEASE SUPPORT: HAMERHAAI & LOVE BITE",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33051/extince",
+      "title": "vr 12 mrt. vr 12 mrt. EXTINCE Uitverkocht 30 JAAR SPRAAKWATER Uitverkocht",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2618,8 +2618,64 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/om-en-om-en-om-15-3-jaar-2/",
-      "title": "Om en Om en Om (1,5-3 jaar) Het Laagland Nog een keer! Uitverkocht zo 7 feb",
+      "url": "https://www.spotgroningen.nl/programma/nederlands-kamerkoor-16/",
+      "title": "Nederlands Kamerkoor Zingdag Amateurzangers en -koren krijgen les van professionals za 13 mrt",
+      "venue": "SPOT Groningen",
+      "discovery_source": "https://www.spotgroningen.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://simplon.nl/events/karel/",
+      "title": "vr 26.3 Karel Eccentric synthpop producer returns with new sound",
+      "venue": "Simplon Groningen",
+      "discovery_source": "https://simplon.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33042/chefspecial",
+      "title": "za 13 mrt. za 13 mrt. CHEF'SPECIAL Uitverkocht Uitverkocht",
+      "venue": "Hedon Zwolle",
+      "discovery_source": "https://www.hedon-zwolle.nl/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.cafedeamer.nl/programma/andre-manuel/",
+      "title": "André Manuel Grotesk, compromisloos en muzikaal 19 maart 2027 20:00 TICKETS",
+      "venue": "De Amer",
+      "discovery_source": "https://www.cafedeamer.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.spotgroningen.nl/programma/nachtwacht-7/",
+      "title": "Nachtwacht NITE, Club Guy & Roni, HIIIT, Het Muziek \"Nachtwacht grijpt vol naar je hart\" ★★★★★ de Volkskrant za 13 mrt",
+      "venue": "SPOT Groningen",
+      "discovery_source": "https://www.spotgroningen.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://simplon.nl/events/chest/",
+      "title": "za 27.3 Chest. Electrified noise rock",
+      "venue": "Simplon Groningen",
+      "discovery_source": "https://simplon.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33104/final-chapter-albumrelease",
+      "title": "za 13 mrt. FINAL CHAPTER ALBUMRELEASE SUPPORT: HAMERHAAI & LOVE BITE",
+      "venue": "Hedon Zwolle",
+      "discovery_source": "https://www.hedon-zwolle.nl/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.cafedeamer.nl/programma/will-varley/",
+      "title": "Will Varley Vlijmscherpe teksten, droge Britse humor en nummers die recht het hart raken. 20 maart 2027 20:00 TICKETS",
+      "venue": "De Amer",
+      "discovery_source": "https://www.cafedeamer.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.spotgroningen.nl/programma/nederlands-kamerkoor-14/",
+      "title": "Nederlands Kamerkoor Waanzin! Nederlands beste koor verkent de dunne lijn tussen gekte en genialiteit za 13 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -2639,43 +2695,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.cafedeamer.nl/programma/andre-manuel/",
-      "title": "André Manuel Grotesk, compromisloos en muzikaal 19 maart 2027 20:00 TICKETS",
+      "url": "https://www.cafedeamer.nl/programma/honeybear-the-band/",
+      "title": "Honeybear, The Band Vintage soul, blues en roots 21 maart 2027 14:00 TICKETS",
       "venue": "De Amer",
       "discovery_source": "https://www.cafedeamer.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/swan-lake-6/",
-      "title": "Swan Lake (6+) Introdans Geliefde klassieker in modern jasje voor de hele familie Laatste kaarten ma 8 feb",
-      "venue": "SPOT Groningen",
-      "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://simplon.nl/events/chest/",
-      "title": "za 27.3 Chest. Electrified noise rock",
-      "venue": "Simplon Groningen",
-      "discovery_source": "https://simplon.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32884/daredevils-zing-nederlands-met-me",
-      "title": "vr 19 mrt. vr 19 mrt. DAREDEVILS: ZING NEDERLANDS MET ME 100% NEDERLANDSTALIGE SHOW VAN PARTYBAND DAREDEVILS",
-      "venue": "Hedon Zwolle",
-      "discovery_source": "https://www.hedon-zwolle.nl/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.cafedeamer.nl/programma/will-varley/",
-      "title": "Will Varley Vlijmscherpe teksten, droge Britse humor en nummers die recht het hart raken. 20 maart 2027 20:00 TICKETS",
-      "venue": "De Amer",
-      "discovery_source": "https://www.cafedeamer.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.spotgroningen.nl/programma/contra-12-2/",
-      "title": "CONTRA (12+) WabiSabi | Het Houten Huis | HIIIT \"Een van de beste voorstellingen van het jaar\" (★★★★ Dagblad van het Noorden) Laat",
+      "url": "https://www.spotgroningen.nl/programma/nederlandse-bachvereniging-20/",
+      "title": "Nederlandse Bachvereniging Matthäus Passion Een van de indrukwekkendste verhalen ooit, verteld met ontroerende muziek en zang zo 1",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -2688,36 +2716,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33035/het-goede-doel",
-      "title": "zo 28 mrt. zo 28 mrt. HET GOEDE DOEL GOEDE WIJN BEHOEFT GEEN KRANS",
-      "venue": "Hedon Zwolle",
-      "discovery_source": "https://www.hedon-zwolle.nl/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.cafedeamer.nl/programma/honeybear-the-band/",
-      "title": "Honeybear, The Band Vintage soul, blues en roots 21 maart 2027 14:00 TICKETS",
-      "venue": "De Amer",
-      "discovery_source": "https://www.cafedeamer.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.spotgroningen.nl/programma/nabil-3/",
-      "title": "Nabil Daar is hij weer! Mix van komische typetjes en muzikale verrassingen di 9 feb",
-      "venue": "SPOT Groningen",
-      "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://simplon.nl/events/plonki/",
-      "title": "vr 9.4 plonki Immersive and dreamy indie rock",
-      "venue": "Simplon Groningen",
-      "discovery_source": "https://simplon.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33050/temple-of-wave-tribute-night-the-cure-depeche-mode-simple-minds",
-      "title": "zo 4 apr. zo 4 apr. TEMPLE OF WAVE TRIBUTE NIGHT: THE CURE + DEPECHE MODE + SIMPLE MINDS",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32884/daredevils-zing-nederlands-met-me",
+      "title": "vr 19 mrt. vr 19 mrt. DAREDEVILS: ZING NEDERLANDS MET ME 100% NEDERLANDSTALIGE SHOW VAN PARTYBAND DAREDEVILS",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2730,8 +2730,64 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/compagnie-red-yellow-and-blue-2/",
-      "title": "Compagnie Red, Yellow and Blue Katwijk “Een ijzersterk generatiedrama verpakt als hilarische sitcom.” ★★★★★ de Volkskrant Uitverko",
+      "url": "https://www.spotgroningen.nl/programma/het-goede-doel/",
+      "title": "Het Goede Doel Altijd en Eeuwig Tour Ze zijn terug! Uitverkocht zo 14 mrt",
+      "venue": "SPOT Groningen",
+      "discovery_source": "https://www.spotgroningen.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://simplon.nl/events/plonki/",
+      "title": "vr 9.4 plonki Immersive and dreamy indie rock",
+      "venue": "Simplon Groningen",
+      "discovery_source": "https://simplon.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33035/het-goede-doel",
+      "title": "zo 28 mrt. zo 28 mrt. HET GOEDE DOEL GOEDE WIJN BEHOEFT GEEN KRANS",
+      "venue": "Hedon Zwolle",
+      "discovery_source": "https://www.hedon-zwolle.nl/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.cafedeamer.nl/programma/stef-paglia-band/",
+      "title": "Stef Paglia & band Moderne energie met vintage roots 29 maart 2027 14:00 TICKETS",
+      "venue": "De Amer",
+      "discovery_source": "https://www.cafedeamer.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.spotgroningen.nl/programma/the-haunted-youth/",
+      "title": "The Haunted Youth Emo synthbeladen indierock Uitverkocht ma 15 mrt",
+      "venue": "SPOT Groningen",
+      "discovery_source": "https://www.spotgroningen.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://simplon.nl/events/sven-cilliers-2027/",
+      "title": "za 10.4 Sven Cilliers Intimate singer-songwriter pop",
+      "venue": "Simplon Groningen",
+      "discovery_source": "https://simplon.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33050/temple-of-wave-tribute-night-the-cure-depeche-mode-simple-minds",
+      "title": "zo 4 apr. zo 4 apr. TEMPLE OF WAVE TRIBUTE NIGHT: THE CURE + DEPECHE MODE + SIMPLE MINDS",
+      "venue": "Hedon Zwolle",
+      "discovery_source": "https://www.hedon-zwolle.nl/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.cafedeamer.nl/programma/the-hoochies/",
+      "title": "The Hoochies Een rauwe knipoog naar de klassieke Amerikaanse bluescultuur 2 april 2027 20:00 TICKETS",
+      "venue": "De Amer",
+      "discovery_source": "https://www.cafedeamer.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.spotgroningen.nl/programma/micha-wertheim-15/",
+      "title": "Micha Wertheim Micha Wertheim voor iedereen (reprise) Micha Wertheim maakt, te laat, eindelijk een voorstelling speciaal voor iede",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -2751,43 +2807,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.cafedeamer.nl/programma/stef-paglia-band/",
-      "title": "Stef Paglia & band Moderne energie met vintage roots 29 maart 2027 14:00 TICKETS",
+      "url": "https://www.cafedeamer.nl/programma/the-lonesome-malones/",
+      "title": "The Lonesome Malones Authentieke Amerikaanse bluegrass 3 april 2027 20:00 TICKETS",
       "venue": "De Amer",
       "discovery_source": "https://www.cafedeamer.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/de-broers-van-arkel/",
-      "title": "De Broers van Arkel Zeg maar u Een avond vol droge humor, muzikale vondsten en onverwachte poëzie wo 10 feb",
-      "venue": "SPOT Groningen",
-      "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://simplon.nl/events/sven-cilliers-2027/",
-      "title": "za 10.4 Sven Cilliers Intimate singer-songwriter pop",
-      "venue": "Simplon Groningen",
-      "discovery_source": "https://simplon.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33019/politie-warnsveld",
-      "title": "vr 9 apr. vr 9 apr. POLITIE WARNSVELD Uitverkocht Uitverkocht",
-      "venue": "Hedon Zwolle",
-      "discovery_source": "https://www.hedon-zwolle.nl/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.cafedeamer.nl/programma/the-hoochies/",
-      "title": "The Hoochies Een rauwe knipoog naar de klassieke Amerikaanse bluescultuur 2 april 2027 20:00 TICKETS",
-      "venue": "De Amer",
-      "discovery_source": "https://www.cafedeamer.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.spotgroningen.nl/programma/henk-neven-imogen-cooper/",
-      "title": "Henk Neven & Imogen Cooper Winterreise Schubert Een van de grote hoogtepunten uit de klassieke muziek wo 10 feb",
+      "url": "https://www.spotgroningen.nl/programma/daan-van-der-hoeven-2/",
+      "title": "Daan van der Hoeven Mensenmens (reprise) Weergaloze improvisaties en interacties met het publiek di 16 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -2800,36 +2828,8 @@
       "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32915/skroetfest-2027",
-      "title": "za 10 apr. za 10 apr. SKROETFEST 2027 Uitverkocht Uitverkocht",
-      "venue": "Hedon Zwolle",
-      "discovery_source": "https://www.hedon-zwolle.nl/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.cafedeamer.nl/programma/the-lonesome-malones/",
-      "title": "The Lonesome Malones Authentieke Amerikaanse bluegrass 3 april 2027 20:00 TICKETS",
-      "venue": "De Amer",
-      "discovery_source": "https://www.cafedeamer.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.spotgroningen.nl/programma/the-bootleg-beatles-4/",
-      "title": "The Bootleg Beatles Zeven legendarische Beatles-momenten komen opnieuw tot leven do 11 feb",
-      "venue": "SPOT Groningen",
-      "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://simplon.nl/events/alexander-moto-vinyl-release-2027/",
-      "title": "vr 16.4 Alexander Moto Introspectieve Fries- en Nederlandstalige hiphop",
-      "venue": "Simplon Groningen",
-      "discovery_source": "https://simplon.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33061/hedon-academy-achter-de-schermen-van-een-artiestenmanager",
-      "title": "ma 12 apr. ma 12 apr. HEDON ACADEMY: ACHTER DE SCHERMEN VAN EEN ARTIESTENMANAGER GRATIS TOEGANKELIJK",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33019/politie-warnsveld",
+      "title": "vr 9 apr. vr 9 apr. POLITIE WARNSVELD Uitverkocht Uitverkocht",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2842,22 +2842,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/compagnie-red-yellow-and-blue/",
-      "title": "Compagnie Red, Yellow and Blue Katwijk “Een ijzersterk generatiedrama verpakt als hilarische sitcom.” ★★★★★ de Volkskrant Uitverko",
+      "url": "https://www.spotgroningen.nl/programma/kim-karssen-2/",
+      "title": "Kim Karssen God is een snotje Explosieve mix van cabaret, performance en fysieke uitbarstingen di 16 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
+      "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://simplon.nl/events/garth/",
-      "title": "za 17.4 Garth. An Afrofuturist journey through rock, soul and R&B",
+      "url": "https://simplon.nl/events/alexander-moto-vinyl-release-2027/",
+      "title": "vr 16.4 Alexander Moto Introspectieve Fries- en Nederlandstalige hiphop",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33036/zoe-livay",
-      "title": "do 15 apr. do 15 apr. ZOE LIVAY",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32915/skroetfest-2027",
+      "title": "za 10 apr. za 10 apr. SKROETFEST 2027 Uitverkocht Uitverkocht",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2870,22 +2870,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/rob-kemps-3/",
-      "title": "Rob Kemps Laat me niet alleen In de voetsporen van Brel do 11 feb",
+      "url": "https://www.spotgroningen.nl/programma/the-clarks-ft-rinus-gerritsen-cesar-zuiderwijk/",
+      "title": "The Clarks feat. Rinus Gerritsen & Cesar Zuiderwijk Eerbetoon aan Golden Earring wo 17 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/no-barrier-april-2027/",
-      "title": "vr 23.4 NO BARRIER XL Edition | Punk, Emo, Rock & Metalcore Party",
+      "url": "https://simplon.nl/events/garth/",
+      "title": "za 17.4 Garth. An Afrofuturist journey through rock, soul and R&B",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33057/politie-warnsveld-extra-show",
-      "title": "do 15 apr. POLITIE WARNSVELD - EXTRA SHOW Uitverkocht Uitverkocht",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33061/hedon-academy-achter-de-schermen-van-een-artiestenmanager",
+      "title": "ma 12 apr. ma 12 apr. HEDON ACADEMY: ACHTER DE SCHERMEN VAN EEN ARTIESTENMANAGER GRATIS TOEGANKELIJK",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2898,22 +2898,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/de-dansers-5/",
-      "title": "De Dansers Howling Road Een dansconcert over landen, loslaten en elkaar vasthouden vr 12 feb",
+      "url": "https://www.spotgroningen.nl/programma/introdans-8/",
+      "title": "Introdans KYLIAN Introdans eert het kunstenaarschap van meesterchoreograaf Jirí Kylián wo 17 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/volviers/",
-      "title": "za 24.4 Volviers Schunnig rapduo",
+      "url": "https://simplon.nl/events/no-barrier-april-2027/",
+      "title": "vr 23.4 NO BARRIER XL Edition | Punk, Emo, Rock & Metalcore Party",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33112/edwin-evers-band",
-      "title": "vr 16 apr. EDWIN EVERS BAND CLASSICS TOUR PART II",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33036/zoe-livay",
+      "title": "do 15 apr. do 15 apr. ZOE LIVAY",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2926,22 +2926,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/het-zuidelijk-toneel-13/",
-      "title": "Het Zuidelijk Toneel F*CK LOLITA Lolita strikes back Prijswinnend vr 12 feb",
+      "url": "https://www.spotgroningen.nl/programma/oscar-smit/",
+      "title": "Oscar Smit €472.000 Oscar fileert op geestige wijze de overspannen woningmarkt wo 17 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "low_nonmusic"
+      "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/blackbird-2027/",
-      "title": "za 24.4 Blackbird Melodious vintage pop",
+      "url": "https://simplon.nl/events/volviers/",
+      "title": "za 24.4 Volviers Schunnig rapduo",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33113/edwin-evers-band",
-      "title": "za 17 apr. za 17 apr. EDWIN EVERS BAND Laatste kans CLASSICS TOUR PART II",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33057/politie-warnsveld-extra-show",
+      "title": "do 15 apr. POLITIE WARNSVELD - EXTRA SHOW Uitverkocht Uitverkocht",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2954,22 +2954,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-235/",
-      "title": "Noord Nederlands Orkest Valentijnsconcert Liefdesmuziek en opera-aria’s rond Valentijnsdag vr 12 feb",
+      "url": "https://www.spotgroningen.nl/programma/de-warme-winkel-9/",
+      "title": "De Warme Winkel R2D2_or_not_2B2 Mens, machine en meesterwerk in ontbinding do 18 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/woody-grooves-bakbeest/",
-      "title": "do 29.4 Simplon UP Woody Grooves + Bakbeest Dansbaar en humoristisch",
+      "url": "https://simplon.nl/events/blackbird-2027/",
+      "title": "za 24.4 Blackbird Melodious vintage pop",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33124/stones-sessions",
-      "title": "do 22 apr. do 22 apr. STONES SESSIONS 65 LICKS CLUBTOUR",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33112/edwin-evers-band",
+      "title": "vr 16 apr. EDWIN EVERS BAND CLASSICS TOUR PART II",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -2982,22 +2982,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/bazart-2/",
-      "title": "Bazart Belgische popsensatie na tien jaar nog steeds sterker dan ooit za 13 feb",
+      "url": "https://www.spotgroningen.nl/programma/orange-skyline-4/",
+      "title": "Orange Skyline Snelgroeiende indierockband in een intieme setting Uitverkocht do 18 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/josua-peter-2027/",
-      "title": "vr 30.4 Josua Peter Dynamic indie folk and pop",
+      "url": "https://simplon.nl/events/woody-grooves-bakbeest/",
+      "title": "do 29.4 Simplon UP Woody Grooves + Bakbeest Dansbaar en humoristisch",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32968/ruben-hillen",
-      "title": "vr 23 apr. RUBEN HILLEN WINNAAR THE VOICE OF HOLLAND",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33113/edwin-evers-band",
+      "title": "za 17 apr. za 17 apr. EDWIN EVERS BAND Laatste kans CLASSICS TOUR PART II",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3010,22 +3010,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/derondederoo-feikes-huis/",
-      "title": "DeRondedeRoo/Feikes Huis Please don't make love to me, I'm exhausted Een humoristische, ontroerende trip vol herkenning en vervree",
+      "url": "https://www.spotgroningen.nl/programma/isa-hoes-edwin-jonker-e-a/",
+      "title": "Isa Hoes, Edwin Jonker e.a. De Verbouwing Naar het zinderende boek van Saskia Noort vr 19 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/adriaan-persons/",
-      "title": "vr 7.5 Adriaan Persons Eigenzinnige Nederpop",
+      "url": "https://simplon.nl/events/josua-peter-2027/",
+      "title": "vr 30.4 Josua Peter Dynamic indie folk and pop",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33060/hedon-academy-vaktor",
-      "title": "ma 10 mei ma 10 mei HEDON ACADEMY: VAKTOR GRATIS TOEGANKELIJK",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33124/stones-sessions",
+      "title": "do 22 apr. do 22 apr. STONES SESSIONS 65 LICKS CLUBTOUR",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3038,22 +3038,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/saman-aminis-integratieplan2/",
-      "title": "Saman Amini's Integratieplan #2 Alles is Perspectief Saman ontregelt met scherpe grappen, persoonlijke verhalen en meeslepende muz",
+      "url": "https://www.spotgroningen.nl/programma/somer-kamerorkest/",
+      "title": "Somer Kamerorkest Mythische proporties in een aards formaat Kamerorkest van the next generation speelt muziek van Somer, Wagner en",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/king-no-one-2027/",
-      "title": "za 8.5 King No-One British live altpop force to be reckoned with",
+      "url": "https://simplon.nl/events/adriaan-persons/",
+      "title": "vr 7.5 Adriaan Persons Eigenzinnige Nederpop",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33152/these-go-to-eleven",
-      "title": "do 13 mei do 13 mei THESE GO TO ELEVEN BARTEK + BONAKAR + HYPERDOG",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32968/ruben-hillen",
+      "title": "vr 23 apr. RUBEN HILLEN WINNAAR THE VOICE OF HOLLAND",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3066,22 +3066,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/taylor-swift-fanparty/",
-      "title": "Taylor Swift Fanparty Jouw eigen Eras-avond in De Oosterpoort za 13 feb",
+      "url": "https://www.spotgroningen.nl/programma/stephanie-struijk-7/",
+      "title": "Stephanie Struijk Nederlandse singer-songwriter komt met nieuwe voorstelling vr 19 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/nienke-leone/",
-      "title": "vr 14.5 Nienke Leone Eerlijke en catchy popliedjes",
+      "url": "https://simplon.nl/events/king-no-one-2027/",
+      "title": "za 8.5 King No-One British live altpop force to be reckoned with",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32997/the-rory-gallagher-project",
-      "title": "vr 14 mei vr 14 mei THE RORY GALLAGHER PROJECT",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33060/hedon-academy-vaktor",
+      "title": "ma 10 mei ma 10 mei HEDON ACADEMY: VAKTOR GRATIS TOEGANKELIJK",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3094,22 +3094,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/the-dirty-daddies-5/",
-      "title": "The Dirty Daddies Let The Good Times Roll Een rollercoaster van feestvreugde en ontembare energie Uitverkocht za 13 feb",
+      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-238/",
+      "title": "Noord Nederlands Orkest Matthäus Passion Bachs Matthäus Passion met een unieke interpretatie za 20 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/mood-bored-2027/",
-      "title": "vr 28.5 Mood Bored Catchy and raw shoegaze mixed with catchy poppy hooks",
+      "url": "https://simplon.nl/events/nienke-leone/",
+      "title": "vr 14.5 Nienke Leone Eerlijke en catchy popliedjes",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33059/hedon-academy-werken-als-sessiemuzikant",
-      "title": "ma 31 mei ma 31 mei HEDON ACADEMY: WERKEN ALS SESSIEMUZIKANT GRATIS TOEGANKELIJK",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33152/these-go-to-eleven",
+      "title": "do 13 mei do 13 mei THESE GO TO ELEVEN BARTEK + BONAKAR + HYPERDOG",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3122,22 +3122,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/kolner-akademie/",
-      "title": "Kölner Akademie Stabat Mater Pergolesi’s Stabat Mater en Salve Regina: zacht, helder en recht naar het hart zo 14 feb",
+      "url": "https://www.spotgroningen.nl/programma/lang-leve-annie-m-g/",
+      "title": "Lang Leve Annie M.G. Suzan Seegers Job Bovelander e.a. Eerbetoon aan de vrouw die Nederland leerde lachen, denken en voelen za 20 ",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/maartje-kaya/",
-      "title": "wo 9.6 Maartje + Kaya Krachtige en kleurrijke Nederpop",
+      "url": "https://simplon.nl/events/mood-bored-2027/",
+      "title": "vr 28.5 Mood Bored Catchy and raw shoegaze mixed with catchy poppy hooks",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33153/these-go-to-eleven",
-      "title": "do 10 jun. do 10 jun. THESE GO TO ELEVEN GRAAFLANDGRAAF + LODYNE + TRAY",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32997/the-rory-gallagher-project",
+      "title": "vr 14 mei vr 14 mei THE RORY GALLAGHER PROJECT",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3150,22 +3150,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/tarja/",
-      "title": "Tarja - Frisson Live 2027 + special Guest: The Optimist In Me + support: The Sky's Invloedrijke stem binnen symfonische en heavy m",
+      "url": "https://www.spotgroningen.nl/programma/morpheus/",
+      "title": "Morpheus Ingetogen, filmische, dromerige liedjes Net bevestigd za 20 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://simplon.nl/events/extince-dns/",
-      "title": "vr 1.10 50 jaar Simplon Extince & DJ DNS Spraakwater Forever",
+      "url": "https://simplon.nl/events/maartje-kaya/",
+      "title": "wo 9.6 Maartje + Kaya Krachtige en kleurrijke Nederpop",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32998/tangarine-ijsselconcert-vroeg",
-      "title": "ma 21 jun. ma 21 jun. TANGARINE IJSSELCONCERT VROEG Uitverkocht UNIEKE SHOW AAN DE OEVERS VAN DE IJSSEL Uitverkocht",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33059/hedon-academy-werken-als-sessiemuzikant",
+      "title": "ma 31 mei ma 31 mei HEDON ACADEMY: WERKEN ALS SESSIEMUZIKANT GRATIS TOEGANKELIJK",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3178,22 +3178,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/amsterdam-sinfonietta-ish-dance-collective-2/",
-      "title": "Amsterdam Sinfonietta & ISH Dance Collective Till Death Do Us Part (or Not) Humoristisch verhaal verpakt in strijkersmuziek en acr",
+      "url": "https://www.spotgroningen.nl/programma/koka-kola-rivier-9/",
+      "title": "Koka Kola Rivier (9+) De Toneelmakerij Meeslepende familievoorstelling over het verlangen naar de plek waar je vandaan komt zo 21 ",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
+      "review_priority": "low_nonmusic"
     },
     {
-      "url": "https://simplon.nl/events/splendid-2027/",
-      "title": "vr 12.11 50 jaar Simplon Splendid 25 years of Splendid",
+      "url": "https://simplon.nl/events/extince-dns/",
+      "title": "vr 1.10 50 jaar Simplon Extince & DJ DNS Spraakwater Forever",
       "venue": "Simplon Groningen",
       "discovery_source": "https://simplon.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/32999/tangarine-ijsselconcert-laat",
-      "title": "ma 21 jun. TANGARINE IJSSELCONCERT LAAT Uitverkocht UNIEKE SHOW AAN DE OEVERS VAN DE IJSSEL Uitverkocht",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33153/these-go-to-eleven",
+      "title": "do 10 jun. do 10 jun. THESE GO TO ELEVEN GRAAFLANDGRAAF + LODYNE + TRAY",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3206,15 +3206,22 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/joris-teepe-presents-nyctg-40/",
-      "title": "Joris Teepe presents: NYCTG Voor een kleine prijs genieten van topjazzmuzikanten ma 15 feb",
+      "url": "https://www.spotgroningen.nl/programma/huub-van-der-lubbe-en-jan-robijns/",
+      "title": "Huub van der Lubbe en Jan Robijns NEEM HET LICHT Liedjes uit het rijke muzikale verhalen, nieuw werk, verhalen en anekdotes Uitver",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33127/bee-gees-by-maincourse",
-      "title": "do 23 sep. do 23 sep. BEE GEES BY MAINCOURSE 50 JAAR SATURDAY NIGHT FEVER!",
+      "url": "https://simplon.nl/events/splendid-2027/",
+      "title": "vr 12.11 50 jaar Simplon Splendid 25 years of Splendid",
+      "venue": "Simplon Groningen",
+      "discovery_source": "https://simplon.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32998/tangarine-ijsselconcert-vroeg",
+      "title": "ma 21 jun. ma 21 jun. TANGARINE IJSSELCONCERT VROEG Uitverkocht UNIEKE SHOW AAN DE OEVERS VAN DE IJSSEL Uitverkocht",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3227,15 +3234,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/naar-het-front-in-oekraine/",
-      "title": "Naar het front in Oekraïne Tommy Wieringa en Jaap Scholten 5 jaar oorlog en onverzettelijkheid di 16 feb",
+      "url": "https://www.spotgroningen.nl/programma/maartje-en-kine-2/",
+      "title": "Maartje en Kine DE BINGO SHOW De muzikaalste bingo show van Nederland di 23 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33126/the-bruceband-plays-best-of-springsteen-the-e-street-band",
-      "title": "vr 24 sep. vr 24 sep. THE BRUCEBAND PLAYS BEST OF SPRINGSTEEN & THE E-STREET BAND THE 1999 REUNION TOUR SETLIST",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/32999/tangarine-ijsselconcert-laat",
+      "title": "ma 21 jun. TANGARINE IJSSELCONCERT LAAT Uitverkocht UNIEKE SHOW AAN DE OEVERS VAN DE IJSSEL Uitverkocht",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3248,15 +3255,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/nederlands-saxofoon-octet-karin-strobos/",
-      "title": "Nederlands Saxofoon Octet & Karin Strobos Een gloednieuwe bewerking van Piazzolla’s beroemde tango-opera di 16 feb",
+      "url": "https://www.spotgroningen.nl/programma/van-vleuten-en-van-muiswinkel/",
+      "title": "Van Vleuten en Van Muiswinkel Alles Onder Controle Diederik van Vleuten en Erik van Muiswinkel maken hun langverwachte terugkeer d",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33049/new-purple-celebration-the-music-of-prince",
-      "title": "vr 1 okt. vr 1 okt. NEW PURPLE CELEBRATION - THE MUSIC OF PRINCE",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33127/bee-gees-by-maincourse",
+      "title": "do 23 sep. do 23 sep. BEE GEES BY MAINCOURSE 50 JAAR SATURDAY NIGHT FEVER!",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3269,15 +3276,15 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/yorick-van-norden/",
-      "title": "Yorick van Norden Abbey Road: The Beatles, Pink Floyd en ik Nederlandse singer-songwriter met hart voor de sixties di 16 feb",
+      "url": "https://www.spotgroningen.nl/programma/van-vleuten-en-van-muiswinkel-2/",
+      "title": "Van Vleuten en Van Muiswinkel Alles Onder Controle Diederik van Vleuten en Erik van Muiswinkel maken hun langverwachte terugkeer w",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.hedon-zwolle.nl/voorstelling/33109/hedon-nye-2026",
-      "title": "",
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33126/the-bruceband-plays-best-of-springsteen-the-e-street-band",
+      "title": "vr 24 sep. vr 24 sep. THE BRUCEBAND PLAYS BEST OF SPRINGSTEEN & THE E-STREET BAND THE 1999 REUNION TOUR SETLIST",
       "venue": "Hedon Zwolle",
       "discovery_source": "https://www.hedon-zwolle.nl/",
       "review_priority": "review"
@@ -3290,8 +3297,36 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-248/",
-      "title": "Noord Nederlands Orkest Openbare repetitie Sprookjesachtige klanken en lyriek in Dvořáks Achtste Symfonie wo 17 feb",
+      "url": "https://www.spotgroningen.nl/programma/the-monster-trilogy/",
+      "title": "The Monster Trilogy Toneel­schuur Producties | De Nationale Opera | RIGHTABOUTNOW INC Wervelende theatertrip vol horror, humor en ",
+      "venue": "SPOT Groningen",
+      "discovery_source": "https://www.spotgroningen.nl/programma/",
+      "review_priority": "low_nonmusic"
+    },
+    {
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33049/new-purple-celebration-the-music-of-prince",
+      "title": "vr 1 okt. vr 1 okt. NEW PURPLE CELEBRATION - THE MUSIC OF PRINCE",
+      "venue": "Hedon Zwolle",
+      "discovery_source": "https://www.hedon-zwolle.nl/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-239/",
+      "title": "Noord Nederlands Orkest Matthaus Passion Bachs Matthäus Passion met een unieke interpretatie vr 26 mrt",
+      "venue": "SPOT Groningen",
+      "discovery_source": "https://www.spotgroningen.nl/programma/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33167/kevin-morby",
+      "title": "",
+      "venue": "Hedon Zwolle",
+      "discovery_source": "https://www.hedon-zwolle.nl/",
+      "review_priority": "review"
+    },
+    {
+      "url": "https://www.spotgroningen.nl/programma/jet-van-der-steen/",
+      "title": "Jet van der Steen Van slaapkamer naar popster vr 26 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3304,8 +3339,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/debby-gerritsen/",
-      "title": "Debby Gerritsen, Eveline Stallaart en Ronald Giphart Over de liefde - de theatershow Avond vol inzichten, herkenning, humor en ong",
+      "url": "https://www.spotgroningen.nl/programma/micky-overman-2/",
+      "title": "Micky Overman Netherlands 2027 Scherpzinnige schrijfster en zelfverzekerde performer vr 26 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3318,8 +3353,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/gavin-reijnders-2/",
-      "title": "Gavin Reijnders Jazzebelle Muzikale avond vol plezier met een gezonde dosis zelfspot en ouderwetse glamour wo 17 feb",
+      "url": "https://www.spotgroningen.nl/programma/stefan-de-walle-donny-ronny-etc/",
+      "title": "Stefan de Walle, Donny Ronny e.a. Het uur van de waarheid Gebaseerd op een waargebeurd Nederlands verhaal za 27 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3332,11 +3367,11 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/teun-van-den-elzen-6/",
-      "title": "Teun van den Elzen Ze moesten eens weten (try-out) Winnaar Neerlands Hoop Uitverkocht wo 17 feb",
+      "url": "https://www.spotgroningen.nl/programma/anneke-van-giersbergen-6/",
+      "title": "Anneke van Giersbergen The Irish Road Trip Een van de veelzijdigste stemmen van NL in een fraaie bloemlezing van Ierse muziek za 2",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
+      "review_priority": "low_nonmusic"
     },
     {
       "url": "https://www.hedon-zwolle.nl/voorstelling/33165/jp-den-tex-tineke-schoemaker",
@@ -3346,8 +3381,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/coffee-break-ism-prins-claus-conservatorium-18/",
-      "title": "Coffee Break ism Prins Claus Conservatorium Trakteer jezelf op koffie en muziek van aanstormend talent op de donderdagochtend do 1",
+      "url": "https://www.spotgroningen.nl/programma/miss-montreal-12/",
+      "title": "Miss Montreal Oude en nieuwe muziek, verhalen en gezelligheid! za 27 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3360,11 +3395,11 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/ruben-hillen/",
-      "title": "Ruben Hillen The Voice-winnaar doet de podia aan Uitverkocht do 18 feb",
+      "url": "https://www.spotgroningen.nl/programma/de-musical-zonder-billen-4/",
+      "title": "De musical zonder billen (4+) Jaski & Groenteman Een vrolijke familiemusical vol humor en liedjes ma 29 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
+      "review_priority": "low_nonmusic"
     },
     {
       "url": "https://www.hedon-zwolle.nl/voorstelling/33162/pink-project-presents-pink-floyd-live",
@@ -3374,8 +3409,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-226/",
-      "title": "Noord Nederlands Orkest en Arabella Steinbacher Dvorák 8 Sprookjesachtige klanken en lyriek in Dvořáks Achtste Symfonie Wereldklas",
+      "url": "https://www.spotgroningen.nl/programma/davina-michelle-7/",
+      "title": "Davina Michelle Nederlandse popster tourt langs Europese zalen ma 29 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3388,8 +3423,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/the-current/",
-      "title": "The Current Club Guy & Roni, Boris Acket en HIIIT Waar de nacht je meeneemt en niet meer loslaat Uitverkocht do 18 feb",
+      "url": "https://www.spotgroningen.nl/programma/baby-reindeer/",
+      "title": "Baby Reindeer Thijs van Meeberg Sensationele solo naar de Netflixhit van Richard Gadd di 30 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3402,11 +3437,11 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/teun-van-den-elzen-7/",
-      "title": "Teun van den Elzen Ze moesten eens weten (try-out) Winnaar Neerlands Hoop Uitverkocht do 18 feb",
+      "url": "https://www.spotgroningen.nl/programma/theater-oostpool-20/",
+      "title": "Theater Oostpool Millennial II: Browser History X Zwarte comedy over schaamte, verlangen en het recht op een duistere kant di 30 m",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
+      "review_priority": "low_nonmusic"
     },
     {
       "url": "https://www.hedon-zwolle.nl/voorstelling/33160/bluesz-more",
@@ -3416,8 +3451,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/vroegzat-11/",
-      "title": "VroegZat Een clubfeest dat het nachtleven terugbrengt naar de avond vr 19 feb",
+      "url": "https://www.spotgroningen.nl/programma/daniel-arends-12/",
+      "title": "Daniel Arends High Class Bitch (reprise) Nadenken door je lachtranen heen Uitverkocht wo 31 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3430,8 +3465,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/the-current-3/",
-      "title": "The Current Club Guy & Roni, Boris Acket en HIIIT Waar de nacht je meeneemt en niet meer loslaat Laatste kaarten vr 19 feb",
+      "url": "https://www.spotgroningen.nl/programma/fright-years/",
+      "title": "Fright Years Filmische indierock waarin kwetsbare songs uitgroeien tot grootse refreinen wo 31 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3444,8 +3479,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/omasta/",
-      "title": "Omasta Jazz met de grooves van hiphop vr 19 feb",
+      "url": "https://www.spotgroningen.nl/programma/daniel-arends-18/",
+      "title": "Daniel Arends Had ik maar nooit zo aardig gedaan (reprise) Twee shows op één avond Uitverkocht wo 31 mrt",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3458,8 +3493,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/the-glamrocks/",
-      "title": "The Glory of Glamrock Henkjan Smits & The Glamrocks Topmuzikanten geven uitbundig feestje rond de onvergetelijke glamrock-periode ",
+      "url": "https://www.spotgroningen.nl/programma/daniel-arends-19/",
+      "title": "Daniel Arends High Class Bitch (reprise) Nadenken door je lachtranen heen Uitverkocht do 1 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3472,11 +3507,11 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/grondtonen-9-5/",
-      "title": "Grondtonen (9+) Het Houten Huis muziek vanuit de diepte za 20 feb",
+      "url": "https://www.spotgroningen.nl/programma/ivgigreben-4/",
+      "title": "Ivgi&Greben What we leave behind Indringende dansvoorstelling over nalatenschap, verbondenheid en transformatie do 1 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
+      "review_priority": "low_nonmusic"
     },
     {
       "url": "https://www.hedon-zwolle.nl/voorstelling/33137/de-etalage-rootsfolk",
@@ -3486,8 +3521,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/tinlicker/",
-      "title": "Tinlicker presented by Kemistry Melodieuze elektronische muziek met een filmische sound za 20 feb",
+      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-flex-abonnement/",
+      "title": "Noord Nederlands Orkest Flex Abonnement Geniet met dit vrije keuze abonnement van concerten van het Noord Nederlands Orkest do 1 a",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3500,8 +3535,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/grondtonen-9-6/",
-      "title": "Grondtonen (9+) Het Houten Huis muziek vanuit de diepte za 20 feb",
+      "url": "https://www.spotgroningen.nl/programma/edwin-evers-band-6/",
+      "title": "Edwin Evers Band Classics Tour - Part II Classics Tour Part 2 do 1 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3514,8 +3549,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/the-current-2/",
-      "title": "The Current Club Guy & Roni, Boris Acket en HIIIT Waar de nacht je meeneemt en niet meer loslaat za 20 feb",
+      "url": "https://www.spotgroningen.nl/programma/daniel-arends-20/",
+      "title": "Daniel Arends Had ik maar nooit zo aardig gedaan (reprise) Twee shows op één avond Uitverkocht do 1 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3528,8 +3563,8 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/jesper-lindell-the-brunnsvick-sounds/",
-      "title": "Jesper Lindell & The Brunnsvick Sounds TakeRoot presents: Mix van soul, southern rock en americana za 20 feb",
+      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-250/",
+      "title": "Noord Nederlands Orkest Doe maar mee Band Leerlingen spelen muziek met het NNO tijdens de Kindermuziekweek vr 2 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
@@ -3542,148 +3577,134 @@
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/grondtonen-9-7/",
-      "title": "Grondtonen (9+) Het Houten Huis muziek vanuit de diepte zo 21 feb",
+      "url": "https://www.spotgroningen.nl/programma/alcest/",
+      "title": "Alcest support: Agriculture Grondleggers van het blackgaze-genre vr 2 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/mick-flannery/",
-      "title": "Mick Flannery + support: Abigail Rose Een van de meest gelauwerde singer-songwriters van Ierland zo 21 feb",
+      "url": "https://www.spotgroningen.nl/programma/ocie-elliott/",
+      "title": "Ocie Elliott + support: The National Forest Canadees indie-folkduo met dromerige songs vr 2 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/ruth-jacott/",
-      "title": "Ruth Jacott Na zeven jaar keert Ruth Jacott eindelijk terug naar het theater! zo 21 feb",
+      "url": "https://www.spotgroningen.nl/programma/patsy-kroonenberg/",
+      "title": "Patsy Kroonenberg Ze is er nog Eigenzinnige en grappige voorstelling samen met haar overleden moeder Jellie Brouwer vr 2 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/pops-of-the-top-3/",
-      "title": "POPS OF THE TOP (3+) Maas theater en dans Beeldend, humoristisch en muzikaal optreden met veel potentiële hits en gedoe ma 22 feb",
+      "url": "https://www.spotgroningen.nl/programma/ukrainian-international-ballet/",
+      "title": "The Ukrainian International Ballet INdependent 24 Tweeluik over menselijkheid, liefde en schoonheid vr 2 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/junior-company-het-nationale-ballet/",
-      "title": "Junior Company | Het Nationale Ballet Ballet Vibes Bestaande topwerken en de beloftes voor de toekomst in sprankelend dansprogramm",
+      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-240/",
+      "title": "Noord Nederlands Orkest Familieconcert: Carmen, een stierlijk muzikaal verhaal (6+) Avontuurlijk familieverhaal met muziek uit Car",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/loreena-mckennitt/",
-      "title": "Loreena McKennitt The Mask & Mirror - 30th anniversary Tour Karakteristieke mix van Keltische folk en wereldmuziek Laatste kaarten",
+      "url": "https://www.spotgroningen.nl/programma/club-lam-2/",
+      "title": "Club Lam Dolle Mina Humoristische, vurige performance over emancipatie, gelijkheid en liefde za 3 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/clouseau-2/",
-      "title": "Clouseau Al meer dan veertig jaar een vaste waarde in de Nederlandstalige popmuziek Uitverkocht di 23 feb",
+      "url": "https://www.spotgroningen.nl/programma/lebbis-9/",
+      "title": "Lebbis Satan is moe U zult gereinigd worden met heel veel humor za 3 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/evi-hanssen/",
-      "title": "Evi Hanssen Bloedheet & Tranen De overgang zonder onzin di 23 feb",
+      "url": "https://www.spotgroningen.nl/programma/maya-fridman-het-muziek/",
+      "title": "Maya Fridman & Het Muziek Soror Aurum Een meeslepend muziekritueel op het grensvlak van droom en trance Net bevestigd za 3 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/kakkmaddafakka-2/",
-      "title": "Kakkmaddafakka Energieke mix van indiepop, funk, rock, disco en jazz wo 24 feb",
+      "url": "https://www.spotgroningen.nl/programma/cactus-lee/",
+      "title": "Cactus Lee TakeRoot presents: tijdloze country met een eigenzinnige twist za 3 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/nederlands-studenten-orkest-10/",
-      "title": "Nederlands Studenten Orkest met Sjostakovitsj Het Nederlands Studenten Orkest viert zijn 75-jarig bestaan met een jubileumconcert ",
+      "url": "https://www.spotgroningen.nl/programma/yves-berendse/",
+      "title": "Yves Berendse Volkszanger des vaderlands Uitverkocht zo 4 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/zuidpool/",
-      "title": "Zuidpool ALKIBIADES Actrice Sofie Decleir geeft gestalte aan Griekenlands meest omstreden politicus wo 24 feb",
+      "url": "https://www.spotgroningen.nl/programma/zoe-livay/",
+      "title": "Zoë Livay Nederlandstalige pop vol persoonlijke verhalen, kwetsbaarheid en een krachtige stem Laatste kaarten zo 4 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/be-bach-5/",
-      "title": "Be Bach (5+) Ton Meijer Interactieve, supertoegankelijke voorstelling waarin elk kind zich Bach waant do 25 feb",
+      "url": "https://www.spotgroningen.nl/programma/ish-dance-collective/",
+      "title": "ISH Dance Collective Rythm and flow Spectaculaire hiphopdans en urban sports die je op het puntje van je stoel brengt zo 4 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/yin-yin/",
-      "title": "YIN YIN Aanstekelijke mix van disco, funk, psychedelica en Zuidoost-Aziatische invloeden do 25 feb",
+      "url": "https://www.spotgroningen.nl/programma/morgan-heritage-3/",
+      "title": "Morgan Heritage Grammy-winnende reggaefamilie gaat verder met nieuwe frontman Jemere Morgan. Net bevestigd ma 5 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/the-classic-rock-show/",
-      "title": "The Classic Rock Show Het allerbeste van classic rockmuziek do 25 feb",
+      "url": "https://www.spotgroningen.nl/programma/christian-van-eijkelenburg-3/",
+      "title": "Christian van Eijkelenburg Smalltalk Awkward gesprekjes, egoïstische mislukkelingen, gênante stiltes, theatrale betweters di 6 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/amble/",
-      "title": "Amble Eigentijdse akoestische folk Uitverkocht vr 26 feb",
+      "url": "https://www.spotgroningen.nl/programma/orkater-16/",
+      "title": "Orkater Een tijd van liefde Meeslepend liefdesverhaal over twee mensen die van elkaar verschillen di 6 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/nina-van-tongeren-theater-bellevue/",
-      "title": "Nina van Tongeren / Theater Bellevue Teckel Hoe vertel je een verhaal waar niemand naar wil luisteren? vr 26 feb",
+      "url": "https://www.spotgroningen.nl/programma/ronald-brautigam-christian-poltera/",
+      "title": "Ronald Brautigam & Christian Poltéra Drie cellosonates en een pianosonate van Beethoven di 6 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/bert-hadders/",
-      "title": "Bert Hadders Een centimeter roest is maar een millimeter staal vr 26 feb",
+      "url": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-249/",
+      "title": "Noord Nederlands Orkest Openbare repetitie Een pianostuk vol lichte en dans-achtige momenten wo 7 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/prins-panter-8/",
-      "title": "Prins Panter (8+) Sonnevanck en DIEHELEDING Reis mee door het magische en overweldigend kleurrijke Panterland za 27 feb",
+      "url": "https://www.spotgroningen.nl/programma/awkward-i-3/",
+      "title": "AWKWARD i Liedjes tussen humor, absurdisme en melancholie wo 7 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
     },
     {
-      "url": "https://www.spotgroningen.nl/programma/wende-8/",
-      "title": "Wende - Er Is Nog Tijd Support: MAYTE Beweegt al ruim twintig jaar tussen pop, chanson, theater en performance za 27 feb",
-      "venue": "SPOT Groningen",
-      "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.spotgroningen.nl/programma/roxeanne-hazes-5/",
-      "title": "Roxeanne Hazes ...Met Heimwee Dochter Dre komt met nieuw album en theatershow za 27 feb",
-      "venue": "SPOT Groningen",
-      "discovery_source": "https://www.spotgroningen.nl/programma/",
-      "review_priority": "review"
-    },
-    {
-      "url": "https://www.spotgroningen.nl/programma/prinses-christina-concours-2/",
-      "title": "Prinses Christina Concours Regiofinale Noord - Klassiek Concours 2027 Ontdek het klassieke talent van morgen zo 28 feb",
+      "url": "https://www.spotgroningen.nl/programma/ilse-warringa-theo-maassen-etc/",
+      "title": "Ilse Warringa, Theo Maassen e.a. RATATATATA! Een topcast in bloedvorm wo 7 apr",
       "venue": "SPOT Groningen",
       "discovery_source": "https://www.spotgroningen.nl/programma/",
       "review_priority": "review"
