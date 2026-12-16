@@ -2949,7 +2949,7 @@
       "venue": "Hedon · Kleine Zaal",
       "city": "Zwolle",
       "genre": "Muziek / nog niet ingedeeld",
-      "price": 31.0,
+      "price": 31,
       "quality": null,
       "value": null,
       "priority": "NIEUW · CONTROLEREN",
@@ -3292,7 +3292,7 @@
       "venue": "Hedon · Kleine Zaal",
       "city": "Zwolle",
       "genre": "Muziek / nog niet ingedeeld",
-      "price": 20.0,
+      "price": 20,
       "quality": null,
       "value": null,
       "priority": "NIEUW · CONTROLEREN",
@@ -3462,7 +3462,7 @@
       "venue": "Hedon · Kleine Zaal",
       "city": "Zwolle",
       "genre": "Muziek / nog niet ingedeeld",
-      "price": 16.0,
+      "price": 16,
       "quality": null,
       "value": null,
       "priority": "NIEUW · CONTROLEREN",
@@ -3574,7 +3574,7 @@
       "venue": "Hedon · Kleine Zaal",
       "city": "Zwolle",
       "genre": "Muziek / nog niet ingedeeld",
-      "price": 23.0,
+      "price": 23,
       "quality": null,
       "value": null,
       "priority": "NIEUW · CONTROLEREN",
@@ -4312,6 +4312,19 @@
       "url": "https://www.atlastheater.nl/voorstellingen/advent-daniel-lohues-en-holland-baroque-10-dec/",
       "link_status": "event_page",
       "availability_hint": "Ticketverkoop geopend; voorraad onbekend"
+    },
+    {
+      "id": "the-pink-stones-20270107-groningen",
+      "name": "The Pink Stones + suze who?",
+      "date": "2027-01-07",
+      "venue": "VERA · Mainstage",
+      "city": "Groningen",
+      "genre": "Americana / country / psychedelic folk",
+      "price": 18,
+      "url": "https://www.vera-groningen.nl/events/the-pink-stones-2027/?lang=en",
+      "verification": "official_verified",
+      "link_status": "event_page",
+      "link_source": "Official organizer or artist"
     }
   ]
 }
