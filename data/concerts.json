@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-17",
   "events": [
     {
       "id": "early-james-20261116",
@@ -4322,6 +4322,45 @@
       "genre": "Americana / country / psychedelic folk",
       "price": 18,
       "url": "https://www.vera-groningen.nl/events/the-pink-stones-2027/?lang=en",
+      "verification": "official_verified",
+      "link_status": "event_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "erwin-de-vries-band-erica-20270403",
+      "name": "Erwin de Vries & band",
+      "date": "2027-04-03",
+      "venue": "’t Schienvat",
+      "city": "Erica",
+      "genre": "Streektaal / singer-songwriter",
+      "price": null,
+      "url": "https://schienvat.nl/2026/11/10/erwin-de-vries-live-met-band/",
+      "verification": "official_verified",
+      "link_status": "event_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "jose-james-groningen-20270526",
+      "name": "José James – Sings Sinatra",
+      "date": "2027-05-26",
+      "venue": "De Oosterpoort · Kleine Zaal",
+      "city": "Groningen",
+      "genre": "Jazz / soul",
+      "price": 39,
+      "url": "https://www.spotgroningen.nl/programma/jose-james-2/",
+      "verification": "official_verified",
+      "link_status": "event_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "heather-nova-groningen-20270201",
+      "name": "Heather Nova",
+      "date": "2027-02-01",
+      "venue": "De Oosterpoort · Grote Zaal",
+      "city": "Groningen",
+      "genre": "Singer-songwriter / alternative rock",
+      "price": 40,
+      "url": "https://www.spotgroningen.nl/programma/heather-nova-2/",
       "verification": "official_verified",
       "link_status": "event_page",
       "link_source": "Official organizer or artist"
