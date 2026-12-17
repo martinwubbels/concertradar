@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-16T17:37:15.115063+00:00",
+  "generated_at": "2026-12-17T13:48:39.202298+00:00",
   "description": "Only strict official music event matches auto-added; all others remain separate.",
-  "checked_records": 111,
+  "checked_records": 106,
   "approved": 0,
   "skipped": {
-    "unconfirmed_schema": 85,
-    "unconfirmed_concert_category": 2,
-    "missing_name_venue_or_city": 13,
-    "music_type_not_confirmed": 6,
-    "nonmusic_keyword": 1,
-    "cover_or_tribute": 3,
-    "already_in_masterlist": 1
+    "missing_name_venue_or_city": 14,
+    "unconfirmed_schema": 79,
+    "cover_or_tribute": 2,
+    "event_slug_name_mismatch": 2,
+    "already_in_masterlist": 1,
+    "music_type_not_confirmed": 5,
+    "nonmusic_keyword": 2,
+    "not_a_concert": 1
   },
   "added": []
 }

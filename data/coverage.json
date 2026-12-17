@@ -1,22 +1,23 @@
 {
   "latest": {
-    "start": "2026-12-16",
-    "until": "2027-03-18",
+    "start": "2026-12-17",
+    "until": "2027-03-19",
     "full": false,
     "venues": {
       "SPOT Groningen": {
-        "status": "ok",
-        "links_seen": 441,
-        "reason": "",
-        "events": 4,
+        "status": "warning",
+        "links_seen": 443,
+        "reason": "Geen bruikbare extracties binnen de scanperiode",
+        "events": 0,
         "url": "https://www.spotgroningen.nl/programma/",
-        "checked": 6,
-        "failed": 2,
-        "pending": 414,
+        "checked": 7,
+        "failed": 7,
+        "pending": 415,
         "missing": [
           "2026-12",
           "2027-01",
-          "2027-02"
+          "2027-02",
+          "2027-03"
         ]
       },
       "VERA Groningen": {
@@ -35,30 +36,31 @@
       },
       "Simplon Groningen": {
         "status": "ok",
-        "links_seen": 58,
+        "links_seen": 57,
         "reason": "",
         "events": 7,
         "url": "https://simplon.nl/programma/",
         "checked": 7,
         "failed": 0,
-        "pending": 51,
+        "pending": 50,
         "missing": [
           "2026-12",
-          "2027-02",
+          "2027-01",
           "2027-03"
         ]
       },
       "Hedon Zwolle": {
-        "status": "ok",
-        "links_seen": 114,
-        "reason": "",
-        "events": 4,
+        "status": "warning",
+        "links_seen": 113,
+        "reason": "Geen bruikbare extracties binnen de scanperiode",
+        "events": 0,
         "url": "https://www.hedon-zwolle.nl/",
         "checked": 7,
-        "failed": 3,
-        "pending": 74,
+        "failed": 7,
+        "pending": 73,
         "missing": [
-          "2026-12"
+          "2026-12",
+          "2027-03"
         ]
       },
       "Metropool": {
@@ -69,7 +71,7 @@
         "url": "https://metropool.nl/agenda/",
         "checked": 7,
         "failed": 0,
-        "pending": 16,
+        "pending": 18,
         "missing": []
       },
       "De Amer": {
@@ -83,7 +85,6 @@
         "pending": 54,
         "missing": [
           "2026-12",
-          "2027-02",
           "2027-03"
         ]
       },
@@ -91,15 +92,13 @@
         "status": "ok",
         "links_seen": 18,
         "reason": "",
-        "events": 1,
+        "events": 6,
         "url": "https://www.drentmeester.nl/agenda",
         "checked": 7,
-        "failed": 6,
+        "failed": 1,
         "pending": 6,
         "missing": [
-          "2027-01",
-          "2027-02",
-          "2027-03"
+          "2026-12"
         ]
       },
       "De Vegafabriek": {
@@ -144,16 +143,18 @@
         ]
       },
       "Nijend24": {
-        "status": "ok",
+        "status": "warning",
         "links_seen": 11,
-        "reason": "",
-        "events": 3,
+        "reason": "Geen bruikbare extracties binnen de scanperiode",
+        "events": 0,
         "url": "https://www.nijend24.nl/agenda/",
         "checked": 7,
-        "failed": 4,
+        "failed": 7,
         "pending": 3,
         "missing": [
           "2026-12",
+          "2027-01",
+          "2027-02",
           "2027-03"
         ]
       },
@@ -161,14 +162,13 @@
         "status": "ok",
         "links_seen": 13,
         "reason": "",
-        "events": 2,
+        "events": 5,
         "url": "https://podiumzuidhaege.nl/programma/",
-        "checked": 7,
-        "failed": 5,
-        "pending": 6,
+        "checked": 6,
+        "failed": 1,
+        "pending": 7,
         "missing": [
-          "2026-12",
-          "2027-01"
+          "2027-03"
         ]
       },
       "De Tamboer": {
@@ -203,15 +203,15 @@
       },
       "DNK Assen": {
         "status": "ok",
-        "links_seen": 31,
+        "links_seen": 30,
         "reason": "",
-        "events": 6,
+        "events": 7,
         "url": "https://denieuwekolk.nl/theater/agenda",
         "checked": 6,
         "failed": 0,
-        "pending": 25,
+        "pending": 24,
         "missing": [
-          "2027-01",
+          "2026-12",
           "2027-02",
           "2027-03"
         ]
@@ -220,43 +220,43 @@
         "status": "ok",
         "links_seen": 31,
         "reason": "",
-        "events": 6,
+        "events": 2,
         "url": "https://alteweberei.de/programm/",
         "checked": 6,
-        "failed": 0,
-        "pending": 23,
-        "missing": [
-          "2026-12",
-          "2027-03"
-        ]
-      },
-      "EmslandArena Lingen": {
-        "status": "ok",
-        "links_seen": 16,
-        "reason": "",
-        "events": 6,
-        "url": "https://www.emslandarena.com/",
-        "checked": 6,
-        "failed": 0,
-        "pending": 10,
-        "missing": [
-          "2026-12",
-          "2027-03"
-        ]
-      },
-      "Theater Meppen": {
-        "status": "ok",
-        "links_seen": 29,
-        "reason": "",
-        "events": 1,
-        "url": "https://www.meppen-theater.de/termine/liste/",
-        "checked": 6,
-        "failed": 5,
+        "failed": 4,
         "pending": 23,
         "missing": [
           "2026-12",
           "2027-01",
           "2027-02"
+        ]
+      },
+      "EmslandArena Lingen": {
+        "status": "ok",
+        "links_seen": 17,
+        "reason": "",
+        "events": 6,
+        "url": "https://www.emslandarena.com/",
+        "checked": 6,
+        "failed": 0,
+        "pending": 11,
+        "missing": [
+          "2027-01"
+        ]
+      },
+      "Theater Meppen": {
+        "status": "ok",
+        "links_seen": 28,
+        "reason": "",
+        "events": 4,
+        "url": "https://www.meppen-theater.de/termine/liste/",
+        "checked": 6,
+        "failed": 2,
+        "pending": 22,
+        "missing": [
+          "2026-12",
+          "2027-02",
+          "2027-03"
         ]
       },
       "Het Podium Hoogeveen": {
