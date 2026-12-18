@@ -4364,6 +4364,71 @@
       "verification": "official_verified",
       "link_status": "event_page",
       "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "kevin-morby-zwolle-20270808",
+      "name": "Kevin Morby",
+      "date": "2027-08-08",
+      "venue": "Hedon · Grote Zaal",
+      "city": "Zwolle",
+      "genre": "Indiefolk / alternative rock",
+      "price": 30.5,
+      "url": "https://www.hedon-zwolle.nl/voorstelling/33167/kevin-morby",
+      "verification": "official_verified",
+      "link_status": "event_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "honeybear-the-band-amen-20270321",
+      "name": "Honeybear, the Band",
+      "date": "2027-03-21",
+      "venue": "De Amer",
+      "city": "Amen",
+      "genre": "Soul / blues / roots",
+      "price": null,
+      "url": "https://honeybear.band/",
+      "verification": "official_verified",
+      "link_status": "artist_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "1787-blues-onstwedde-20270130",
+      "name": "1787 Blues",
+      "date": "2027-01-30",
+      "venue": "KleinKunstTheater Holte",
+      "city": "Onstwedde",
+      "genre": "Blues",
+      "price": 10,
+      "url": "https://www.1787.nl/",
+      "verification": "official_verified",
+      "link_status": "artist_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "1787-blues-groningen-20270214",
+      "name": "1787 Blues",
+      "date": "2027-02-14",
+      "venue": "Forum Groningen",
+      "city": "Groningen",
+      "genre": "Blues",
+      "price": 0,
+      "url": "https://www.1787.nl/",
+      "verification": "official_verified",
+      "link_status": "artist_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "1787-blues-vriescheloo-20270313",
+      "name": "1787 Blues",
+      "date": "2027-03-13",
+      "venue": "Dorpshuis ’t Ganzenust",
+      "city": "Vriescheloo",
+      "genre": "Blues",
+      "price": 7.5,
+      "url": "https://www.1787.nl/",
+      "verification": "official_verified",
+      "link_status": "artist_page",
+      "link_source": "Official organizer or artist"
     }
   ]
 }
