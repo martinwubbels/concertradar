@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-19",
   "events": [
     {
       "id": "early-james-20261116",
@@ -4428,6 +4428,32 @@
       "url": "https://www.1787.nl/",
       "verification": "official_verified",
       "link_status": "artist_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "alice-cooper-20270614-groningen",
+      "name": "Alice Cooper",
+      "date": "2027-06-14",
+      "venue": "Martiniplaza",
+      "city": "Groningen",
+      "genre": "Hardrock / shockrock",
+      "price": 81.5,
+      "url": "https://www.spotgroningen.nl/programma/alice-cooper/",
+      "verification": "official_verified",
+      "link_status": "event_page",
+      "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "jodymoon-20270123-anderen",
+      "name": "Jodymoon",
+      "date": "2027-01-23",
+      "venue": "Nijend24",
+      "city": "Anderen",
+      "genre": "Folk / roots / singer-songwriter",
+      "price": null,
+      "url": "https://www.nijend24.nl/jodymoon/",
+      "verification": "official_verified",
+      "link_status": "event_page",
       "link_source": "Official organizer or artist"
     }
   ]
