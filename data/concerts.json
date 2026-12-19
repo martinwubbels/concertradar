@@ -4388,7 +4388,7 @@
       "price": null,
       "url": "https://honeybear.band/",
       "verification": "official_verified",
-      "link_status": "artist_page",
+      "link_status": "venue_or_generic",
       "link_source": "Official organizer or artist"
     },
     {
@@ -4401,7 +4401,7 @@
       "price": 10,
       "url": "https://www.1787.nl/",
       "verification": "official_verified",
-      "link_status": "artist_page",
+      "link_status": "venue_or_generic",
       "link_source": "Official organizer or artist"
     },
     {
@@ -4414,7 +4414,7 @@
       "price": 0,
       "url": "https://www.1787.nl/",
       "verification": "official_verified",
-      "link_status": "artist_page",
+      "link_status": "venue_or_generic",
       "link_source": "Official organizer or artist"
     },
     {
@@ -4427,7 +4427,7 @@
       "price": 7.5,
       "url": "https://www.1787.nl/",
       "verification": "official_verified",
-      "link_status": "artist_page",
+      "link_status": "venue_or_generic",
       "link_source": "Official organizer or artist"
     },
     {
