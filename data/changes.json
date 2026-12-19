@@ -1,29 +1,21 @@
 {
-  "generated_at": "2026-12-18T15:56:45.339935+00:00",
+  "generated_at": "2026-12-19T15:09:35.378179+00:00",
   "type": "unverified_changes_only",
   "description": "Candidates for manual verification. Absence is not confirmation of unchanged data.",
   "stats": {
     "checked": 65,
-    "matched": 59,
-    "unreadable": 6,
-    "mismatch": 3
+    "matched": 58,
+    "unreadable": 7,
+    "mismatch": 2
   },
   "alerts": [
-    {
-      "id": "dylan-leblanc-20261218",
-      "name": "Dylan LeBlanc + Barbara Forstner",
-      "date": "2026-12-18",
-      "url": "https://www.spotgroningen.nl/programma/dylan-leblanc-3/",
-      "description": "Officiële metadata meldt uitverkocht",
-      "checked_at": "2026-12-18T15:56:20.553409+00:00"
-    },
     {
       "id": "dewolff-full-moon-ritual-20270108",
       "name": "DeWolff: Full Moon Ritual",
       "date": "2027-01-08",
       "url": "https://www.spotgroningen.nl/programma/dewolff-8/",
       "description": "Prijs eerder €28, pagina €49.0; Officiële metadata meldt uitverkocht",
-      "checked_at": "2026-12-18T15:56:26.424711+00:00"
+      "checked_at": "2026-12-19T15:08:55.371690+00:00"
     },
     {
       "id": "the-black-atlantic-20270120",
@@ -31,7 +23,7 @@
       "date": "2027-01-20",
       "url": "https://www.hedon-zwolle.nl/voorstelling/32919/the-black-atlantic",
       "description": "Datum eerder 2027-01-20, pagina 2027-04-01",
-      "checked_at": "2026-12-18T15:56:32.575535+00:00"
+      "checked_at": "2026-12-19T15:09:00.400198+00:00"
     }
   ]
 }
