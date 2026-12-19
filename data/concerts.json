@@ -4455,6 +4455,40 @@
       "verification": "official_verified",
       "link_status": "event_page",
       "link_source": "Official organizer or artist"
+    },
+    {
+      "id": "noah-hassler-forest-20270131",
+      "name": "Noah Hassler-Forest",
+      "date": "2027-01-31",
+      "venue": "d’Rentmeester",
+      "city": "Valthermond",
+      "genre": "Bluegrass / folk",
+      "price": 23.5,
+      "url": "https://www.drentmeester.nl/events/noah-hassler-forest",
+      "link_status": "event_page",
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "",
+      "verification": "official_event_page"
+    },
+    {
+      "id": "foo-fighters-20270617",
+      "name": "Foo Fighters + The Hives",
+      "date": "2027-06-17",
+      "venue": "Merkur Spiel-Arena",
+      "city": "Düsseldorf",
+      "genre": "Rock",
+      "price": null,
+      "url": "https://www.foofighters.com/tour-dates",
+      "link_status": "artist_tour",
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "",
+      "verification": "official_artist_tour"
     }
   ]
 }
