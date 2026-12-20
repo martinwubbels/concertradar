@@ -4579,6 +4579,42 @@
       "link_status": "event_page",
       "verification": "official_verified",
       "availability_hint": null
+    },
+    {
+      "id": "paceshifters-nirvana-groningen-20261227",
+      "name": "PACESHIFTERS play Nirvana + MUF",
+      "date": "2026-12-27",
+      "venue": "De Oosterpoort · Grote Zaal",
+      "city": "Groningen",
+      "genre": "Grunge / alternative rock",
+      "price": 25.5,
+      "url": "https://www.spotgroningen.nl/programma/paceshifters-play-nirvana/",
+      "verification": "official_verified",
+      "link_status": "event_page"
+    },
+    {
+      "id": "seamus-and-the-horses-hoogeveen-20261226",
+      "name": "Seamus and the Horses",
+      "date": "2026-12-26",
+      "venue": "Café De Lijst",
+      "city": "Hoogeveen",
+      "genre": "Ierse folk / folkpunk",
+      "price": null,
+      "url": "https://www.cafedelijst.nl/seamusandthehorses.php",
+      "verification": "official_verified",
+      "link_status": "event_page"
+    },
+    {
+      "id": "la-pegatina-groningen-20261220",
+      "name": "La Pegatina",
+      "date": "2026-12-20",
+      "venue": "De Oosterpoort · Kleine Zaal",
+      "city": "Groningen",
+      "genre": "Ska / rumba catalana / punk",
+      "price": 28.5,
+      "url": "https://www.spotgroningen.nl/programma/la-pegatina-2/",
+      "verification": "official_verified",
+      "link_status": "event_page"
     }
   ]
 }
