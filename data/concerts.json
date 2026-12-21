@@ -4649,6 +4649,57 @@
       "reason": "Officieel aangekondigd door de organisator.",
       "link_status": "event_page",
       "verification": "official_verified"
+    },
+    {
+      "id": "hiqpy-20261222-arnhem",
+      "name": "Hiqpy – 3FM Serious Request",
+      "date": "2026-12-22",
+      "venue": "Markt, podium Glazen Huis",
+      "city": "Arnhem",
+      "genre": "Indie rock",
+      "price": 0,
+      "url": "https://www.npo3fm.nl/nieuws/3fm-serious-request/bfa29b8a-7e0e-4ae7-a901-f7a985b73eba/line-up-met-blokkenschema-3fm-serious-request-2026-bente-famke-louise-kevin-micha-en-samuel-welten-naar-arnhem",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null
+    },
+    {
+      "id": "hiqpy-20270114-groningen",
+      "name": "Hiqpy – ESNS AIR",
+      "date": "2027-01-14",
+      "venue": "Grote Markt",
+      "city": "Groningen",
+      "genre": "Indie rock",
+      "price": 0,
+      "url": "https://esns.nl/nl/festival/artists/hiqpy-3/",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null
+    },
+    {
+      "id": "pinkpop-20270618-landgraaf",
+      "name": "Pinkpop 2027",
+      "date": "2027-06-18",
+      "venue": "Megaland",
+      "city": "Landgraaf",
+      "genre": "Rock / pop / festival",
+      "price": 155,
+      "url": "https://www.pinkpop.nl/programma/",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "",
+      "link_status": "event_page",
+      "verification": "official_verified",
+      "availability_hint": null
     }
   ]
 }
