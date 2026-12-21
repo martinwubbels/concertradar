@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "events": [
     {
       "id": "early-james-20261116",
@@ -4615,6 +4615,40 @@
       "url": "https://www.spotgroningen.nl/programma/la-pegatina-2/",
       "verification": "official_verified",
       "link_status": "event_page"
+    },
+    {
+      "name": "Lowland Drive",
+      "date": "2026-12-27",
+      "venue": "Café Ensing",
+      "city": "Peize",
+      "genre": "Blues / americana",
+      "price": 12.5,
+      "url": "https://www.cafe-ensing.nl/event/matinee-in-t-cafe-met-lowland-drive/",
+      "id": "lowland-drive-20261227",
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Officieel aangekondigd door de organisator.",
+      "link_status": "event_page",
+      "verification": "official_verified"
+    },
+    {
+      "name": "The BluesBones",
+      "date": "2027-04-04",
+      "venue": "Café Ensing",
+      "city": "Peize",
+      "genre": "Bluesrock",
+      "price": 12.5,
+      "url": "https://matineeintcafe.nl/agenda/",
+      "id": "the-bluesbones-20270404",
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "Officieel aangekondigd door de organisator.",
+      "link_status": "event_page",
+      "verification": "official_verified"
     }
   ]
 }
