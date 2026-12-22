@@ -4751,6 +4751,40 @@
       "url": "https://www.vera-groningen.nl/events/plaatpresentatie-sunken-lands-2027/",
       "link_status": "event_page",
       "verification": "official_verified"
+    },
+    {
+      "id": "dilana-smith-jeff-zwart-emmen-20261227",
+      "name": "Dilana Smith & Jeff Zwart",
+      "date": "2026-12-27",
+      "venue": "Thijs & Co",
+      "city": "Emmen",
+      "genre": "Rock / akoestisch",
+      "price": 0,
+      "url": "https://thijs-co.nl/product/d3rd3-kerstdag-%C2%B7-dilana-smith-jeff-zwart-live-bij-thijsco/",
+      "availability_hint": "Gratis toegang zolang er plaats is",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "",
+      "link_status": "event_page",
+      "verification": "official_verified"
+    },
+    {
+      "id": "dilana-smith-band-emmer-compascuum-20261224",
+      "name": "Dilana Smith & Band",
+      "date": "2026-12-24",
+      "venue": "De Deele",
+      "city": "Emmer-Compascuum",
+      "genre": "Akoestische rock",
+      "price": null,
+      "url": "https://poppodiumemmen.nl/all-events/?event=3840",
+      "availability_hint": "Ticketlink aanwezig; voorraad onbekend",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "",
+      "link_status": "event_page",
+      "verification": "official_verified"
     }
   ]
 }
