@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "events": [
     {
       "id": "early-james-20261116",
@@ -4700,6 +4700,57 @@
       "link_status": "event_page",
       "verification": "official_verified",
       "availability_hint": null
+    },
+    {
+      "id": "tollak-20261227-groningen",
+      "name": "Tollak’s End of Year Party",
+      "date": "2026-12-27",
+      "venue": "Buckshot Café",
+      "city": "Groningen",
+      "genre": "Blues / funk / soul",
+      "price": 0,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "",
+      "url": "https://buckshotcafe.nl/agenda/evenement/tollaks-end-of-year-party/",
+      "link_status": "event_page",
+      "verification": "official_verified"
+    },
+    {
+      "id": "straf-20261224-zwolle",
+      "name": "Straf – Festival WinterWarmte",
+      "date": "2026-12-24",
+      "venue": "Grote Kerkplein",
+      "city": "Zwolle",
+      "genre": "Blues / Balkan / bigband",
+      "price": 0,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "",
+      "url": "https://deverhalenboot.nl/agenda/straf-concert/",
+      "link_status": "event_page",
+      "verification": "official_verified"
+    },
+    {
+      "id": "sunken-lands-20270508-groningen",
+      "name": "Sunken Lands + Thijs Vrolijk",
+      "date": "2027-05-08",
+      "venue": "VERA · Mainstage",
+      "city": "Groningen",
+      "genre": "Americana / outlaw country",
+      "price": 15,
+      "quality": null,
+      "value": null,
+      "priority": "NIEUW · CONTROLEREN",
+      "match": "",
+      "reason": "",
+      "url": "https://www.vera-groningen.nl/events/plaatpresentatie-sunken-lands-2027/",
+      "link_status": "event_page",
+      "verification": "official_verified"
     }
   ]
 }
