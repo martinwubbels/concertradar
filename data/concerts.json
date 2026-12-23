@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "events": [
     {
       "id": "early-james-20261116",
@@ -4784,6 +4784,74 @@
       "match": "",
       "reason": "",
       "link_status": "event_page",
+      "verification": "official_verified"
+    },
+    {
+      "id": "laura-veirs-amen-20270408",
+      "name": "Laura Veirs",
+      "date": "2027-04-08",
+      "venue": "De Amer",
+      "city": "Amen",
+      "genre": "Folk / indierock",
+      "price": 27.95,
+      "url": "https://www.lauraveirs.com/live",
+      "availability_hint": "Voorraad onbekend",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "",
+      "link_status": "official_agenda",
+      "verification": "official_verified"
+    },
+    {
+      "id": "laura-veirs-deventer-20270410",
+      "name": "Laura Veirs",
+      "date": "2027-04-10",
+      "venue": "Het Penninckshuis",
+      "city": "Deventer",
+      "genre": "Folk / alternatieve country",
+      "price": 22,
+      "url": "https://www.burgerweeshuis.nl/events/laura-veirs",
+      "availability_hint": "Voorraad onbekend",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "",
+      "link_status": "official_agenda",
+      "verification": "official_verified"
+    },
+    {
+      "id": "judith-hill-nordhorn-20270526",
+      "name": "Judith Hill",
+      "date": "2027-05-26",
+      "venue": "Capitol",
+      "city": "Nordhorn",
+      "genre": "Soul / funk / rock",
+      "price": 69,
+      "url": "https://www.capitol-nordhorn.de/veranstaltungen/liste/seite/3",
+      "availability_hint": "Voorraad onbekend",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "",
+      "link_status": "official_agenda",
+      "verification": "official_verified"
+    },
+    {
+      "id": "tokunbo-nordhorn-20270418",
+      "name": "TOKUNBO",
+      "date": "2027-04-18",
+      "venue": "Capitol",
+      "city": "Nordhorn",
+      "genre": "Acoustic soul / singer-songwriter",
+      "price": 35,
+      "url": "https://www.capitol-nordhorn.de/veranstaltungen/liste/seite/3",
+      "availability_hint": "Voorraad onbekend",
+      "quality": null,
+      "value": null,
+      "match": "",
+      "reason": "",
+      "link_status": "official_agenda",
       "verification": "official_verified"
     }
   ]
