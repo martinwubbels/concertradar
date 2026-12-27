@@ -4482,7 +4482,7 @@
       "genre": "Rock",
       "price": null,
       "url": "https://www.foofighters.com/tour-dates",
-      "link_status": "artist_tour",
+      "link_status": "venue_or_generic",
       "quality": null,
       "value": null,
       "priority": "NIEUW · CONTROLEREN",
@@ -4800,7 +4800,7 @@
       "value": null,
       "match": "",
       "reason": "",
-      "link_status": "official_agenda",
+      "link_status": "venue_or_generic",
       "verification": "official_verified"
     },
     {
@@ -4817,7 +4817,7 @@
       "value": null,
       "match": "",
       "reason": "",
-      "link_status": "official_agenda",
+      "link_status": "event_page",
       "verification": "official_verified"
     },
     {
@@ -4834,7 +4834,7 @@
       "value": null,
       "match": "",
       "reason": "",
-      "link_status": "official_agenda",
+      "link_status": "venue_or_generic",
       "verification": "official_verified"
     },
     {
@@ -4851,7 +4851,7 @@
       "value": null,
       "match": "",
       "reason": "",
-      "link_status": "official_agenda",
+      "link_status": "venue_or_generic",
       "verification": "official_verified"
     }
   ]
