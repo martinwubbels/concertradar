@@ -1,12 +1,12 @@
 {
   "latest": {
-    "start": "2026-12-27",
-    "until": "2027-12-28",
+    "start": "2026-12-28",
+    "until": "2027-12-29",
     "full": true,
     "venues": {
       "SPOT Groningen": {
         "status": "ok",
-        "links_seen": 427,
+        "links_seen": 426,
         "reason": "",
         "events": 377,
         "url": "https://www.spotgroningen.nl/programma/",
@@ -59,11 +59,11 @@
       },
       "Hedon Zwolle": {
         "status": "ok",
-        "links_seen": 112,
+        "links_seen": 111,
         "reason": "",
-        "events": 69,
+        "events": 68,
         "url": "https://www.hedon-zwolle.nl/",
-        "checked": 78,
+        "checked": 77,
         "failed": 9,
         "pending": 0,
         "missing": [
@@ -76,10 +76,10 @@
         "status": "ok",
         "links_seen": 145,
         "reason": "",
-        "events": 93,
+        "events": 87,
         "url": "https://metropool.nl/agenda/",
-        "checked": 93,
-        "failed": 0,
+        "checked": 89,
+        "failed": 2,
         "pending": 0,
         "missing": [
           "2026-12"
@@ -87,14 +87,15 @@
       },
       "De Amer": {
         "status": "ok",
-        "links_seen": 62,
+        "links_seen": 61,
         "reason": "",
-        "events": 52,
+        "events": 51,
         "url": "https://www.cafedeamer.nl/programma/",
-        "checked": 60,
+        "checked": 59,
         "failed": 0,
         "pending": 0,
         "missing": [
+          "2026-12",
           "2027-06",
           "2027-07",
           "2027-08",
@@ -194,16 +195,17 @@
       },
       "Nijend24": {
         "status": "ok",
-        "links_seen": 10,
+        "links_seen": 9,
         "reason": "",
-        "events": 8,
+        "events": 7,
         "url": "https://www.nijend24.nl/agenda/",
-        "checked": 8,
+        "checked": 7,
         "failed": 0,
         "pending": 0,
         "missing": [
           "2026-12",
           "2027-01",
+          "2027-06",
           "2027-07",
           "2027-08",
           "2027-09",
@@ -416,13 +418,13 @@
     }
   },
   "audit": {
-    "start": "2026-12-27",
-    "until": "2027-12-28",
+    "start": "2026-12-28",
+    "until": "2027-12-29",
     "full": true,
     "venues": {
       "SPOT Groningen": {
         "status": "ok",
-        "links_seen": 427,
+        "links_seen": 426,
         "reason": "",
         "events": 377,
         "url": "https://www.spotgroningen.nl/programma/",
@@ -475,11 +477,11 @@
       },
       "Hedon Zwolle": {
         "status": "ok",
-        "links_seen": 112,
+        "links_seen": 111,
         "reason": "",
-        "events": 69,
+        "events": 68,
         "url": "https://www.hedon-zwolle.nl/",
-        "checked": 78,
+        "checked": 77,
         "failed": 9,
         "pending": 0,
         "missing": [
@@ -492,10 +494,10 @@
         "status": "ok",
         "links_seen": 145,
         "reason": "",
-        "events": 93,
+        "events": 87,
         "url": "https://metropool.nl/agenda/",
-        "checked": 93,
-        "failed": 0,
+        "checked": 89,
+        "failed": 2,
         "pending": 0,
         "missing": [
           "2026-12"
@@ -503,14 +505,15 @@
       },
       "De Amer": {
         "status": "ok",
-        "links_seen": 62,
+        "links_seen": 61,
         "reason": "",
-        "events": 52,
+        "events": 51,
         "url": "https://www.cafedeamer.nl/programma/",
-        "checked": 60,
+        "checked": 59,
         "failed": 0,
         "pending": 0,
         "missing": [
+          "2026-12",
           "2027-06",
           "2027-07",
           "2027-08",
@@ -610,16 +613,17 @@
       },
       "Nijend24": {
         "status": "ok",
-        "links_seen": 10,
+        "links_seen": 9,
         "reason": "",
-        "events": 8,
+        "events": 7,
         "url": "https://www.nijend24.nl/agenda/",
-        "checked": 8,
+        "checked": 7,
         "failed": 0,
         "pending": 0,
         "missing": [
           "2026-12",
           "2027-01",
+          "2027-06",
           "2027-07",
           "2027-08",
           "2027-09",

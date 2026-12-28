@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-27",
-  "until": "2027-12-28",
+  "checked": "2026-12-28",
+  "until": "2027-12-29",
   "sources": {
     "Groningen": {
-      "count": 360,
+      "count": 358,
       "months": [
         "2026-12",
         "2027-01",
@@ -12,7 +12,7 @@
       "issue": ""
     },
     "Zwolle": {
-      "count": 290,
+      "count": 287,
       "months": [
         "2026-12",
         "2027-01",
@@ -25,7 +25,7 @@
       "issue": ""
     },
     "Assen": {
-      "count": 114,
+      "count": 111,
       "months": [
         "2026-12",
         "2027-01",
@@ -37,7 +37,7 @@
       "issue": ""
     },
     "Emmen": {
-      "count": 47,
+      "count": 42,
       "months": [
         "2026-12",
         "2027-01",
@@ -124,9 +124,8 @@
       "issue": ""
     },
     "Songkick · Lance Roark": {
-      "count": 18,
+      "count": 17,
       "months": [
-        "2026-12",
         "2027-02",
         "2027-03",
         "2027-04"
@@ -177,148 +176,36 @@
     {
       "source": "Groningen",
       "title": "Internationaal Indoor Concours Hippique Groningen 2027",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/1c5fd3b1d25ffc7e7bfd77d5fe5a5581b4e9d677f0f3b4f44a26ce81adf4796d_2026-12-27_martiniplaza.nl",
+      "date": "2026-12-28",
+      "url": "https://muziekladder.nl/nl/gig/8f74cbc8d3b48a534c00c4e6b0563b33d1a2ce65600e3ce6bb16878c322b0170_2026-12-28_martiniplaza.nl",
       "cover_review": false
     },
     {
       "source": "Groningen",
-      "title": "Hans Klok - The Illusionists",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/068ef936948b37b1f946ea9450638d4cfba4d26becf167a06682398860139922_2026-12-27_martiniplaza.nl",
+      "title": "Wildwood",
+      "date": "2026-12-28",
+      "url": "https://muziekladder.nl/nl/gig/151f072d34a324cb1e16d0ac09852a905cca4f79be59a92e99b34349befada85_2026-12-28_6_Groningen",
       "cover_review": false
     },
     {
       "source": "Groningen",
-      "title": "DOT Event: WK Kerstboom werpen",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/266655ed2cc710a8260b8fe4f30579885a83cf5fad98fefc22039899dd9fddbf_2026-12-27_dotgroningen.nl",
+      "title": "Open mic",
+      "date": "2026-12-28",
+      "url": "https://muziekladder.nl/nl/gig/313ca8753c31726aaec7cd7c9f83df434f17ef172bbdf2294acf45262c1a19fb_2026-12-28_6_Groningen",
       "cover_review": false
     },
     {
       "source": "Groningen",
-      "title": "DOT Event: Chaos Bingo",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/75a50c3e2510d694cd48f9190e772e94477171bc8a7da60411f6cdebe4919106_2026-12-27_dotgroningen.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "K-POP DAY - Varia World x SPOT Groningen: K-POP meet up",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/3628fdb44f6ff1f2f6fc3af651b41463dfdecdf8fa3d60905b1ae4f0ba2d7f70_2026-12-27_oosterpoort_groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "PACESHIFTERS play Nirvana - Kink presents + support: MUF",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/c0f6a1457b1ebdc3ce8c6f4cd5fac0b20abb60f92876743cf64f5112f8cf4a30_2026-12-27_oosterpoort_groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Club Motion - 16+ clubnacht",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/c53cacfd0593333000926e1eb707a81fb616c7eccc96c253c727e4dbd1c50c12_2026-12-27_oosterpoort_groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Samar en de bange koning (8+) - GEORGE TOBAL PRODUCTIES & DE KRAKELING",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/9df2b6081099e26491c0ccc67c14f8e6ff4309fd4d540d2be4b8f346d8f05908_2026-12-27_stadsschouwburg_groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "K-Pop Day 13:00",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/52f9d466631304b9ab5c82d8477b9f03176fbccb7fa8a2e17c7d885a031a6f3c_2026-12-27_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Ladi Dadi Gala Edition Groningen 20:00",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/abc505072049df22d0967a8ac92f7cb868400729668dde43444857071bddd19f_2026-12-27_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Club Motion 16+ 21:00",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/a1fc48439e0b6e0d628acb41554713f7e4f57b26286179e9284800c4342444f3_2026-12-27_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "PACESHIFTERS play Nirvana - Kink presents",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/c18c03fd7e2b2bf5f529989d00b4891256b65ef17170865344155d35a24e8513_2026-12-27_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Ladi Dadi - - Gala Edition",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/f5b8aea96d0616f87d3d021284ca2bbd1b2abcd338abe5b620b2bc43207e2ea1_2026-12-27_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "K-POP DAYVaria World x SPOT Groningen: K-POP meet up",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/9aecabc344a2c07e6004cc869e4a8fe69a805a68ef8831dbcf398f76ad2e4578_2026-12-27_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "PACESHIFTERS play Nirvana",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/c6f08e27a8b6b5f8fc0a2a9a0aa46054e9db3574a88133bdde0cf2a2e4aecdb1_2026-12-27_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Club Motion",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/bd0ea5efc2d3d743a090d2a51eb0edebd225a6e15059d243d7cc0215a1b49f63_2026-12-27_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Corazon Fuego",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/7129ae9bcde8f33cb0df074f2009ffcf4732395f6d6f2063a87336fa5c64d8a9_2026-12-27_6_Groningen",
+      "title": "Kamerkoor Tiraña",
+      "date": "2026-12-28",
+      "url": "https://muziekladder.nl/nl/gig/2353dc398e02385db5ebc72c5801a07ac4423c806bb05fb3d0d80df0b7e12a85_2026-12-28_6_Groningen",
       "cover_review": false
     },
     {
       "source": "Groningen",
       "title": "Pubquiz",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/b2ea3a44472f87a047426028ccd3f483c35acc0e87838a8ba0735ef35488b92e_2026-12-27_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Lang & Gelukkig",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/4e7264aaeb190d9230796d595c5cf558fe962bd47521e476f00fdc8475bd17e2_2026-12-27_kielzog.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Matinee in ‘t café met Lowland Drive",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/cd37b05b49c27aca6c0a266efe37e8de713fc5ebb6f41d183a7938bfcbcc970c_2026-12-27_cafe-ensing.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Internationaal Indoor Concours Hippique Groningen 2027",
       "date": "2026-12-28",
-      "url": "https://muziekladder.nl/nl/gig/8f74cbc8d3b48a534c00c4e6b0563b33d1a2ce65600e3ce6bb16878c322b0170_2026-12-28_martiniplaza.nl",
+      "url": "https://muziekladder.nl/nl/gig/2cb4a96baa3eb03813777ece3b0a6d5962da51de7c7b20e5fe4d5d289be6fb11_2026-12-28_6_Groningen",
       "cover_review": false
     },
     {
@@ -498,20 +385,6 @@
     },
     {
       "source": "Groningen",
-      "title": "Winterzinnen- een gloedvol winters intermezzo",
-      "date": "2026-12-30",
-      "url": "https://muziekladder.nl/nl/gig/86917fbbce943a6bc0534fb4bfbc47d4b2db4a5bb29857c154d494baed571b6f_2026-12-30_cafe-ensing.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Oudejaarskaarten woensdag 30 december",
-      "date": "2026-12-30",
-      "url": "https://muziekladder.nl/nl/gig/4d86c745633010a5a9aa43c941c8c845337b23a048c9ec25444760ea6bd21676_2026-12-30_cafe-ensing.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
       "title": "Hexed (Nederlands gesproken)",
       "date": "2026-12-30",
       "url": "https://muziekladder.nl/nl/gig/9d1b4c74651fd117b5fe9caffcc8cec27ef23cc92e0b7c993cd556f8a31c2ce8_2026-12-30_theaterroden.nl",
@@ -522,6 +395,20 @@
       "title": "Moppervis",
       "date": "2026-12-30",
       "url": "https://muziekladder.nl/nl/gig/46865e3b705e8d109ca8e7539e222fe5e2571490238d5360f0de9e6eeff7bdd8_2026-12-30_theaterroden.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "Winterzinnen- een gloedvol winters intermezzo",
+      "date": "2026-12-30",
+      "url": "https://muziekladder.nl/nl/gig/86917fbbce943a6bc0534fb4bfbc47d4b2db4a5bb29857c154d494baed571b6f_2026-12-30_cafe-ensing.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "Oudejaarskaarten woensdag 30 december",
+      "date": "2026-12-30",
+      "url": "https://muziekladder.nl/nl/gig/4d86c745633010a5a9aa43c941c8c845337b23a048c9ec25444760ea6bd21676_2026-12-30_cafe-ensing.nl",
       "cover_review": false
     },
     {
@@ -652,9 +539,23 @@
     },
     {
       "source": "Groningen",
+      "title": "Stranger Things Have Happened, improv comedy night, gratis entree.",
+      "date": "2027-01-04",
+      "url": "https://muziekladder.nl/nl/gig/50d95561629676490ec27d0e05d19be87533ad9736bdfa047be6c0f355c06b3f_2027-01-04_brouwerijmartinus",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
       "title": "Vampire's Kiss",
       "date": "2027-01-05",
       "url": "https://muziekladder.nl/nl/gig/94d7ffd18d5a2073f3d947fae9c24543b0604d2f42cb65ff0d6e5f81c1284507_2027-01-05_vera",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "Internationaal Indoor Concours Hippique Groningen 2027",
+      "date": "2027-01-05",
+      "url": "https://muziekladder.nl/nl/gig/18c0e99c1466cfd91b14e1846b0735878267190b49b0b6d963f503ac0c56518e_2027-01-05_martiniplaza.nl",
       "cover_review": false
     },
     {
@@ -669,6 +570,13 @@
       "title": "Joosen en De Jager - Niks aan het handje",
       "date": "2027-01-05",
       "url": "https://muziekladder.nl/nl/gig/5ca7ce09d1432540bcccd6cfee6ceb1f41ba7c75c18ffb61b0e1246e8ce1d087_2027-01-05_oosterpoort_groningen",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "Internationaal Indoor Concours Hippique Groningen 2027",
+      "date": "2027-01-06",
+      "url": "https://muziekladder.nl/nl/gig/f7739cdbf75943077b32d86255bc2275f7557fc531989a7853fdafc52be694ee_2027-01-06_martiniplaza.nl",
       "cover_review": false
     },
     {
@@ -855,9 +763,30 @@
     },
     {
       "source": "Groningen",
+      "title": "Sole Fiesta",
+      "date": "2027-01-08",
+      "url": "https://muziekladder.nl/nl/gig/d6f2153a28a47baffb1107de6153b3e76abd5eb6f91aafa1f5c86e64c4578325_2027-01-08_6_Groningen",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "Metal Battle Voorronde 2027",
+      "date": "2027-01-08",
+      "url": "https://muziekladder.nl/nl/gig/748fd7ba86110e73b8d9188844a0ee5a1a0d3c89c40bbbbe40eb7fdb86b06d8b_2027-01-08_6_Groningen",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
       "title": "The 70's Unplugged",
       "date": "2027-01-08",
       "url": "https://muziekladder.nl/nl/gig/00b9bcdce0bfdcbbd0feadb138f0da88fdad93b3040e2e9c82ce98d5c11a6b4f_2027-01-08_kielzog.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "The 70’s Unplugged - Forever Young",
+      "date": "2027-01-08",
+      "url": "https://muziekladder.nl/nl/gig/7cbddea6ec415391b55bf7582a541aee904b9aa6dab802a8f6d81445a396709f_2027-01-08_1458934800_Hoogezand",
       "cover_review": false
     },
     {
@@ -949,6 +878,13 @@
       "title": "Jam Session",
       "date": "2027-01-11",
       "url": "https://muziekladder.nl/nl/gig/5cd2257eea182d43f60516404cbd9f131928b23ba190cd271307158149d287f5_2027-01-11_usva.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "Libertas Danza, een gezellige dansavond met Salsa, Bachata en Kizomba van DJ Dawood.",
+      "date": "2027-01-12",
+      "url": "https://muziekladder.nl/nl/gig/4ba68335c1f24fd19621e9728adbacbed315346bb1f9f129c4e87944d541bf3a_2027-01-12_brouwerijmartinus",
       "cover_review": false
     },
     {
@@ -1387,16 +1323,16 @@
     },
     {
       "source": "Groningen",
-      "title": "De andere quiz aanvang 20.00 uur",
+      "title": "Eddy van der Ley - Interview met Kees Kwakman",
       "date": "2027-01-22",
-      "url": "https://muziekladder.nl/nl/gig/7245a408553f1ef8223fdf95594d805db36d9757f728179afc69e845e2d46e5a_2027-01-22_cafe-ensing.nl",
+      "url": "https://muziekladder.nl/nl/gig/9e6b8e78e2dd12b1d57e555597192bec25d12d3bd4607f5203bd40ac84693509_2027-01-22_theaterroden.nl",
       "cover_review": false
     },
     {
       "source": "Groningen",
-      "title": "Eddy van der Ley - Interview met Kees Kwakman",
+      "title": "De andere quiz aanvang 20.00 uur",
       "date": "2027-01-22",
-      "url": "https://muziekladder.nl/nl/gig/9e6b8e78e2dd12b1d57e555597192bec25d12d3bd4607f5203bd40ac84693509_2027-01-22_theaterroden.nl",
+      "url": "https://muziekladder.nl/nl/gig/7245a408553f1ef8223fdf95594d805db36d9757f728179afc69e845e2d46e5a_2027-01-22_cafe-ensing.nl",
       "cover_review": false
     },
     {
@@ -1457,6 +1393,13 @@
     },
     {
       "source": "Groningen",
+      "title": "Jan Henk de Groot en Reinout Douma - Tiepelzinneg",
+      "date": "2027-01-23",
+      "url": "https://muziekladder.nl/nl/gig/cbe6972b6e391adf3afbd7d58085f9c92391c9f9fb84a9b134216a52c5471396_2027-01-23_theaterroden.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
       "title": "Prog Rock Peize 2027",
       "date": "2027-01-23",
       "url": "https://muziekladder.nl/nl/gig/8f50c3d4fd9937ecbf2473e8db8f0d737242460e94f69f7726597683f683279d_2027-01-23_cafe-ensing.nl",
@@ -1467,13 +1410,6 @@
       "title": "PROG ROCK zaterdag 23 januari",
       "date": "2027-01-23",
       "url": "https://muziekladder.nl/nl/gig/d4e9e05492c3beb278bb096a2703c6d48525ebf3284aec35d6cf4c326f67745c_2027-01-23_cafe-ensing.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Jan Henk de Groot en Reinout Douma - Tiepelzinneg",
-      "date": "2027-01-23",
-      "url": "https://muziekladder.nl/nl/gig/cbe6972b6e391adf3afbd7d58085f9c92391c9f9fb84a9b134216a52c5471396_2027-01-23_theaterroden.nl",
       "cover_review": false
     },
     {
@@ -1744,6 +1680,13 @@
     },
     {
       "source": "Groningen",
+      "title": "Jan Henk de Groot & Reinout Douma",
+      "date": "2027-01-29",
+      "url": "https://muziekladder.nl/nl/gig/5e5b25687b8489c4cb33e5618be0e134cc4f80c8c291368c9e04fc1105fe874f_2027-01-29_kielzog.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
       "title": "Braai",
       "date": "2027-01-30",
       "url": "https://muziekladder.nl/nl/gig/e0d392fd2e2d702e7d383c745c6554ce800b5c10a2d29775d460e5179f72e813_2027-01-30_simplon",
@@ -1782,6 +1725,13 @@
       "title": "Annick Boer - Vol Erin!",
       "date": "2027-01-30",
       "url": "https://muziekladder.nl/nl/gig/e1ab8b9e3d0ea5cfc9c818a69b063428e65d6067ccb26fa48480a236d3735c0a_2027-01-30_theaterroden.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "CENTRAAL TEAM NIEUWJAARSBORREL met live muziek zaterdag 30 januari",
+      "date": "2027-01-30",
+      "url": "https://muziekladder.nl/nl/gig/f3ccfe9fd3dbde81f1a5c5c92ec3478703f130fe20f01fe76ed57548494a3e9e_2027-01-30_cafe-ensing.nl",
       "cover_review": false
     },
     {
@@ -2695,38 +2645,38 @@
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "Tiger club",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/76d890ff3f796fbd66bdbdf946af2d774496d4dd51da6c99385d2cefe631b460_2026-12-27_stadsgehoorzaalkampen.nl",
+      "source": "Groningen",
+      "title": "GROT (4+ voorstellingen)",
+      "date": "2027-02-23",
+      "url": "https://muziekladder.nl/nl/gig/dcaf24a523a21e711f2a42f5789d6c004378ffe010fe633308bbfdb149bb6c5c_2027-02-23_grandtheatregroningen.nl",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "40UP",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/1c4c6677352abe5aae913989103cf70d0b6c7f689c9bbf0ed62ce04c1635d3b8_2026-12-27_hedon-zwolle.nl",
+      "source": "Groningen",
+      "title": "Evi Hanssen - Bloedheet & Tranen",
+      "date": "2027-02-23",
+      "url": "https://muziekladder.nl/nl/gig/135f9d34d659ca6dbb0cb6f68c51930844851928480c68c8aa9dfe54577df898_2027-02-23_stadsschouwburg_groningen",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "Klinkende Zondag | Firiël & Ilse",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/bda5ec156ae082cb23f966a8a26292d1fe34ee9445c802bfca3c500bee0e1c36_2026-12-27_academiehuis.nl",
+      "source": "Groningen",
+      "title": "Stranger Things Have Happened",
+      "date": "2027-02-24",
+      "url": "https://muziekladder.nl/nl/gig/9e96781c1cf2f8beccc3876770c897339c0caf3ec2d99bfcd61adbd1a474c54f_2027-02-24_brouwerijmartinus",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "40up Big Bang Tour 20:00",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/9fa55f18751759546c7f01bc57db802b2c010a3e5a149b9b72416474336b03f8_2026-12-27_16_Zwolle",
+      "source": "Groningen",
+      "title": "Kakkmaddafakka",
+      "date": "2027-02-24",
+      "url": "https://muziekladder.nl/nl/gig/e6dec04f5a772128e112d23305f500cd7d4937b7a16f82b51543aa973b12753f_2027-02-24_oosterpoort_groningen",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "40UP Big Bang Tour",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/dc67f01178c11efb05d464fea3863c48c41e41d0d10cc0cc329e5fe4939a8088_2026-12-27_16_Zwolle",
+      "source": "Groningen",
+      "title": "Nederlands Studenten Orkest - met Sjostakovitsj",
+      "date": "2027-02-24",
+      "url": "https://muziekladder.nl/nl/gig/9c4da88ce0c63dc759cfc94b774627700f4de9fc574c7bf75ea875052b2b48c6_2027-02-24_oosterpoort_groningen",
       "cover_review": false
     },
     {
@@ -2754,7 +2704,7 @@
       "source": "Zwolle",
       "title": "Workshop Ridder vechten 6+",
       "date": "2026-12-28",
-      "url": "https://muziekladder.nl/nl/gig/985eedbfc856c461b51e2e106d1df408b87f7e8d04c7a16d0dcf6d7fbd820a16_2026-12-28_zwolsetheaters.nl",
+      "url": "https://muziekladder.nl/nl/gig/ef6b37d241091942d5b1b32799b2314e29f76b8c5b727bebd05bf3d790a97025_2026-12-28_zwolsetheaters.nl",
       "cover_review": false
     },
     {
@@ -2776,6 +2726,13 @@
       "title": "Aladdin 4+",
       "date": "2026-12-28",
       "url": "https://muziekladder.nl/nl/gig/c7c48c0abe83965eb4be202862bb331c19b2d7d235dbb508a11345e6318b80fe_2026-12-28_odeon_despiegel",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Aladdin de Musical",
+      "date": "2026-12-28",
+      "url": "https://muziekladder.nl/nl/gig/74626f54244cf2a5a5f0924bcd16024810ea3842d67431b565bd4f438b4b3fc3_2026-12-28_16_Zwolle",
       "cover_review": false
     },
     {
@@ -2803,7 +2760,7 @@
       "source": "Zwolle",
       "title": "Peter Pan - in het klein 5+",
       "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/2656ca625782c5acc6470bdc1e9b9d209fb5d4806292ff00729d6ca1b60f0e93_2026-12-29_zwolsetheaters.nl",
+      "url": "https://muziekladder.nl/nl/gig/6e70ace03f7ecc7019a86409893107b1b7d03f27a2e17e136e455c64a714cc68_2026-12-29_zwolsetheaters.nl",
       "cover_review": false
     },
     {
@@ -2866,7 +2823,7 @@
       "source": "Zwolle",
       "title": "het Koffertje 4+",
       "date": "2026-12-30",
-      "url": "https://muziekladder.nl/nl/gig/cca77777d775745057b22167b39c8a7686439113093dbca99a1c7b49f6404cd3_2026-12-30_zwolsetheaters.nl",
+      "url": "https://muziekladder.nl/nl/gig/4a57ba153bca5b9df7e3221a76be49c827f914205f9cdf5f59e33ff5a1f06bb7_2026-12-30_zwolsetheaters.nl",
       "cover_review": false
     },
     {
@@ -3013,7 +2970,7 @@
       "source": "Zwolle",
       "title": "Isabelle Beernaert",
       "date": "2027-01-07",
-      "url": "https://muziekladder.nl/nl/gig/7a06126e74753f05d4767d0774424cf985b4d2bb3c0258d9a965d7eb16116498_2027-01-07_odeon_despiegel",
+      "url": "https://muziekladder.nl/nl/gig/7a53e70f422825c4cc301b4d7d35ea5bb9c82f93289cfa7317e6387c760b057e_2027-01-07_odeon_despiegel",
       "cover_review": false
     },
     {
@@ -3203,6 +3160,13 @@
       "title": "Academiehuis | Quiz in de Kerk | met live muziek",
       "date": "2027-01-14",
       "url": "https://muziekladder.nl/nl/gig/35f6afbd5d20e881fc5759fdfa8fc2bdc7ce8758e64797933bce76b2d8e2e6de_2027-01-14_academiehuis.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Inleiding The Dutch Eagles",
+      "date": "2027-01-15",
+      "url": "https://muziekladder.nl/nl/gig/0009ea4355456991e4ba5da7d730c205dc508d10ac4cf81b55a7bd5e65323f11_2027-01-15_stadsgehoorzaalkampen.nl",
       "cover_review": false
     },
     {
@@ -4054,9 +4018,9 @@
     },
     {
       "source": "Zwolle",
-      "title": "THESE GO TO ELEVEN Net bevestigd",
+      "title": "THESE GO TO ELEVEN",
       "date": "2027-03-11",
-      "url": "https://muziekladder.nl/nl/gig/8ab53f34aef86ef8b103f504cc98fdd5197fc7d0071b08ae2f6243f62b287b61_2027-03-11_hedon-zwolle.nl",
+      "url": "https://muziekladder.nl/nl/gig/b71826fb3c4f13cfc93daaac2973fd2e49aca44410c16a17735e636253cccf65_2027-03-11_hedon-zwolle.nl",
       "cover_review": false
     },
     {
@@ -4138,9 +4102,9 @@
     },
     {
       "source": "Zwolle",
-      "title": "MORPHEUS Net bevestigd",
+      "title": "MORPHEUS",
       "date": "2027-03-19",
-      "url": "https://muziekladder.nl/nl/gig/12f2dad10d06ef2920b7ad7f3c41951ebae9cf8ffc7447f68781a1f0d0e2c238_2027-03-19_hedon-zwolle.nl",
+      "url": "https://muziekladder.nl/nl/gig/3035c0139de7bb8323446a15152e7c1f8096e3beac16e0a9d81d7e9d16d78907_2027-03-19_hedon-zwolle.nl",
       "cover_review": false
     },
     {
@@ -4726,27 +4690,6 @@
     },
     {
       "source": "Assen",
-      "title": "Winterse Uitmarkt",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/c3a03c8bb56c9cedfb81ea2d5e8d83077788f80d2979298681a7baa42bae2666_2026-12-27_cafedeamer.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
-      "title": "Kerstparty Bij New Café Image",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/023ce101bbce4f5cb3399ad3c7aadf0ea66089bd4e66313a316f1cc07d0aeeaa_2026-12-27_1413814143_Assen",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
-      "title": "Zondag 27 december: DAVES",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/3427179115c4ee1848df8624bc565b5414b3302e0b40fed7da702e7f5820b204_2026-12-27_grandcafezuidlaren.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
       "title": "Oud & Nieuw party",
       "date": "2026-12-31",
       "url": "https://muziekladder.nl/nl/gig/f8ac13157c8227ff3b2b5b52921fe0e3d81e7bb9673df7af0b5a3fbe68f0bb37_2026-12-31_1413814143_Assen",
@@ -4775,13 +4718,6 @@
     },
     {
       "source": "Assen",
-      "title": "MICHA",
-      "date": "2027-01-09",
-      "url": "https://muziekladder.nl/nl/gig/b06b63edeeefe23e54770a5cb55debcf5f82aba821408a64ce5a519f377e4225_2027-01-09_cafedeamer.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
       "title": "Noord Nederlands Orkest",
       "date": "2027-01-09",
       "url": "https://muziekladder.nl/nl/gig/35e3a8986edf59e1339a70647b70a429da2315b6604785f93963532a81e69106_2027-01-09_nieuwekolk",
@@ -4796,16 +4732,16 @@
     },
     {
       "source": "Assen",
-      "title": "MEN OF THE VILLAGE",
+      "title": "MICHA",
       "date": "2027-01-09",
-      "url": "https://muziekladder.nl/nl/gig/3083daa2ca5e910790cc4565ac8441e411fcef700aef95a8cc82cb90a7d382b1_2027-01-09_nijend24",
+      "url": "https://muziekladder.nl/nl/gig/b06b63edeeefe23e54770a5cb55debcf5f82aba821408a64ce5a519f377e4225_2027-01-09_cafedeamer.nl",
       "cover_review": false
     },
     {
       "source": "Assen",
-      "title": "Leoni Jansen – Jansen Jaagt",
-      "date": "2027-01-10",
-      "url": "https://muziekladder.nl/nl/gig/c7747442a6978f764911a0372da374046f34398227bbde145acaebeb778151fb_2027-01-10_cafedeamer.nl",
+      "title": "MEN OF THE VILLAGE",
+      "date": "2027-01-09",
+      "url": "https://muziekladder.nl/nl/gig/3083daa2ca5e910790cc4565ac8441e411fcef700aef95a8cc82cb90a7d382b1_2027-01-09_nijend24",
       "cover_review": false
     },
     {
@@ -4820,6 +4756,13 @@
       "title": "Zondag 10 januari: Mojo Overdrive",
       "date": "2027-01-10",
       "url": "https://muziekladder.nl/nl/gig/a5b228f95d271fe73ce539b303ae354e42059a2532afc3745ce0edfbf0fd9f67_2027-01-10_grandcafezuidlaren.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Leoni Jansen – Jansen Jaagt",
+      "date": "2027-01-10",
+      "url": "https://muziekladder.nl/nl/gig/c7747442a6978f764911a0372da374046f34398227bbde145acaebeb778151fb_2027-01-10_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -4845,13 +4788,6 @@
     },
     {
       "source": "Assen",
-      "title": "Bertolf – Bluefinger Volume 2",
-      "date": "2027-01-16",
-      "url": "https://muziekladder.nl/nl/gig/39b4bd501cf928ac4967cd058d3e366014d2f5cb620e675dc99493284deee2cc_2027-01-16_cafedeamer.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
       "title": "Dance Stars Assen",
       "date": "2027-01-16",
       "url": "https://muziekladder.nl/nl/gig/89241afa2064168bc862f558b08a04c6fe7be9de401ea41cadb0a8d72e6914cd_2027-01-16_debontewever.nl",
@@ -4859,9 +4795,9 @@
     },
     {
       "source": "Assen",
-      "title": "Yuri Honing Acoustic Quartet",
-      "date": "2027-01-17",
-      "url": "https://muziekladder.nl/nl/gig/130f075c63db0a033ce64d88545b5f8a31ffed54aeec08a3f8b1dbe7c56ae56d_2027-01-17_cafedeamer.nl",
+      "title": "Bertolf – Bluefinger Volume 2",
+      "date": "2027-01-16",
+      "url": "https://muziekladder.nl/nl/gig/39b4bd501cf928ac4967cd058d3e366014d2f5cb620e675dc99493284deee2cc_2027-01-16_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -4894,6 +4830,13 @@
     },
     {
       "source": "Assen",
+      "title": "Yuri Honing Acoustic Quartet",
+      "date": "2027-01-17",
+      "url": "https://muziekladder.nl/nl/gig/130f075c63db0a033ce64d88545b5f8a31ffed54aeec08a3f8b1dbe7c56ae56d_2027-01-17_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
       "title": "Voor Haar, de Frans Halsema Musical",
       "date": "2027-01-20",
       "url": "https://muziekladder.nl/nl/gig/39e83b27a2a3210ed9ed3e2481538b8d878eb9a06742499adea0425bab0ff021_2027-01-20_nieuwekolk",
@@ -4922,13 +4865,6 @@
     },
     {
       "source": "Assen",
-      "title": "The Fugitives",
-      "date": "2027-01-23",
-      "url": "https://muziekladder.nl/nl/gig/a52c4dfdad93838a0ca2242364e55a656526166d548c930bb969cd4af523857a_2027-01-23_cafedeamer.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
       "title": "Inleiding NNO",
       "date": "2027-01-23",
       "url": "https://muziekladder.nl/nl/gig/ab65a150ec77881b2355a9dd8e32abb5404a9a095d0c24b87b17b96dd3083a0e_2027-01-23_nieuwekolk",
@@ -4953,6 +4889,13 @@
       "title": "Pump Up The 90's",
       "date": "2027-01-23",
       "url": "https://muziekladder.nl/nl/gig/665ed97e8f4f617844d3534c8520f83a6b9b3c256f24f0dba94714aaa32c8ea9_2027-01-23_debontewever.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "The Fugitives",
+      "date": "2027-01-23",
+      "url": "https://muziekladder.nl/nl/gig/a52c4dfdad93838a0ca2242364e55a656526166d548c930bb969cd4af523857a_2027-01-23_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -4992,13 +4935,6 @@
     },
     {
       "source": "Assen",
-      "title": "Jaco is even hier!",
-      "date": "2027-01-30",
-      "url": "https://muziekladder.nl/nl/gig/dc5a71ce4b9c5d380974c72305ba16afde848c58ed3b63ffe4db27330933f3bc_2027-01-30_cafedeamer.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
       "title": "Evergreen Top 1000 Live!",
       "date": "2027-01-30",
       "url": "https://muziekladder.nl/nl/gig/d8e7dbacefc1c307fe54967c9e4904dbc7a0602d621024d60e69e16b3c4b6dc5_2027-01-30_nieuwekolk",
@@ -5020,9 +4956,9 @@
     },
     {
       "source": "Assen",
-      "title": "Nico Dijkshoorn & The Hank Five",
-      "date": "2027-01-31",
-      "url": "https://muziekladder.nl/nl/gig/3ebc5832271ac637d13b57d035ee257de0b71690323166bf5c43a61b08d5b697_2027-01-31_cafedeamer.nl",
+      "title": "Jaco is even hier!",
+      "date": "2027-01-30",
+      "url": "https://muziekladder.nl/nl/gig/dc5a71ce4b9c5d380974c72305ba16afde848c58ed3b63ffe4db27330933f3bc_2027-01-30_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5041,9 +4977,9 @@
     },
     {
       "source": "Assen",
-      "title": "Melanie Ryan",
-      "date": "2027-02-05",
-      "url": "https://muziekladder.nl/nl/gig/e7be18a3d081ea881f5a26e030aec4d9264a448b2f722c83486f546fccfd522e_2027-02-05_cafedeamer.nl",
+      "title": "Nico Dijkshoorn & The Hank Five",
+      "date": "2027-01-31",
+      "url": "https://muziekladder.nl/nl/gig/3ebc5832271ac637d13b57d035ee257de0b71690323166bf5c43a61b08d5b697_2027-01-31_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5051,6 +4987,13 @@
       "title": "Bier & Whisky Festival",
       "date": "2027-02-05",
       "url": "https://muziekladder.nl/nl/gig/b3350c2dce0eeb29b0b84b670995ef55f7e0cf51f39ecde777246a39bb6bc06e_2027-02-05_debontewever.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Melanie Ryan",
+      "date": "2027-02-05",
+      "url": "https://muziekladder.nl/nl/gig/e7be18a3d081ea881f5a26e030aec4d9264a448b2f722c83486f546fccfd522e_2027-02-05_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5069,13 +5012,6 @@
     },
     {
       "source": "Assen",
-      "title": "Tangarine",
-      "date": "2027-02-07",
-      "url": "https://muziekladder.nl/nl/gig/615b8f87661c6b4859f846697e280a3d49e32e32e589af7a310375e137cb074b_2027-02-07_cafedeamer.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
       "title": "MAXWELL STRING QUARTET",
       "date": "2027-02-07",
       "url": "https://muziekladder.nl/nl/gig/467d135def8663e668f4a1c91ef3778cbb4c99ec5dcb2c27165711cb38f572ae_2027-02-07_muziekkamer.nl",
@@ -5086,6 +5022,13 @@
       "title": "Concert Muziekkamer: Maxwell Quartet",
       "date": "2027-02-07",
       "url": "https://muziekladder.nl/nl/gig/bdee5381e7a90cb3d8da706a488fb82ad3fbec66d1c69a55f57574faeb519564_2027-02-07_podiumzuidhaege.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Tangarine",
+      "date": "2027-02-07",
+      "url": "https://muziekladder.nl/nl/gig/615b8f87661c6b4859f846697e280a3d49e32e32e589af7a310375e137cb074b_2027-02-07_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5125,16 +5068,16 @@
     },
     {
       "source": "Assen",
-      "title": "Liquid Spirits",
+      "title": "DNK: Silbersee – Amor Matador opera",
       "date": "2027-02-20",
-      "url": "https://muziekladder.nl/nl/gig/c59be017babed7ecbb1b567a69d5e6e3448018676d79c3cc677d615200ae7405_2027-02-20_cafedeamer.nl",
+      "url": "https://muziekladder.nl/nl/gig/844ef9fbf0f7d32acddd4cd27d72104d161d09f911135605faece98eb5900f35_2027-02-20_muziekkamer.nl",
       "cover_review": false
     },
     {
       "source": "Assen",
-      "title": "DNK: Silbersee – Amor Matador opera",
+      "title": "Liquid Spirits",
       "date": "2027-02-20",
-      "url": "https://muziekladder.nl/nl/gig/844ef9fbf0f7d32acddd4cd27d72104d161d09f911135605faece98eb5900f35_2027-02-20_muziekkamer.nl",
+      "url": "https://muziekladder.nl/nl/gig/c59be017babed7ecbb1b567a69d5e6e3448018676d79c3cc677d615200ae7405_2027-02-20_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5195,13 +5138,6 @@
     },
     {
       "source": "Assen",
-      "title": "King of the World",
-      "date": "2027-03-07",
-      "url": "https://muziekladder.nl/nl/gig/d82cb61d935630e1ef171306229225ea5a7698c8d0f1b782238e0271a0b8a6f7_2027-03-07_cafedeamer.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
       "title": "SONICO ENSEMBLE",
       "date": "2027-03-07",
       "url": "https://muziekladder.nl/nl/gig/9896b8aa63fd0ba11888ddc481205c7320f9606072daaa70f40d1f70f71a7112_2027-03-07_muziekkamer.nl",
@@ -5212,6 +5148,13 @@
       "title": "Concert Muziekkamer: Sonico Ensemble",
       "date": "2027-03-07",
       "url": "https://muziekladder.nl/nl/gig/c127f3b10dffb2c97d555ed26a6a7bc0e4b7a7db66abcaadb9ca0d1f23b732d0_2027-03-07_podiumzuidhaege.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "King of the World",
+      "date": "2027-03-07",
+      "url": "https://muziekladder.nl/nl/gig/d82cb61d935630e1ef171306229225ea5a7698c8d0f1b782238e0271a0b8a6f7_2027-03-07_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5230,16 +5173,16 @@
     },
     {
       "source": "Assen",
-      "title": "Martyn Joseph",
+      "title": "Back To The Disco met Gerard Ekdom",
       "date": "2027-03-13",
-      "url": "https://muziekladder.nl/nl/gig/3029dbd248f131a777a77e2c99d7e4b78b690181a0b304859615d98540cb6510_2027-03-13_cafedeamer.nl",
+      "url": "https://muziekladder.nl/nl/gig/e37eb8da68f10997f3f7211698a22e477ad2e62c317264028c39fba15d49cab0_2027-03-13_debontewever.nl",
       "cover_review": false
     },
     {
       "source": "Assen",
-      "title": "Back To The Disco met Gerard Ekdom",
+      "title": "Martyn Joseph",
       "date": "2027-03-13",
-      "url": "https://muziekladder.nl/nl/gig/e37eb8da68f10997f3f7211698a22e477ad2e62c317264028c39fba15d49cab0_2027-03-13_debontewever.nl",
+      "url": "https://muziekladder.nl/nl/gig/3029dbd248f131a777a77e2c99d7e4b78b690181a0b304859615d98540cb6510_2027-03-13_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5265,16 +5208,16 @@
     },
     {
       "source": "Assen",
-      "title": "Will Varley",
+      "title": "Stones & Beatles",
       "date": "2027-03-20",
-      "url": "https://muziekladder.nl/nl/gig/47375b9a5568926ca8841a0ba0c546f1fb245cd016c0d4e1e872fca4535814cc_2027-03-20_cafedeamer.nl",
+      "url": "https://muziekladder.nl/nl/gig/9c6a361af4dd306e0d771c1594aeae42bf8f0ed4d18d23d8aef61665579fcb34_2027-03-20_debontewever.nl",
       "cover_review": false
     },
     {
       "source": "Assen",
-      "title": "Stones & Beatles",
+      "title": "Will Varley",
       "date": "2027-03-20",
-      "url": "https://muziekladder.nl/nl/gig/9c6a361af4dd306e0d771c1594aeae42bf8f0ed4d18d23d8aef61665579fcb34_2027-03-20_debontewever.nl",
+      "url": "https://muziekladder.nl/nl/gig/47375b9a5568926ca8841a0ba0c546f1fb245cd016c0d4e1e872fca4535814cc_2027-03-20_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5377,13 +5320,6 @@
     },
     {
       "source": "Assen",
-      "title": "Selwyn Birchwood & band",
-      "date": "2027-04-11",
-      "url": "https://muziekladder.nl/nl/gig/452c73ca77ae57d670f639602c234110deca2a98e6f544ec6295658e0c2d40fc_2027-04-11_cafedeamer.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
       "title": "ISABELLE VAN KEULEN en ULRIKE PAYER",
       "date": "2027-04-11",
       "url": "https://muziekladder.nl/nl/gig/ea28833fb0165a6b750761eee959f038af2ed92130a30dda0f1410ab15519c1b_2027-04-11_muziekkamer.nl",
@@ -5394,6 +5330,13 @@
       "title": "Concert Muziekkamer: Isabelle van Keulen en Ulrike Payer",
       "date": "2027-04-11",
       "url": "https://muziekladder.nl/nl/gig/a58d73b5ca2b2e228c2fce3a47341c4c09bc1e27cedb91dfd44b7f9d0ba8ae10_2027-04-11_podiumzuidhaege.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Selwyn Birchwood & band",
+      "date": "2027-04-11",
+      "url": "https://muziekladder.nl/nl/gig/452c73ca77ae57d670f639602c234110deca2a98e6f544ec6295658e0c2d40fc_2027-04-11_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5475,13 +5418,6 @@
     },
     {
       "source": "Assen",
-      "title": "Hans Theessink",
-      "date": "2027-05-09",
-      "url": "https://muziekladder.nl/nl/gig/3c4c2b88e653122299bf11274eebb2d9d0a3b478ea9c45b6451f0587329c5bd0_2027-05-09_cafedeamer.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Assen",
       "title": "KATONA TWINS en NOÉ INUI",
       "date": "2027-05-09",
       "url": "https://muziekladder.nl/nl/gig/35b908600c57d52d5c7ab58cd067f60a88517482259de9b4603715c5c10a1437_2027-05-09_muziekkamer.nl",
@@ -5492,6 +5428,13 @@
       "title": "Concert Muziekkamer: Katona Twins & Noé Inui",
       "date": "2027-05-09",
       "url": "https://muziekladder.nl/nl/gig/663039667594aa3a0a1736aa6719e5d9af9278ecd4f5d6a33714b3144c33b6b1_2027-05-09_podiumzuidhaege.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Hans Theessink",
+      "date": "2027-05-09",
+      "url": "https://muziekladder.nl/nl/gig/3c4c2b88e653122299bf11274eebb2d9d0a3b478ea9c45b6451f0587329c5bd0_2027-05-09_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -5520,41 +5463,6 @@
       "title": "MARTIJJE - Mag het wat zachter – Reprise",
       "date": "2027-05-22",
       "url": "https://muziekladder.nl/nl/gig/bd1de3c7f2f0897046dc438dfdbceb3993c11e2ee06f3c065fa1dbd31f34fea3_2027-05-22_nijend24",
-      "cover_review": false
-    },
-    {
-      "source": "Emmen",
-      "title": "Derde Kerstdag | Emmen Centrum",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/4a37294bffaea94f51fd7285c7c25c60a1887d2b7bcccc4e029be8eda301382e_2026-12-27_1478706053_Emmen",
-      "cover_review": false
-    },
-    {
-      "source": "Emmen",
-      "title": "Alice & The Beard live bij Facet - D3RD3 Kerstdag",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/dce9599155a5ab2da53b08cf6b664219824995ac357646d0f0eebf89d65470d1_2026-12-27_1478706053_Emmen",
-      "cover_review": false
-    },
-    {
-      "source": "Emmen",
-      "title": "Dilana Smith & Jeff Zwart live bij Thijs&Co - D3RD3 Kerstdag",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/3df9bd75acdab864f1edbc3dd1e60324d95159e12537240730b22cb38783e3e6_2026-12-27_1478706053_Emmen",
-      "cover_review": false
-    },
-    {
-      "source": "Emmen",
-      "title": "De Radeloos live bij Emmen on Ice - D3RD3 Kerstdag",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/eba7659a223da864d0dd59f3eca7b7ff889cc38484d27a37475ab61f9bb6e626_2026-12-27_1478706053_Emmen",
-      "cover_review": false
-    },
-    {
-      "source": "Emmen",
-      "title": "Gimme Shelter live bij Groothuis - D3RD3 Kerstdag",
-      "date": "2026-12-27",
-      "url": "https://muziekladder.nl/nl/gig/6a75ecb0fb5d92b6fae3dea71a136a1f8501f90202de2a6fb4fab794b3d89704_2026-12-27_1478706053_Emmen",
       "cover_review": false
     },
     {
@@ -6710,13 +6618,6 @@
       "title": "Razorlight · Wythenshawe, UK Wythenshawe Park & Gardens",
       "date": "2027-08-29",
       "url": "https://www.songkick.com/concerts/43533002-james-at-wythenshawe-park-and-gardens",
-      "cover_review": false
-    },
-    {
-      "source": "Songkick · Lance Roark",
-      "title": "Lance Roark · New Braunfels, TX, US Gruene Hall",
-      "date": "2026-12-27",
-      "url": "https://www.songkick.com/concerts/43497939-lance-roark-at-gruene-hall",
       "cover_review": false
     },
     {

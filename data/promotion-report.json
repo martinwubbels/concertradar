@@ -1,44 +1,19 @@
 {
-  "generated_at": "2026-12-27T15:15:26.450401+00:00",
+  "generated_at": "2026-12-28T17:20:59.789780+00:00",
   "description": "Only strict official music event matches auto-added; all others remain separate.",
-  "checked_records": 878,
-  "approved": 4,
+  "checked_records": 871,
+  "approved": 0,
   "skipped": {
     "missing_name_venue_or_city": 403,
-    "unconfirmed_schema": 329,
-    "nonmusic_keyword": 27,
+    "unconfirmed_schema": 328,
+    "cover_or_tribute": 26,
     "schema_url_does_not_match_page": 23,
     "music_type_not_confirmed": 23,
-    "unconfirmed_concert_category": 23,
-    "cover_or_tribute": 27,
     "not_a_concert": 11,
+    "unconfirmed_concert_category": 22,
+    "nonmusic_keyword": 27,
     "already_in_masterlist": 3,
     "event_slug_name_mismatch": 5
   },
-  "added": [
-    {
-      "id": "suggestion-2027-05-27-nwfrqnc",
-      "name": "NW FRQNC",
-      "date": "2027-05-27",
-      "url": "https://metropool.nl/agenda/nw-frqnc"
-    },
-    {
-      "id": "suggestion-2027-11-05-triggerfinger",
-      "name": "Triggerfinger",
-      "date": "2027-11-05",
-      "url": "https://metropool.nl/agenda/triggerfinger"
-    },
-    {
-      "id": "suggestion-2027-01-20-metropoolmuziekquizhengelo",
-      "name": "Metropool Muziekquiz - Hengelo",
-      "date": "2027-01-20",
-      "url": "https://metropool.nl/agenda/metropool-muziekquiz-hengelo-20-jan"
-    },
-    {
-      "id": "suggestion-2027-01-20-metropoolmuziekquizenschede",
-      "name": "Metropool Muziekquiz - Enschede",
-      "date": "2027-01-20",
-      "url": "https://metropool.nl/agenda/metropool-muziekquiz-enschede-20-jan"
-    }
-  ]
+  "added": []
 }
