@@ -83,8 +83,8 @@ assert "function travelInfo" in source
 assert "function agendaConflicts" in source
 assert "function parseCalendarDates" in source
 assert "function bindNewDashboard" in source
-assert "data/source-checks.json" in source
-assert "data/artist-profiles.json" in source
+assert "source-checks.json" in source
+assert "artist-profiles.json" in source
 assert "Reisgrenzen" in source
 assert "function navigationMarkup" in source and "['dashboard','Start']" in source
 subprocess.run(["python","-m","unittest","discover","-s","scripts","-p","test_source_checks.py","-v"],cwd=ROOT,check=True)
@@ -140,4 +140,5 @@ subprocess.run(["python","-m","unittest","discover","-s","scripts","-p","test_v3
 subprocess.run(["node","scripts/test_v3.cjs"],cwd=ROOT,check=True)
 subprocess.run(["python","-m","unittest","discover","-s","scripts","-p","test_venue_pages.py","-v"],cwd=ROOT,check=True)
 subprocess.run(["python","-m","unittest","discover","-s","scripts","-p","test_reliability.py","-v"],cwd=ROOT,check=True)
+subprocess.run(["node","scripts/test_offline.cjs"],cwd=ROOT,check=True)
 print("ConcertRadar smoke tests passed:",len(concerts),"catalog records")
