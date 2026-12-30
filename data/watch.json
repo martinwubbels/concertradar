@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-29",
-  "until": "2027-03-31",
+  "checked": "2026-12-30",
+  "until": "2027-12-31",
   "sources": {
     "Groningen": {
-      "count": 356,
+      "count": 358,
       "months": [
         "2026-12",
         "2027-01",
@@ -12,42 +12,50 @@
       "issue": ""
     },
     "Zwolle": {
-      "count": 221,
+      "count": 284,
       "months": [
         "2026-12",
         "2027-01",
         "2027-02",
-        "2027-03"
+        "2027-03",
+        "2027-04",
+        "2027-05",
+        "2027-06"
       ],
       "issue": ""
     },
     "Assen": {
-      "count": 84,
+      "count": 113,
       "months": [
         "2026-12",
         "2027-01",
         "2027-02",
-        "2027-03"
+        "2027-03",
+        "2027-04",
+        "2027-05"
       ],
       "issue": ""
     },
     "Emmen": {
-      "count": 39,
+      "count": 40,
       "months": [
         "2026-12",
         "2027-01",
         "2027-02",
-        "2027-03"
+        "2027-03",
+        "2027-04"
       ],
       "issue": ""
     },
     "Hoogeveen": {
-      "count": 44,
+      "count": 55,
       "months": [
         "2026-12",
         "2027-01",
         "2027-02",
-        "2027-03"
+        "2027-03",
+        "2027-04",
+        "2027-05"
       ],
       "issue": ""
     },
@@ -91,26 +99,58 @@
       "months": [],
       "issue": "Geen gedateerde resultaten"
     },
-    "Songkick · Willow Avalon": {
-      "count": 0,
-      "months": [],
-      "issue": "Geen gedateerde resultaten"
-    },
-    "Songkick · Henry Wagons": {
-      "count": 0,
-      "months": [],
-      "issue": "Geen gedateerde resultaten"
-    },
-    "Songkick · Razorlight": {
-      "count": 0,
-      "months": [],
-      "issue": "Geen gedateerde resultaten"
-    },
-    "Songkick · Lance Roark": {
-      "count": 11,
+    "Heather Nova": {
+      "count": 109,
       "months": [
+        "2027-01",
         "2027-02",
         "2027-03"
+      ],
+      "issue": ""
+    },
+    "Hiqpy": {
+      "count": 17,
+      "months": [
+        "2027-01",
+        "2027-05"
+      ],
+      "issue": ""
+    },
+    "The Teskey Brothers": {
+      "count": 0,
+      "months": [],
+      "issue": "Geen gedateerde resultaten"
+    },
+    "Songkick · Willow Avalon": {
+      "count": 1,
+      "months": [
+        "2027-05"
+      ],
+      "issue": ""
+    },
+    "Songkick · Henry Wagons": {
+      "count": 3,
+      "months": [
+        "2027-05"
+      ],
+      "issue": ""
+    },
+    "Songkick · Razorlight": {
+      "count": 6,
+      "months": [
+        "2027-05",
+        "2027-06",
+        "2027-07",
+        "2027-08"
+      ],
+      "issue": ""
+    },
+    "Songkick · Lance Roark": {
+      "count": 17,
+      "months": [
+        "2027-02",
+        "2027-03",
+        "2027-04"
       ],
       "issue": ""
     },
@@ -123,9 +163,12 @@
       "issue": ""
     },
     "Songkick · Josiah and the Bonnevilles": {
-      "count": 0,
-      "months": [],
-      "issue": "Geen gedateerde resultaten"
+      "count": 7,
+      "months": [
+        "2027-04",
+        "2027-07"
+      ],
+      "issue": ""
     },
     "Songkick · Pert Near Sandstone": {
       "count": 3,
@@ -143,112 +186,15 @@
       "issue": ""
     },
     "Songkick · Eli Paperboy Reed": {
-      "count": 7,
+      "count": 8,
       "months": [
-        "2027-03"
+        "2027-03",
+        "2027-04"
       ],
       "issue": ""
     }
   },
   "unverified": [
-    {
-      "source": "Groningen",
-      "title": "Internationaal Indoor Concours Hippique Groningen 2027",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/d501e1993bf70b15467ad4725fc71700637ee997c81b4c4534ed5e9b8e258fe0_2026-12-29_martiniplaza.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Top 2000 Live - Listen to the Music",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/47ec200319921677ab1125d535b9d4bfd39f987a20aac0788abd7d8b2c5b9a0d_2026-12-29_martiniplaza.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "My First Festival (2-12 jaar)",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/9a71962fc0c7572f33dbc973b44ab9bac891099adcb0844de2f15652b4f88908_2026-12-29_oosterpoort_groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "40UP Big Bang",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/d41c738ca670baad69fd4054564b154b8222722bae401f665ed3f602e3f0143b_2026-12-29_oosterpoort_groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "New Cool Collective",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/d0e9f1970dc7f873799d2452c9fcacfe0e0eecd291ff69774d6d8683797467cf_2026-12-29_oosterpoort_groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Vrouwejaars 2026 - Met o.v.b. Yora Rienstra, Kim Schuddeboom en Marie Koet",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/5e5476fbd3c6dcdb21202b641d1888457519e7e0d3085555085992bbb00d98e1_2026-12-29_stadsschouwburg_groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "My First Festival (Groningen)",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/09c1cfe9955fa0f4fbeb524e966b3ca5af71e84f18f0ae51f9cef967cd8faa71_2026-12-29_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "40UP Big Bang Tour",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/d387eabfacb69e93936bfe0506cdaa8365cadbbbe29275ef2c1fd6af65d8f58b_2026-12-29_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "40UP Big Bang 20:00",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/309cb749b28efa1aa47814603aecb845c8229a66a0eccbe56d9d13f2aff87b1c_2026-12-29_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Kamermuziek festival",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/cb4835d52fce94412e035e65a007ff5f44a1269b9e911c5b8cd1413a27841ef8_2026-12-29_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Pubquiz",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/743f7fd414ff637448b8a8adb5b8d141a96033a893b55720808964721c3e3ad5_2026-12-29_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Vrouwejaars 2026",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/3741c755f81ca1469216327dcd06901615ad836e5f08ee240990ac3db155b401_2026-12-29_6_Groningen",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "Lang & Gelukkig",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/5492c71bd8b729ced58959c61a2e5859771dc27a940f3a0960a18039ca52d6e5_2026-12-29_kielzog.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Groningen",
-      "title": "SWIK Capriccio Clarinet Orchestra",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/630ce728222aaa114609d0828591125e3897403731d5f35f2d96ff2f38575121_2026-12-29_kielzog.nl",
-      "cover_review": false
-    },
     {
       "source": "Groningen",
       "title": "Internationaal Indoor Concours Hippique Groningen 2027",
@@ -303,6 +249,20 @@
       "title": "Top2000 Band 20:00",
       "date": "2026-12-30",
       "url": "https://muziekladder.nl/nl/gig/4c5062c2cfeefaf7f169561b2bd54f5ff1ae5efc9e2dd7b6b04caad3734bbb40_2026-12-30_6_Groningen",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "The Dutch Queen50 jaar “Somebody to Love”",
+      "date": "2026-12-30",
+      "url": "https://muziekladder.nl/nl/gig/6f274a035d0e39c96736fb55b1a1492e09407d112c6f4b630d40d4787128a7b1_2026-12-30_6_Groningen",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "Pubquiz",
+      "date": "2026-12-30",
+      "url": "https://muziekladder.nl/nl/gig/3dbba1b14c4858190d3fd146a306d051ffa5cad98a8fc7996df7ff32cb5a4510_2026-12-30_6_Groningen",
       "cover_review": false
     },
     {
@@ -519,7 +479,7 @@
       "source": "Groningen",
       "title": "Joosen en De Jager - Niks aan het handje",
       "date": "2027-01-05",
-      "url": "https://muziekladder.nl/nl/gig/5ca7ce09d1432540bcccd6cfee6ceb1f41ba7c75c18ffb61b0e1246e8ce1d087_2027-01-05_oosterpoort_groningen",
+      "url": "https://muziekladder.nl/nl/gig/70c210d5209252097573ca709d5baca99fedb84bd1fc46846ce0f39c531c79d5_2027-01-05_oosterpoort_groningen",
       "cover_review": false
     },
     {
@@ -664,6 +624,13 @@
     },
     {
       "source": "Groningen",
+      "title": "Internationaal Indoor Concours Hippique Groningen 2027",
+      "date": "2027-01-08",
+      "url": "https://muziekladder.nl/nl/gig/b7b7712a12088e9d2e7ac72cca96ed5553ef7387febfb757253ca8fdadcc7701_2027-01-08_martiniplaza.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
       "title": "Eva van Manen",
       "date": "2027-01-08",
       "url": "https://muziekladder.nl/nl/gig/9e57ce7c6ab4dd371631e9fc45108e1219fd9e67093eb1b7cbcf1068aa8dd11f_2027-01-08_simplon",
@@ -776,6 +743,13 @@
     },
     {
       "source": "Groningen",
+      "title": "Internationaal Indoor Concours Hippique Groningen 2027",
+      "date": "2027-01-09",
+      "url": "https://muziekladder.nl/nl/gig/b2811a9e1065551dd3743a351d25dd9e848320c968abe07e7f255c28c0db0f86_2027-01-09_martiniplaza.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
       "title": "Alice Olsthoorn",
       "date": "2027-01-09",
       "url": "https://muziekladder.nl/nl/gig/50e131f4082adc02b2906101381a63bcaa76f3d699087593d100c1bd43fdf27e_2027-01-09_simplon",
@@ -794,6 +768,13 @@
       "date": "2027-01-09",
       "url": "https://muziekladder.nl/nl/gig/fe79076fa457099529fafd682ee8d0c475584354932e56288aa3e834a07a89bc_2027-01-09_deraatheater.nl",
       "cover_review": false
+    },
+    {
+      "source": "Groningen",
+      "title": "Candlelight: Een tribute aan Ludovico Einaudi",
+      "date": "2027-01-09",
+      "url": "https://muziekladder.nl/nl/gig/a95da9620a7460eb89e885a05d20865f31c67923ea515619082e5958f097e9d5_2027-01-09_6_Groningen",
+      "cover_review": true
     },
     {
       "source": "Groningen",
@@ -1735,6 +1716,13 @@
     },
     {
       "source": "Groningen",
+      "title": "Schokgolf",
+      "date": "2027-01-31",
+      "url": "https://muziekladder.nl/nl/gig/ab72b6675d509718fada84ccb1dd844475209b6720cde9b1fe8ec5862fad0c56_2027-01-31_kielzog.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
       "title": "Theater Terra - Peter Pan (5+)",
       "date": "2027-01-31",
       "url": "https://muziekladder.nl/nl/gig/2f81c8f10c01a49992d3ec70cdec2fa0cd0722e89157dcc38befcf3faac26f6f_2027-01-31_theaterroden.nl",
@@ -1896,6 +1884,13 @@
     },
     {
       "source": "Groningen",
+      "title": "Geannuleerd: Nhung Dam",
+      "date": "2027-02-04",
+      "url": "https://muziekladder.nl/nl/gig/ef15d9be187721fc18ac010a65d801ae1e76ced5456a3072fd7875eed0e94fda_2027-02-04_kielzog.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
       "title": "Kim Schuddeboom - Hardleers (try-out)",
       "date": "2027-02-04",
       "url": "https://muziekladder.nl/nl/gig/4b9d6a92a56af7dd326fd6f5fa663546253735b232e1cffdaa5cafaf24dd9821_2027-02-04_theaterroden.nl",
@@ -1945,6 +1940,13 @@
     },
     {
       "source": "Groningen",
+      "title": "Holland Dance Festival",
+      "date": "2027-02-05",
+      "url": "https://muziekladder.nl/nl/gig/4c7f3f4121f3623dc704788ac4f097e4a29f1f1cc2c2eefe8ae06f3ad44cded9_2027-02-05_kielzog.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Groningen",
       "title": "Rafting Goods",
       "date": "2027-02-06",
       "url": "https://muziekladder.nl/nl/gig/d132304a184e9c3230e5280b789fdc2a9bd3290ba39d7c69a5b1ba60fcb777bd_2027-02-06_simplon",
@@ -1982,7 +1984,7 @@
       "source": "Groningen",
       "title": "Misfit",
       "date": "2027-02-06",
-      "url": "https://muziekladder.nl/nl/gig/c652138f29daddc36fcd73b3d148af4893bdfee73dc85aab86d16e706db9a48d_2027-02-06_oosterpoort_groningen",
+      "url": "https://muziekladder.nl/nl/gig/c696dd06aa804786e4fb7d42a8c2585d96474c6443fb961e1cf713e9fcde2de8_2027-02-06_oosterpoort_groningen",
       "cover_review": false
     },
     {
@@ -2644,87 +2646,59 @@
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "Pieter Konijn",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/2e3a5d1a508b16c103039e5c5e7b0416a60ea54af2f71f769e8c0471080bf95d_2026-12-29_stadsgehoorzaalkampen.nl",
+      "source": "Groningen",
+      "title": "Nederlands Studenten Orkest - met Sjostakovitsj",
+      "date": "2027-02-24",
+      "url": "https://muziekladder.nl/nl/gig/9c4da88ce0c63dc759cfc94b774627700f4de9fc574c7bf75ea875052b2b48c6_2027-02-24_oosterpoort_groningen",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "Winterwonder",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/31886d32cba1b16976d7a14a3df011b40442111c49cea1c7cc8b029ee41c2da5_2026-12-29_stadsgehoorzaalkampen.nl",
+      "source": "Groningen",
+      "title": "GROT (1+ voorstelling)",
+      "date": "2027-02-24",
+      "url": "https://muziekladder.nl/nl/gig/224b700c36585b7ea1988a7ab63a15dea6fc097657d360d8d4d0e56dc7ff5fce_2027-02-24_grandtheatregroningen.nl",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "TussenTijdCapsule 6+",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/af86377366eada56ad8aec08e082882b7cb95a3646ec77502cb4770e759d2e81_2026-12-29_zwolsetheaters.nl",
+      "source": "Groningen",
+      "title": "Zuidpool - ALKIBIADES",
+      "date": "2027-02-24",
+      "url": "https://muziekladder.nl/nl/gig/0b28b5c20ca051765e69c5698881cd0f8c2113823f9553dffd587e9049a8cf90_2027-02-24_stadsschouwburg_groningen",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "Workshop Piraten zwaardvechten 6+",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/f625a3b89e091fe556ef3161b74e8d098b002da352ab6bc63d3622302740fc89_2026-12-29_zwolsetheaters.nl",
+      "source": "Groningen",
+      "title": "Stichting Jazz in Groningen presents: \"Tony Roe\" winnaar van de Boy Edgar prijs.",
+      "date": "2027-02-25",
+      "url": "https://muziekladder.nl/nl/gig/8b0291ac1de5bf0119c42bde176d5a7f72ef9f3f5a8f7edb32396e9aca2a3b46_2027-02-25_brouwerijmartinus",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "Peter Pan - in het klein 5+",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/6e70ace03f7ecc7019a86409893107b1b7d03f27a2e17e136e455c64a714cc68_2026-12-29_zwolsetheaters.nl",
+      "source": "Groningen",
+      "title": "Be Bach (5+) - Ton Meijer",
+      "date": "2027-02-25",
+      "url": "https://muziekladder.nl/nl/gig/4349ed4b64683260e3c053974fac17778617f3a59569e3a8b58b5710af5b832b_2027-02-25_oosterpoort_groningen",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "De doodsbange discobal (7 t/m 12 jaar) | try-out",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/f0c09329f078872a0dd946836dea2223880da99c569d5c9adedf1ad6a0283360_2026-12-29_zwolsetheaters.nl",
+      "source": "Groningen",
+      "title": "YIN YIN",
+      "date": "2027-02-25",
+      "url": "https://muziekladder.nl/nl/gig/35d5f796e3fc94890858f7abe1cbdf1373507fcf1744b5298f6cabcc12ad077e_2027-02-25_oosterpoort_groningen",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "EN NOU GAAN WE EVEN HELEMAAL UIT ONZE PLAAT (een topshow) 6+",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/f25a17e20a30edd3429c9169e322243d49b80215a86cfca20d673aca02536d94_2026-12-29_zwolsetheaters.nl",
+      "source": "Groningen",
+      "title": "The Classic Rock Show",
+      "date": "2027-02-25",
+      "url": "https://muziekladder.nl/nl/gig/5fabcd6a8fbcc1a19e55e7cb0231d79295f446fdb5c8de27ffcfb19613d0798f_2027-02-25_oosterpoort_groningen",
       "cover_review": false
     },
     {
-      "source": "Zwolle",
-      "title": "Academiehuis | Yoga & Listen",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/319c28fd95fcbbd5db1fbc148e3d87e433d0fe871d22de904e8c1d8cc550937d_2026-12-29_academiehuis.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Zwolle",
-      "title": "Candlelight Concert | Vivaldi's Four Seasons",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/9fa83e207f817f1ffeadaa4fb30f6c79bfa73140156ea6ea61be064f115f1f66_2026-12-29_academiehuis.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Zwolle",
-      "title": "Candlelight Concert | Coldplay vs. Imagine Dragons",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/21041ae62f7c15127835bc05605e58c19b2acd40e42b4c9f39748aba5d0addf9_2026-12-29_academiehuis.nl",
-      "cover_review": false
-    },
-    {
-      "source": "Zwolle",
-      "title": "Candlelight: Vivaldi's Four Seasons in Zwolle",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/1f3b06cd9f32f85d770ef1f1454b4fe6e43ce1d725bf7458f19e2bbc18a93839_2026-12-29_16_Zwolle",
-      "cover_review": false
-    },
-    {
-      "source": "Zwolle",
-      "title": "Candlelight: Coldplay vs. Imagine Dragons",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/6423e2f351ebd615bc12ac3c6f8736a0255588ef3dd8a99bb5e5ff56b19798c7_2026-12-29_16_Zwolle",
+      "source": "Groningen",
+      "title": "Regioselecties Klassiek Concours Regio Noord",
+      "date": "2027-02-26",
+      "url": "https://muziekladder.nl/nl/gig/f165d224241034e43737c07e813a8e2e43cfd82107c7eea64e9d3b53113b8c18_2027-02-26_tumultgroningen.nl",
       "cover_review": false
     },
     {
@@ -2736,16 +2710,23 @@
     },
     {
       "source": "Zwolle",
+      "title": "TussenTijdCapsule 6+",
+      "date": "2026-12-30",
+      "url": "https://muziekladder.nl/nl/gig/0b7dcca055b3f65685adadc4b4dbf81ebdafe1011ae763580398e8ed81d7e999_2026-12-30_zwolsetheaters.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
       "title": "het Koffertje 4+",
       "date": "2026-12-30",
-      "url": "https://muziekladder.nl/nl/gig/cca77777d775745057b22167b39c8a7686439113093dbca99a1c7b49f6404cd3_2026-12-30_zwolsetheaters.nl",
+      "url": "https://muziekladder.nl/nl/gig/4a57ba153bca5b9df7e3221a76be49c827f914205f9cdf5f59e33ff5a1f06bb7_2026-12-30_zwolsetheaters.nl",
       "cover_review": false
     },
     {
       "source": "Zwolle",
       "title": "Op jacht! (4-12 jaar)",
       "date": "2026-12-30",
-      "url": "https://muziekladder.nl/nl/gig/4a3f76976e66851d7eb7dddb7e1dbf6043e641f05a6de56369a1af121aa15bea_2026-12-30_zwolsetheaters.nl",
+      "url": "https://muziekladder.nl/nl/gig/c09005cb9d3e31dd330f7c0449dfdc814fd108d22d2d3876779186d420d4f153_2026-12-30_zwolsetheaters.nl",
       "cover_review": false
     },
     {
@@ -2813,6 +2794,13 @@
     },
     {
       "source": "Zwolle",
+      "title": "Assepoester 3+",
+      "date": "2027-01-02",
+      "url": "https://muziekladder.nl/nl/gig/6870de5d1221f22179a078a745c98655aa0b73c472690008d0f2782ba5bbe35a_2027-01-02_zwolsetheaters.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
       "title": "Acrobaat Kees heeft hoogtevrees 3+",
       "date": "2027-01-02",
       "url": "https://muziekladder.nl/nl/gig/2258bb7f8886f4ffaa49821d4d68f1586f94e1b020f5ec72f9744eeebd86e622_2027-01-02_zwolsetheaters.nl",
@@ -2827,6 +2815,20 @@
     },
     {
       "source": "Zwolle",
+      "title": "Efteling vertelt… Baron 1898",
+      "date": "2027-01-02",
+      "url": "https://muziekladder.nl/nl/gig/6c45bd622a2cc092368596bd95243b5ec7d86d89783dd5fb2a766cfd2aa74324_2027-01-02_zwolsetheaters.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Banger dan ik 7+",
+      "date": "2027-01-02",
+      "url": "https://muziekladder.nl/nl/gig/437e0e8bc775018cb39eaf6738f1b25d3810df3dfbdbe2301096694d8a9c2d2b_2027-01-02_zwolsetheaters.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
       "title": "Nieuwjaarsbijeenkomst Gemeente Zwolle",
       "date": "2027-01-02",
       "url": "https://muziekladder.nl/nl/gig/f37e0c6cea0036d3876d4aea5f384985529791a20215cdc5be6d7ec06b087d3a_2027-01-02_odeon_despiegel",
@@ -2837,6 +2839,13 @@
       "title": "Salmari New Years Party",
       "date": "2027-01-02",
       "url": "https://muziekladder.nl/nl/gig/5ca02eaf3bd3a3c1053c0ecd30410729587ffde0f186cb1ae504db60ad715ec3_2027-01-02_jacksmusicbar.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Blok & Doos 2-6 jaar",
+      "date": "2027-01-03",
+      "url": "https://muziekladder.nl/nl/gig/c64d7c5ef03befd3d1098c6f0f50cd98b6913ec94fe6a9a83834c8f9ffb91909_2027-01-03_zwolsetheaters.nl",
       "cover_review": false
     },
     {
@@ -3053,7 +3062,7 @@
       "source": "Zwolle",
       "title": "Napleiten Live",
       "date": "2027-01-11",
-      "url": "https://muziekladder.nl/nl/gig/c090692c028b50672c6e44210cf0ee33c9b7af6edb4876bb6ecd08ae11590ef8_2027-01-11_odeon_despiegel",
+      "url": "https://muziekladder.nl/nl/gig/aa6bf5ff3b5f7992048fe06db032000b76cb9a6ec1923295a514d1756c29c189_2027-01-11_odeon_despiegel",
       "cover_review": false
     },
     {
@@ -3100,16 +3109,16 @@
     },
     {
       "source": "Zwolle",
-      "title": "THESE GO TO ELEVEN",
+      "title": "Academiehuis | Quiz in de Kerk | met live muziek",
       "date": "2027-01-14",
-      "url": "https://muziekladder.nl/nl/gig/77548ec18174e1db7ebe68172880b00bd71db2fc9e3ac783f4cd1fbc246bb85a_2027-01-14_hedon-zwolle.nl",
+      "url": "https://muziekladder.nl/nl/gig/35f6afbd5d20e881fc5759fdfa8fc2bdc7ce8758e64797933bce76b2d8e2e6de_2027-01-14_academiehuis.nl",
       "cover_review": false
     },
     {
       "source": "Zwolle",
-      "title": "Academiehuis | Quiz in de Kerk | met live muziek",
+      "title": "THESE GO TO ELEVEN",
       "date": "2027-01-14",
-      "url": "https://muziekladder.nl/nl/gig/35f6afbd5d20e881fc5759fdfa8fc2bdc7ce8758e64797933bce76b2d8e2e6de_2027-01-14_academiehuis.nl",
+      "url": "https://muziekladder.nl/nl/gig/77548ec18174e1db7ebe68172880b00bd71db2fc9e3ac783f4cd1fbc246bb85a_2027-01-14_hedon-zwolle.nl",
       "cover_review": false
     },
     {
@@ -3124,6 +3133,13 @@
       "title": "Combattimento – Van Wassenaer, Bückeburg, Bach",
       "date": "2027-01-15",
       "url": "https://muziekladder.nl/nl/gig/8096ea54c16ffca7764d2c15c9fd8c8bff3e160c0e299143b5ac47aa7baf2136_2027-01-15_stadsgehoorzaalkampen.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "The Dutch Eagles",
+      "date": "2027-01-15",
+      "url": "https://muziekladder.nl/nl/gig/b6a8018f6335d80a0a2fe20cf5fb07caa690ab96f9eecd3021167bc834fd29f5_2027-01-15_stadsgehoorzaalkampen.nl",
       "cover_review": false
     },
     {
@@ -3145,6 +3161,13 @@
       "title": "Rookpauze DANCE Party",
       "date": "2027-01-15",
       "url": "https://muziekladder.nl/nl/gig/d80fa5282220deb193456934405e4494eb138705ee935f292c85aff530ee3d2a_2027-01-15_jacksmusicbar.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Acting The Maggot",
+      "date": "2027-01-16",
+      "url": "https://muziekladder.nl/nl/gig/53a5918366cb038e44cb51f6e9f20ee74d5df44d6fd853998ed71a758e89f1a2_2027-01-16_stadsgehoorzaalkampen.nl",
       "cover_review": false
     },
     {
@@ -3863,6 +3886,13 @@
     },
     {
       "source": "Zwolle",
+      "title": "The Beloved",
+      "date": "2027-02-26",
+      "url": "https://muziekladder.nl/nl/gig/869635afb9a2fa039180f6fbde299904f38284eebb17a71a170ee544f338bf96_2027-02-26_theaterdestoomfabriek.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
       "title": "Orkest Phion | Passie voor Bach | Vrienden voor het leven | Telemann & Bach",
       "date": "2027-02-27",
       "url": "https://muziekladder.nl/nl/gig/4d2d4dbe1209154006536fdd80fb11d3a31e0c5db522b08c30af67e8ba80d346_2027-02-27_academiehuis.nl",
@@ -4020,6 +4050,13 @@
       "title": "EXTINCE Uitverkocht",
       "date": "2027-03-12",
       "url": "https://muziekladder.nl/nl/gig/453948fef08f21b89383fb4eb7bb43409b18ba8fbc871f73c58a8d08f2bb89bd_2027-03-12_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Fjord",
+      "date": "2027-03-12",
+      "url": "https://muziekladder.nl/nl/gig/d9e4bb90afb2701b6570a3cdf8094bf05181641db45d32b13c2d7d3cc819c891_2027-03-12_theaterdestoomfabriek.nl",
       "cover_review": false
     },
     {
@@ -4191,10 +4228,472 @@
       "cover_review": false
     },
     {
+      "source": "Zwolle",
+      "title": "JET VAN DER STEEN",
+      "date": "2027-04-01",
+      "url": "https://muziekladder.nl/nl/gig/37bf967ac81c3d64f96002c501627cf59125500fbf06ef8ed780d4c4d9d0b775_2027-04-01_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "THE BLACK ATLANTIC",
+      "date": "2027-04-01",
+      "url": "https://muziekladder.nl/nl/gig/aabc5437691ef628d254f1a611613487e709dee0d524b06899474eb21b96428c_2027-04-01_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "FOUTE FEESTJE MET Q MUSIC Net bevestigd",
+      "date": "2027-04-02",
+      "url": "https://muziekladder.nl/nl/gig/e6360cf1ef88e48bc0db8391246b19cc3204789c9179886800c358336f090f73_2027-04-02_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Hannes Minnaar",
+      "date": "2027-04-02",
+      "url": "https://muziekladder.nl/nl/gig/14a2244b1711eb1f083d54bb9bd1359b0ea14ef62fdd499ba93a9408cd9eea18_2027-04-02_deheerdheerde.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "80'S VERANTWOORD",
+      "date": "2027-04-03",
+      "url": "https://muziekladder.nl/nl/gig/880a3657681c063c725d64ae26e72cb14293cd46c4ee481470f9e4080460c552_2027-04-03_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Tim Hartog",
+      "date": "2027-04-03",
+      "url": "https://muziekladder.nl/nl/gig/e1895612ddc59b68de4adeff8677a0d57579037da90dee7e221e6e79500426eb_2027-04-03_theaterdestoomfabriek.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Guido Spek",
+      "date": "2027-04-03",
+      "url": "https://muziekladder.nl/nl/gig/991d1decab477311f2b08fb7b0563980e345b73fa3ad581b8a1fa84b1f384147_2027-04-03_podiumheino.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "TEMPLE OF WAVE TRIBUTE NIGHT: THE CURE + DEPECHE MODE + SIMPLE MINDS",
+      "date": "2027-04-04",
+      "url": "https://muziekladder.nl/nl/gig/514e1c87b6e26f1e814ac5591140411e3bc8fea13bf667e0fc7964dc7fe40f6b_2027-04-04_hedon-zwolle.nl",
+      "cover_review": true
+    },
+    {
+      "source": "Zwolle",
+      "title": "Ratas del viejo Mundo | Bezeten door het Italiaanse madrigaal",
+      "date": "2027-04-07",
+      "url": "https://muziekladder.nl/nl/gig/44fe32f70cbb9ed3917d5c2787d979343de9a3734878f4cb9143a8b3ddfec988_2027-04-07_academiehuis.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "RAFET EL ROMAN Net bevestigd",
+      "date": "2027-04-07",
+      "url": "https://muziekladder.nl/nl/gig/25ddd81b7a207470c542fb24e315b164711ffc005a9811dd1e0f0450e3cb23b2_2027-04-07_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "THESE GO TO ELEVEN",
+      "date": "2027-04-08",
+      "url": "https://muziekladder.nl/nl/gig/e75a1798fb8b06c81ad12de6d42000d11ef621960d2f40db899fa8e48e930ab9_2027-04-08_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "RACOON - EXTRA SHOW Uitverkocht",
+      "date": "2027-04-08",
+      "url": "https://muziekladder.nl/nl/gig/0e56ffd28ad9bcb6ceef33f9d70516a67eb297f555b9899bd5f8f2b26bb4181d_2027-04-08_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "RACOON Uitverkocht",
+      "date": "2027-04-09",
+      "url": "https://muziekladder.nl/nl/gig/de19dfba8e39a3b626bfccdaa35a8e0b76d891682ad9e251f873d77840e480fc_2027-04-09_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "POLITIE WARNSVELD Uitverkocht",
+      "date": "2027-04-09",
+      "url": "https://muziekladder.nl/nl/gig/27fc750519a8ab830a90607fe03632e45b5963c55ea0f695643a22a8407b4460_2027-04-09_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Three Kings – Stephen Beresford",
+      "date": "2027-04-09",
+      "url": "https://muziekladder.nl/nl/gig/cc017e29d13e070f12f1f7dad9881534283f9a027123d0a7f7a35dfea29fa659_2027-04-09_siozwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "SKROETFEST 2027 Uitverkocht",
+      "date": "2027-04-10",
+      "url": "https://muziekladder.nl/nl/gig/2eb1f4338bc3af07facc88087cb289cc45369f7c3447f24792c6909f1c866039_2027-04-10_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Remy Evers",
+      "date": "2027-04-10",
+      "url": "https://muziekladder.nl/nl/gig/6ff3883e1060b6ae267285019f2a07551493fa324ed6dafbe51f0130c854e22a_2027-04-10_deheerdheerde.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Twee Recht Twee Averecht",
+      "date": "2027-04-10",
+      "url": "https://muziekladder.nl/nl/gig/a02c7c6ece49b59fa6b0ec10d4f2a2e1984720bcbcc0605e3970239474949f4b_2027-04-10_podiumheino.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "MANFRED MANNS EARTH BAND",
+      "date": "2027-04-11",
+      "url": "https://muziekladder.nl/nl/gig/6c9f80c26b2094a7b825137291d3cd86f8c304fa57096e3bc5d25bc8a4dcc4dc_2027-04-11_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "HEDON ACADEMY: ACHTER DE SCHERMEN VAN EEN ARTIESTENMANAGER",
+      "date": "2027-04-12",
+      "url": "https://muziekladder.nl/nl/gig/3dab031a221a9f99f56f3d457830c3327956832603055ef41ff047c4df673de3_2027-04-12_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "KIM WILDE",
+      "date": "2027-04-13",
+      "url": "https://muziekladder.nl/nl/gig/c085e9edb39a34a8d03d3e64b611b85c454e266aed31b4f06dee43da81bb04ee_2027-04-13_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "POLITIE WARNSVELD - EXTRA SHOW Uitverkocht",
+      "date": "2027-04-15",
+      "url": "https://muziekladder.nl/nl/gig/af62e5cd26ca72966ecf3802087b96f23793b377ee374a13734c7af2721cf952_2027-04-15_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "ZOE LIVAY",
+      "date": "2027-04-15",
+      "url": "https://muziekladder.nl/nl/gig/68d8675179f6fc9ecb5f38004394d54c73493f4f200b02c91ca7478be8367e94_2027-04-15_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "EDWIN EVERS BAND",
+      "date": "2027-04-16",
+      "url": "https://muziekladder.nl/nl/gig/2d5606664165ba280ce09e7458dccd9e1b9636a14ce5cc4ced49f6636c0d838a_2027-04-16_hedon-zwolle.nl",
+      "cover_review": true
+    },
+    {
+      "source": "Zwolle",
+      "title": "BLACKBIRD",
+      "date": "2027-04-16",
+      "url": "https://muziekladder.nl/nl/gig/960c425e67db91325d423b7c9c74e0c22d72a8c7eb245c8e940638f633b49caa_2027-04-16_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Jitske Kramer & Dolf Jansen",
+      "date": "2027-04-16",
+      "url": "https://muziekladder.nl/nl/gig/e0cce6791c773492376bd5552379d7045f936ce9856090b5d0aa7c661bc38f38_2027-04-16_theaterdestoomfabriek.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "POPQUIZ DE HEERD",
+      "date": "2027-04-16",
+      "url": "https://muziekladder.nl/nl/gig/493b5665a3357f20b1cc94006e0c893d69e483e7d4b0c17f398de875507e5ce9_2027-04-16_deheerdheerde.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Woodcraft",
+      "date": "2027-04-17",
+      "url": "https://muziekladder.nl/nl/gig/0900635a58285ab48b3ea194a6ae9ba74b94e56fc893dec7642744ffee0c93d5_2027-04-17_cultuurschipthor.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "EDWIN EVERS BAND Laatste kans",
+      "date": "2027-04-17",
+      "url": "https://muziekladder.nl/nl/gig/3010cba7fa4e97692633a83de15c93bbd9c15d1fb99d15a7e86cba737dff0e7d_2027-04-17_hedon-zwolle.nl",
+      "cover_review": true
+    },
+    {
+      "source": "Zwolle",
+      "title": "Maartje en Kine",
+      "date": "2027-04-17",
+      "url": "https://muziekladder.nl/nl/gig/f889f88ece5cec3c2dd447d9433f4297352cd4a2dfd943f0e9d6176a6ce3a1e1_2027-04-17_theaterdestoomfabriek.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Diva's op stal",
+      "date": "2027-04-17",
+      "url": "https://muziekladder.nl/nl/gig/908afe96bf77a9213af7b43296cfba9cf58481f3e0d43451856d0724898f2644_2027-04-17_podiumheino.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "RJSolo",
+      "date": "2027-04-17",
+      "url": "https://muziekladder.nl/nl/gig/60473b643fdc96d2448902f05c2fb9625b2f8b21082e400c8656b094602126bb_2027-04-17_podiumheino.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Shunske Sato & Shuann Chai",
+      "date": "2027-04-18",
+      "url": "https://muziekladder.nl/nl/gig/bcb8f2f09aa78627600fddd94d9cc624ed95c7a19e7bb331db16fe80851281b4_2027-04-18_theaterdestoomfabriek.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "STONES SESSIONS",
+      "date": "2027-04-22",
+      "url": "https://muziekladder.nl/nl/gig/8166eaabc9096f9262c8f4ec54ebc07e5d28eba89a2c7125492a894485759e2c_2027-04-22_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "ALEXANDER MOTO Net bevestigd",
+      "date": "2027-04-23",
+      "url": "https://muziekladder.nl/nl/gig/88cc3b507cf305acca7f6d40927bac0c5dc1ca2ce4e62a29c4db015d20f059b9_2027-04-23_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "RUBEN HILLEN",
+      "date": "2027-04-23",
+      "url": "https://muziekladder.nl/nl/gig/84226cc06e8edb8bbb0c2ee7209cbae955c715c60d0cfb49abd586e9b9f465e3_2027-04-23_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Theaterdiner (excl. voorstelling)",
+      "date": "2027-04-23",
+      "url": "https://muziekladder.nl/nl/gig/894b7141f63238b76ac0d0597fc3ce233488a8f24509f5d6370877aeca22fee1_2027-04-23_deheerdheerde.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "The Story of BZN Memory Lane",
+      "date": "2027-04-23",
+      "url": "https://muziekladder.nl/nl/gig/9ffe8abc7c4b892f0a3c40ae04c69393f4abe5865fc27b08377a8c3ebe54fa1c_2027-04-23_deheerdheerde.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Olivier van Niekerk (Thor Jazz Sessions)",
+      "date": "2027-04-25",
+      "url": "https://muziekladder.nl/nl/gig/1a4b254ef6879a87aa9278f0731a0781a1a3020ba1fcf8f671e1977558f25ec2_2027-04-25_cultuurschipthor.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "The Bach Orchestra of the Netherlands | Vivaldi's Vier Jaargetijden",
+      "date": "2027-04-25",
+      "url": "https://muziekladder.nl/nl/gig/56b74741b95fe87c7031f125e63f4a5da53fde7741c15ea3a44e95e1b13029bd_2027-04-25_academiehuis.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "KIM CHURCHILL",
+      "date": "2027-04-25",
+      "url": "https://muziekladder.nl/nl/gig/c85f0a3fad81de3d1298e4f9eb346c20000920b15b9eacfcff5afd2a68ba6abf_2027-04-25_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "BÖKKERS",
+      "date": "2027-04-29",
+      "url": "https://muziekladder.nl/nl/gig/44f5b52c5bf69a45120af6f25ed95be4fcc40fd317c96894745882b1053679b8_2027-04-29_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "BÖKKERS",
+      "date": "2027-04-30",
+      "url": "https://muziekladder.nl/nl/gig/707814200bfb6e18f917ccc1a7fd7194116632b424424d1ca221dc218c85f392_2027-04-30_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Orkest Phion | Passie voor Bach | Silete venti! | Bach & Händel",
+      "date": "2027-05-01",
+      "url": "https://muziekladder.nl/nl/gig/feb548b05e8c5399a8412dd6e321f9bff6554b42bb991c0fabd97bb2b53eec6b_2027-05-01_academiehuis.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Dutch Genesis Project",
+      "date": "2027-05-01",
+      "url": "https://muziekladder.nl/nl/gig/1b4e247b5627587714c9aca72780193dfd6f647f3375fead2eabd79072d22682_2027-05-01_deheerdheerde.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "HIQPY Net bevestigd",
+      "date": "2027-05-02",
+      "url": "https://muziekladder.nl/nl/gig/db958167add99ae1971db4693f491004c5cb6145b6e4d0ab85e89f5e0394fd07_2027-05-02_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "FELIPE BALDOMIR",
+      "date": "2027-05-08",
+      "url": "https://muziekladder.nl/nl/gig/61c694653b719a24803742d337e97c5b0318a8d0d5e474b6ef92662e27e0aa76_2027-05-08_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Joost Willemze",
+      "date": "2027-05-09",
+      "url": "https://muziekladder.nl/nl/gig/1d99c5b1365a6dea58afcd18393d19fff70b947e5b37baf0ccbf0cc622844d3c_2027-05-09_theaterdestoomfabriek.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "HEDON ACADEMY: VAKTOR",
+      "date": "2027-05-10",
+      "url": "https://muziekladder.nl/nl/gig/e792c9f99d86e40a67652fd10b34cb3024c136d9f40c64234c09dd1e04b09c0b_2027-05-10_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "THESE GO TO ELEVEN",
+      "date": "2027-05-13",
+      "url": "https://muziekladder.nl/nl/gig/dbc16288452a83d260b91271e1d7ac10c5f566828067da79761959564ead70ea_2027-05-13_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "KENSINGTON Uitverkocht",
+      "date": "2027-05-14",
+      "url": "https://muziekladder.nl/nl/gig/b2967eefcccf90cf9da667e605ff583e4cdff07aeeb974ce4a2a520c70b3f137_2027-05-14_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "THE RORY GALLAGHER PROJECT",
+      "date": "2027-05-14",
+      "url": "https://muziekladder.nl/nl/gig/d9c1748b07c258aaa5a41046c96e211678fb3b772afc2063217a4fe8d59490c0_2027-05-14_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "KENSINGTON Uitverkocht",
+      "date": "2027-05-15",
+      "url": "https://muziekladder.nl/nl/gig/4295f30fbd38bd0734188a3e65e1b6d854447921e2e796e542b35d6e81040893_2027-05-15_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "SAGA - 50TH ANNIVERSARY",
+      "date": "2027-05-16",
+      "url": "https://muziekladder.nl/nl/gig/08b587efefc2ce3c1d820fb55f30c433db6e5df54372c81879834f7ffac0b38f_2027-05-16_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "CONOR MCLAIN",
+      "date": "2027-05-20",
+      "url": "https://muziekladder.nl/nl/gig/9b5e794b4ff6f8ecee57b117492e858c489ed4440f97820511f57e6ae39ce0de_2027-05-20_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "GIMME! GIMME! GIMME! ABBA TRIBUTE",
+      "date": "2027-05-21",
+      "url": "https://muziekladder.nl/nl/gig/8a49425c81013e9d67c86b65bcaf5ef6e3e20b5c459de76fe396bbc1e2025608_2027-05-21_hedon-zwolle.nl",
+      "cover_review": true
+    },
+    {
+      "source": "Zwolle",
+      "title": "MOOD BORED",
+      "date": "2027-05-21",
+      "url": "https://muziekladder.nl/nl/gig/69e6728758e8684dace1e1cdcdcd29eccfa9843ac458f689695620ccc36b8862_2027-05-21_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Neil Young Tribute",
+      "date": "2027-05-21",
+      "url": "https://muziekladder.nl/nl/gig/bae00daa173517479d5a59672fd9dd685a4b42cafc010b911c45a378ee645c97_2027-05-21_siozwolle.nl",
+      "cover_review": true
+    },
+    {
+      "source": "Zwolle",
+      "title": "Sara Kroos",
+      "date": "2027-05-21",
+      "url": "https://muziekladder.nl/nl/gig/8574f1b0f9b49fecf5f86a5514619cc4b82672f5bc4ed34ca890c21e0b9710d1_2027-05-21_deheerdheerde.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "De Wondertuin - Theater Stof (2+)",
+      "date": "2027-05-22",
+      "url": "https://muziekladder.nl/nl/gig/0a39c0e29680a523bb5e0bc7144def242d49751e412471087b7ecc4de0023199_2027-05-22_theaterdestoomfabriek.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Música Temprana | Herders aan het Spaanse hof",
+      "date": "2027-05-26",
+      "url": "https://muziekladder.nl/nl/gig/bb1f306fac605e2981c950cd69766c589e69e352e1151f1deb49c2d8cd415e72_2027-05-26_academiehuis.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Klapstoelkabaret",
+      "date": "2027-05-29",
+      "url": "https://muziekladder.nl/nl/gig/d9c52245cfc7c9de3730d56367ba989edc8f359159478e27730c6cb909c92e82_2027-05-29_theaterdestoomfabriek.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Līva Dumpe Band (Thor Jazz Sessions)",
+      "date": "2027-05-30",
+      "url": "https://muziekladder.nl/nl/gig/24307024f52b7ac730e47fb7a9b975d79c8a735d325aa753c6cf2cb9720e8426_2027-05-30_cultuurschipthor.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "HEDON ACADEMY: WERKEN ALS SESSIEMUZIKANT",
+      "date": "2027-05-31",
+      "url": "https://muziekladder.nl/nl/gig/ac694699b3787b96a8726a12bed2bd52098c7be5588923eb179f2c6f9b08d925_2027-05-31_hedon-zwolle.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Eduard & Nita Aartsen",
+      "date": "2027-06-19",
+      "url": "https://muziekladder.nl/nl/gig/21bf4a69f10769ee4f9cc48658a0760232a284b55ea12e032f768a7144ba9c6d_2027-06-19_cultuurschipthor.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Zwolle",
+      "title": "Eric Ineke's Coltrane Centennial (Thor Jazz Sessions)",
+      "date": "2027-06-27",
+      "url": "https://muziekladder.nl/nl/gig/69a1c0636a0149174de41be080b6424615dd945d9d5ac29a850afe2bb9b552c5_2027-06-27_cultuurschipthor.nl",
+      "cover_review": false
+    },
+    {
       "source": "Assen",
-      "title": "HEFT Eindejaarsbierfestival",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/c04860db3e00d6f60e83748e84a153e9f3dc160ac6f51de7cddefd25d0326891_2026-12-29_1413814143_Assen",
+      "title": "Feestavond (Bunne)",
+      "date": "2026-12-30",
+      "url": "https://muziekladder.nl/nl/gig/8f7c4309be2c17e6466b3fae72382f2f8fc1c7662744921d1459fadacf4fefc8_2026-12-30_1413814143_Assen",
       "cover_review": false
     },
     {
@@ -4516,7 +5015,7 @@
       "source": "Assen",
       "title": "De Traan",
       "date": "2027-02-06",
-      "url": "https://muziekladder.nl/nl/gig/cb3cd47f1021901326c93355c57bfaf9631d6ee0770b05b5e0b89319d0e2b780_2027-02-06_cafedeamer.nl",
+      "url": "https://muziekladder.nl/nl/gig/e6f5c4efddd274370a40a4c52b15a295508a6fd1b84125412eb10c36b84ebfde_2027-02-06_cafedeamer.nl",
       "cover_review": false
     },
     {
@@ -4779,10 +5278,206 @@
       "cover_review": false
     },
     {
-      "source": "Emmen",
-      "title": "Sherlock Holmes - Beroemdste detective in nieuw mysterie",
-      "date": "2026-12-29",
-      "url": "https://muziekladder.nl/nl/gig/129d098a3835978741b6558b4ffae39035affe84c5f0ed06194d4546b4b2b6a6_2026-12-29_atlastheater.nl",
+      "source": "Assen",
+      "title": "The Hoochies",
+      "date": "2027-04-02",
+      "url": "https://muziekladder.nl/nl/gig/e11ad55d996c3a357ba3e033f75335deb5b20e82c50f79e418fc2af21c8f7853_2027-04-02_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "The Lonesome Malones",
+      "date": "2027-04-03",
+      "url": "https://muziekladder.nl/nl/gig/729e955ef6b35fe6688fa2ac095aed69ae668831fdea70b91d29da5759e32480_2027-04-03_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Pico Bello feat. Eric Vloeimans",
+      "date": "2027-04-04",
+      "url": "https://muziekladder.nl/nl/gig/1f97bbb32e16da9f255ff2cf236c00ea1f529bfacee27f498fac380f4aa4938b_2027-04-04_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Laura Veirs",
+      "date": "2027-04-08",
+      "url": "https://muziekladder.nl/nl/gig/b028f442216c54219c84313035f637343aed79a8bfe980575ac5d7bc0a800c4f_2027-04-08_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "DNK: Queen Mary opera BarokOpera Amsterdam",
+      "date": "2027-04-09",
+      "url": "https://muziekladder.nl/nl/gig/1da5c2bfb8cdd964254856594b1e0e8668fcaab24b1aab935d23112bcde73cf4_2027-04-09_muziekkamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Jan Kortie Stembevrijding",
+      "date": "2027-04-09",
+      "url": "https://muziekladder.nl/nl/gig/9a899c785e3ac4177846591a69692b41db6737d1eb7c4b7bd01a18bda0c3538d_2027-04-09_podiumzuidhaege.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "De natuur in met Ruben Hein",
+      "date": "2027-04-10",
+      "url": "https://muziekladder.nl/nl/gig/5607825b2c0feedaba360ee1771f51f5c61fc12ffb3f5fdf744f8331846dad44_2027-04-10_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Ruben Hein",
+      "date": "2027-04-10",
+      "url": "https://muziekladder.nl/nl/gig/e6543c23c90a78eea3814f43c7ec1090167b8eee103ba1266631b2e8537f8fd1_2027-04-10_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "ISABELLE VAN KEULEN en ULRIKE PAYER",
+      "date": "2027-04-11",
+      "url": "https://muziekladder.nl/nl/gig/ea28833fb0165a6b750761eee959f038af2ed92130a30dda0f1410ab15519c1b_2027-04-11_muziekkamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Concert Muziekkamer: Isabelle van Keulen en Ulrike Payer",
+      "date": "2027-04-11",
+      "url": "https://muziekladder.nl/nl/gig/a58d73b5ca2b2e228c2fce3a47341c4c09bc1e27cedb91dfd44b7f9d0ba8ae10_2027-04-11_podiumzuidhaege.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Selwyn Birchwood & band",
+      "date": "2027-04-11",
+      "url": "https://muziekladder.nl/nl/gig/452c73ca77ae57d670f639602c234110deca2a98e6f544ec6295658e0c2d40fc_2027-04-11_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "JACK AND THE WEATHERMAN",
+      "date": "2027-04-11",
+      "url": "https://muziekladder.nl/nl/gig/e02a1b6a26f42a4edf599bfaf09e933bde57fa19f4c2770a855b56df8676f5c4_2027-04-11_nijend24",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "A Violin Affair",
+      "date": "2027-04-16",
+      "url": "https://muziekladder.nl/nl/gig/203805a5070d0c739146c6c3e9d31859c9dc9962dafe887cc74199384f494cc6_2027-04-16_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Alberta Cross",
+      "date": "2027-04-17",
+      "url": "https://muziekladder.nl/nl/gig/398db459ae3d78ecb3682f3de8e13bc26019f85d60f01ab86913a49827c963f4_2027-04-17_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Yori",
+      "date": "2027-04-18",
+      "url": "https://muziekladder.nl/nl/gig/0fce6a0055bb498a9793c82947933796109dd359690587ac05ef7820fa7610d3_2027-04-18_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "The Montvales",
+      "date": "2027-04-24",
+      "url": "https://muziekladder.nl/nl/gig/c141f4033b827174c581f1244337ec2e576ad332e620754c6ac14ee650bea04a_2027-04-24_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Diederik Nomden",
+      "date": "2027-04-25",
+      "url": "https://muziekladder.nl/nl/gig/ee24a26d041e69b44d5b50d55f25cac1db16f99ab2149efadf5d212dc545312e_2027-04-25_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Dawn Brothers",
+      "date": "2027-05-01",
+      "url": "https://muziekladder.nl/nl/gig/1196079fe864ceae42246141f3e89456d16c9d797670702fbcea5404294e1aa7_2027-05-01_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "MARJOLEIN KEUNING - I Could See",
+      "date": "2027-05-01",
+      "url": "https://muziekladder.nl/nl/gig/f1547b4a95d085a92174e996284b52c87c7a07d05b197804328bc07c2bf077aa_2027-05-01_nijend24",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Dorfmann & Bos",
+      "date": "2027-05-02",
+      "url": "https://muziekladder.nl/nl/gig/7e4fc3471a571973d97540ce3ad771beb0f0fa0b3ab281cc034b6deb3cd59110_2027-05-02_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Dauwtrappen",
+      "date": "2027-05-06",
+      "url": "https://muziekladder.nl/nl/gig/a09b7a9bee70ced5c3f88587034c2595fdef922f6f827ad72f58eb270bba3b60_2027-05-06_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "DD Rey",
+      "date": "2027-05-07",
+      "url": "https://muziekladder.nl/nl/gig/23b2954b8fe406f49696d24b4b02b17654d3a0117b8675a1bce1cca2e7c1f83d_2027-05-07_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "KATONA TWINS en NOÉ INUI",
+      "date": "2027-05-09",
+      "url": "https://muziekladder.nl/nl/gig/35b908600c57d52d5c7ab58cd067f60a88517482259de9b4603715c5c10a1437_2027-05-09_muziekkamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Concert Muziekkamer: Katona Twins & Noé Inui",
+      "date": "2027-05-09",
+      "url": "https://muziekladder.nl/nl/gig/663039667594aa3a0a1736aa6719e5d9af9278ecd4f5d6a33714b3144c33b6b1_2027-05-09_podiumzuidhaege.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Hans Theessink",
+      "date": "2027-05-09",
+      "url": "https://muziekladder.nl/nl/gig/3c4c2b88e653122299bf11274eebb2d9d0a3b478ea9c45b6451f0587329c5bd0_2027-05-09_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Johnny Burgin & The Leftovers",
+      "date": "2027-05-14",
+      "url": "https://muziekladder.nl/nl/gig/558ce3e71aff2d2ff5cf8d72788a4bdd178ab3965ac9ef2c1e9ca2272eacb56d_2027-05-14_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Rich Wyman",
+      "date": "2027-05-15",
+      "url": "https://muziekladder.nl/nl/gig/5a8798103c8dd83ed6a3039a8ece248d4a34442810952429d1353177bc4684ee_2027-05-15_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "Sean Webster & band",
+      "date": "2027-05-17",
+      "url": "https://muziekladder.nl/nl/gig/0a59fb73577ddbe1e4f68f3da064cbe1f92bb7c7d8a2fc8f4716d5d122c12dea_2027-05-17_cafedeamer.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Assen",
+      "title": "MARTIJJE - Mag het wat zachter – Reprise",
+      "date": "2027-05-22",
+      "url": "https://muziekladder.nl/nl/gig/bd1de3c7f2f0897046dc438dfdbceb3993c11e2ee06f3c065fa1dbd31f34fea3_2027-05-22_nijend24",
       "cover_review": false
     },
     {
@@ -5052,6 +5747,20 @@
       "cover_review": false
     },
     {
+      "source": "Emmen",
+      "title": "Heel Groothuis Zingt H-Zes",
+      "date": "2027-04-10",
+      "url": "https://muziekladder.nl/nl/gig/939c96ac94e50e0a7a89188917fa308d96701014ed69280291bcdbc5075b8507_2027-04-10_1478706053_Emmen",
+      "cover_review": false
+    },
+    {
+      "source": "Emmen",
+      "title": "MIDLIVE",
+      "date": "2027-04-17",
+      "url": "https://muziekladder.nl/nl/gig/612836f7c6157400a847864910858078d2b0d835e90b242e5a006f0982e22885_2027-04-17_podiumodoorn.nl",
+      "cover_review": false
+    },
+    {
       "source": "Hoogeveen",
       "title": "Jamsessie - End of Year Party",
       "date": "2026-12-30",
@@ -5105,6 +5814,13 @@
       "title": "Klaverjassen",
       "date": "2027-01-10",
       "url": "https://muziekladder.nl/nl/gig/533c10987f4b781576ed26d13a4eb2264b6dfc523b380df219eb3a22190f6800_2027-01-10_cafedelijst.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "De Grote Bospub Nieuwjaarsdag",
+      "date": "2027-01-10",
+      "url": "https://muziekladder.nl/nl/gig/6952b455d1efbc0ffc0712aa868b6748438cabb0b0c9870a46eb0610b565cef7_2027-01-10_1713952214_Dwingeloo",
       "cover_review": false
     },
     {
@@ -5357,6 +6073,76 @@
       "title": "Jamsessie",
       "date": "2027-03-26",
       "url": "https://muziekladder.nl/nl/gig/6314239b88721ee5f5c8034562d9a293a9592c0dd32d5639ed801faaa63e12d4_2027-03-26_cafedelijst.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "ORANGE SKYLINE",
+      "date": "2027-04-03",
+      "url": "https://muziekladder.nl/nl/gig/e9ebc89759f34c4bba274905e9ce22417105ac61a5d246b590a90ddddd9993bb_2027-04-03_gashouderdedemsvaart.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "The Stingers",
+      "date": "2027-04-04",
+      "url": "https://muziekladder.nl/nl/gig/15c5e033ec9f0343d1350ec7252c5ed23565bcef381508d5e4cb6ecbddbeb52e_2027-04-04_cafedelijst.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "MAARTJE & KINE",
+      "date": "2027-04-10",
+      "url": "https://muziekladder.nl/nl/gig/9989a93cbd225af711a22035b040d90e8e522a2a280407d413eb9a4c2689876a_2027-04-10_gashouderdedemsvaart.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "Klaverjassen",
+      "date": "2027-04-11",
+      "url": "https://muziekladder.nl/nl/gig/8b8f65956709efd7e9c684f83183921999bde6c57980602bbf82f84e57c707e9_2027-04-11_cafedelijst.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "Quiznight",
+      "date": "2027-04-21",
+      "url": "https://muziekladder.nl/nl/gig/f8c573260bac0979bc03865aa475ee406a23c9ef4e097eb97c1e0063b9817295_2027-04-21_cafedelijst.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "Down With The King Fest",
+      "date": "2027-04-26",
+      "url": "https://muziekladder.nl/nl/gig/b9b523cf886ddaf8f6eea8450cd5c8b186d404b7d1f15c93160b175bf24e7502_2027-04-26_cafedelijst.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "Koningsdag",
+      "date": "2027-04-27",
+      "url": "https://muziekladder.nl/nl/gig/302db4d5d6ec3eba5bc2cd378326d15b4e9b25deb7138f507afb1e784b577efb_2027-04-27_cafedelijst.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "Jamsessie",
+      "date": "2027-04-30",
+      "url": "https://muziekladder.nl/nl/gig/9ea1f4a4fc375c8168f8360d012ac8d3492c22494331d8d47ffff76604ed6b06_2027-04-30_cafedelijst.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "THE LSB EXPERIENCE",
+      "date": "2027-05-08",
+      "url": "https://muziekladder.nl/nl/gig/56bddf8bc961b259fcd7935ede54e3fff9e47c172d5ef39b085e648b585edeab_2027-05-08_gashouderdedemsvaart.nl",
+      "cover_review": false
+    },
+    {
+      "source": "Hoogeveen",
+      "title": "Klaverjassen",
+      "date": "2027-05-09",
+      "url": "https://muziekladder.nl/nl/gig/9e561f11f491138ee1df1e758a2c58191c332ffb9c969e06374ea22c405fee0e_2027-05-09_cafedelijst.nl",
       "cover_review": false
     },
     {
@@ -5773,6 +6559,944 @@
       "cover_review": false
     },
     {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-01-27",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-01-28",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-01-29",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-01-31",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-01",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-02",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-04",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-05",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-07",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-09",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-10",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-11",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-12",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-13",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-16",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-17",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-19",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-20",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-21",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-23",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-25",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-26",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-02-28",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-01",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-02",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-03",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-04",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-05",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-07",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-08",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-09",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-10",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova · tourdatum",
+      "date": "2027-03-11",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Tabernacle, London",
+      "date": "2027-01-27",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Stoller Hall, Manchester",
+      "date": "2027-01-28",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ St George's, Bristol",
+      "date": "2027-01-29",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Muziekgebouw, Eindhoven",
+      "date": "2027-01-31",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ De Oosterpoort, Groningen",
+      "date": "2027-02-01",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Paradiso, Amsterdam",
+      "date": "2027-02-02",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Warande, Turnhout",
+      "date": "2027-02-04",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Handelsbeurs, Ghent",
+      "date": "2027-02-05",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ De Roma, Antwerp",
+      "date": "2027-02-07",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Het Depot, Leuven",
+      "date": "2027-02-09",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Het Bolwerk, Vilvoorde",
+      "date": "2027-02-10",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Club Kalmthout, Kalmthout",
+      "date": "2027-02-11",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Café de la danse, Paris",
+      "date": "2027-02-12",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ De Schakel, Waregem",
+      "date": "2027-02-13",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ CC Den Amer, Diest",
+      "date": "2027-02-16",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ De Grote Post, Oostende",
+      "date": "2027-02-17",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Cinema Walburg, Hamont-Achel",
+      "date": "2027-02-19",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ CCHA, Hasselt",
+      "date": "2027-02-20",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ CC Zwaneberg, Heist-op-den-Berg",
+      "date": "2027-02-21",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Stadthalle Köln, Köln",
+      "date": "2027-02-23",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Tollhaus, Karlsruhe",
+      "date": "2027-02-25",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Muffathalle, München",
+      "date": "2027-02-26",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Passionskirche, Berlin",
+      "date": "2027-02-28",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Laeiszhalle (Kleiner Saal), Hamburg",
+      "date": "2027-03-01",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Redoutensaal, Erlangen",
+      "date": "2027-03-02",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Porgy & Bess, Vienna",
+      "date": "2027-03-03",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Bogen F, Zurich",
+      "date": "2027-03-04",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Mühle Hunziken, Rubigen",
+      "date": "2027-03-05",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Stadshallen, Lund",
+      "date": "2027-03-07",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Studie 2 DR Koncert Huset, Copenhagen",
+      "date": "2027-03-08",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Kulturhuset, Stockholm",
+      "date": "2027-03-09",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Oslo\tKulturkirken Jakob, Oslo",
+      "date": "2027-03-10",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "Heather Nova @ Laeiszhalle, Hamburg ",
+      "date": "2027-03-11",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "OUT: 30 Oct 2026",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "OUT: 05 Jun 2026",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "27 Jan 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "28 Jan 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "29 Jan 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "31 Jan 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "01 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "02 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "04 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "05 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "07 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "09 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "10 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "11 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "12 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "13 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "16 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "17 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "19 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "20 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "21 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "23 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "25 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "26 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "28 Feb 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "01 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "02 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "03 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "04 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "05 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "07 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "08 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "09 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "10 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "11 Mar 2027",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "04 Sep 2026",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "29 Nov 2024",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "25 Nov 2024",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "13 Nov 2024",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "11 Nov 2024",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Heather Nova",
+      "title": "08 Nov 2024",
+      "date": "",
+      "url": "https://www.heathernova.com/dates/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "Hiqpy · tourdatum",
+      "date": "2027-01-14",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "Hiqpy · tourdatum",
+      "date": "2027-05-02",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "Hiqpy · tourdatum",
+      "date": "2027-05-06",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "Hiqpy · tourdatum",
+      "date": "2027-05-09",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "Hiqpy · tourdatum",
+      "date": "2027-05-23",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "Hiqpy · tourdatum",
+      "date": "2027-05-29",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "10-04-2026",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "8 dec 2026",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "9 dec 2026",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "13 dec 2026",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "22 dec 2026",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "14 jan 2027",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "2 mei 2027",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "6 mei 2027",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "9 mei 2027",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "23 mei 2027",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Hiqpy",
+      "title": "29 mei 2027",
+      "date": "",
+      "url": "https://www.hiqpy.nl/",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Willow Avalon",
+      "title": "Willow Avalon · Meridian, MS, US Jimmie Rodgers Music Festival",
+      "date": "2027-05-08",
+      "url": "https://www.songkick.com/festivals/1259008-jimmie-rodgers-music/id/43569508-jimmie-rodgers-music-festival-2027",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Henry Wagons",
+      "title": "Henry Wagons · Newcastle Upon Tyne, UK Cluny 2",
+      "date": "2027-05-24",
+      "url": "https://www.songkick.com/concerts/43563784-henry-wagons-at-cluny-2",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Henry Wagons",
+      "title": "Henry Wagons · Shipley, UK The Live Room@caroline Social Club",
+      "date": "2027-05-28",
+      "url": "https://www.songkick.com/concerts/43220979-henry-wagons-at-live-roomcaroline-social-club",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Henry Wagons",
+      "title": "Henry Wagons · London, UK The Grace",
+      "date": "2027-05-29",
+      "url": "https://www.songkick.com/concerts/42814769-henry-wagons-at-grace",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Razorlight",
+      "title": "Razorlight · Cardiff, UK UB40 ft Ali Campbell & Razorlight at In It Together Festival (Friday 28 May 2027)",
+      "date": "2027-05-28",
+      "url": "https://www.songkick.com/festivals/3814611-ub40-ft-ali-campbell-razorlight-at-in-it-together-friday-28-may-2027/id/43523989-ub40-ft-ali-campbell--razorlight-at-in-it-together-festival-friday-28-may-2027-2027",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Razorlight",
+      "title": "Razorlight · Outdoor Cheltenham, UK Wychwood Festival",
+      "date": "2027-06-04",
+      "url": "https://www.songkick.com/festivals/13656-wychwood/id/43495918-wychwood-festival-2027",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Razorlight",
+      "title": "Razorlight · Sheffield, UK Tramlines",
+      "date": "2027-07-23",
+      "url": "https://www.songkick.com/festivals/18196-tramlines/id/43536120-tramlines-2027",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Razorlight",
+      "title": "Razorlight · Outdoor Penrith, UK Kendal Calling",
+      "date": "2027-07-29",
+      "url": "https://www.songkick.com/festivals/8496-kendal-calling/id/43539308-kendal-calling-2027",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Razorlight",
+      "title": "Razorlight · Portsmouth, UK Victorious Festival",
+      "date": "2027-08-27",
+      "url": "https://www.songkick.com/festivals/676299-victorious/id/43538074-victorious-festival-2027",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Razorlight",
+      "title": "Razorlight · Wythenshawe, UK Wythenshawe Park & Gardens",
+      "date": "2027-08-29",
+      "url": "https://www.songkick.com/concerts/43533002-james-at-wythenshawe-park-and-gardens",
+      "cover_review": false
+    },
+    {
       "source": "Songkick · Lance Roark",
       "title": "Lance Roark · Oklahoma City, OK, US Beer City Music Hall",
       "date": "2027-02-19",
@@ -5847,6 +7571,48 @@
       "title": "Lance Roark · Savannah, GA, US Saddle Bags",
       "date": "2027-03-20",
       "url": "https://www.songkick.com/concerts/43492721-castellows-at-saddle-bags",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Lance Roark",
+      "title": "Lance Roark · Starkville, MS, US Rick's Café",
+      "date": "2027-04-01",
+      "url": "https://www.songkick.com/concerts/43503344-castellows-at-ricks-cafe",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Lance Roark",
+      "title": "Lance Roark · Mobile, AL, US Soul Kitchen",
+      "date": "2027-04-02",
+      "url": "https://www.songkick.com/concerts/43503345-castellows-at-soul-kitchen",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Lance Roark",
+      "title": "Lance Roark · Phoenix, AZ, US Crescent Ballroom",
+      "date": "2027-04-14",
+      "url": "https://www.songkick.com/concerts/43491264-castellows-at-crescent-ballroom",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Lance Roark",
+      "title": "Lance Roark · Solana Beach, CA, US Belly Up",
+      "date": "2027-04-16",
+      "url": "https://www.songkick.com/concerts/43492726-castellows-at-belly-up",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Lance Roark",
+      "title": "Lance Roark · West Hollywood, CA, US Troubadour",
+      "date": "2027-04-17",
+      "url": "https://www.songkick.com/concerts/43491266-castellows-at-troubadour",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Lance Roark",
+      "title": "Lance Roark · Roseville, CA, US Goldfield Trading Post - Roseville",
+      "date": "2027-04-18",
+      "url": "https://www.songkick.com/concerts/43491268-castellows-at-goldfield-trading-post-roseville",
       "cover_review": false
     },
     {
@@ -5976,6 +7742,55 @@
       "cover_review": false
     },
     {
+      "source": "Songkick · Josiah and the Bonnevilles",
+      "title": "Josiah and the Bonnevilles · Moore Park, NSW, Australia Hordern Pavilion",
+      "date": "2027-04-09",
+      "url": "https://www.songkick.com/concerts/43460435-sam-barber-at-hordern-pavilion",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Josiah and the Bonnevilles",
+      "title": "Josiah and the Bonnevilles · Moore Park, NSW, Australia Hordern Pavilion",
+      "date": "2027-04-10",
+      "url": "https://www.songkick.com/concerts/43464502-sam-barber-at-hordern-pavilion",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Josiah and the Bonnevilles",
+      "title": "Josiah and the Bonnevilles · Brisbane, QLD, Australia Riverstage Brisbane",
+      "date": "2027-04-13",
+      "url": "https://www.songkick.com/concerts/43460227-sam-barber-at-riverstage-brisbane",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Josiah and the Bonnevilles",
+      "title": "Josiah and the Bonnevilles · Brisbane, QLD, Australia Riverstage Brisbane",
+      "date": "2027-04-14",
+      "url": "https://www.songkick.com/concerts/43464733-sam-barber-at-riverstage-brisbane",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Josiah and the Bonnevilles",
+      "title": "Josiah and the Bonnevilles · Georgetown, TX, US Two Step Inn Festival - Saturday - with Brooks & Dunn, Parker McCollum, and more",
+      "date": "2027-04-17",
+      "url": "https://www.songkick.com/festivals/3806761-two-step-inn-saturday-with-brooks-dunn-parker-mccollum-and-more/id/43431704-two-step-inn-festival--saturday--with-brooks--dunn-parker-mccollum-and-more-2027",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Josiah and the Bonnevilles",
+      "title": "Josiah and the Bonnevilles · Georgetown, TX, US Two Step Inn Festival - 2 Day Pass - with Brooks & Dunn, Ella Langley, and more",
+      "date": "2027-04-17",
+      "url": "https://www.songkick.com/festivals/3815045-two-step-inn-2-day-pass-with-brooks-dunn-ella-langley-and-more/id/43531186-two-step-inn-festival--2-day-pass--with-brooks--dunn-ella-langley-and-more-2027",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Josiah and the Bonnevilles",
+      "title": "Josiah and the Bonnevilles · Whitefish, MT, US Under the Big Sky",
+      "date": "2027-07-16",
+      "url": "https://www.songkick.com/festivals/2877689-under-the-big-sky/id/43503427-under-the-big-sky-2027",
+      "cover_review": false
+    },
+    {
       "source": "Songkick · Pert Near Sandstone",
       "title": "Pert Near Sandstone · Des Moines, IA, US xBk live",
       "date": "2027-01-21",
@@ -6057,6 +7872,13 @@
       "title": "Eli Paperboy Reed · Freyming-Merlebach, France Espace Theodore Gouvy",
       "date": "2027-03-19",
       "url": "https://www.songkick.com/concerts/43527713-eli-paperboy-reed-at-espace-theodore-gouvy",
+      "cover_review": false
+    },
+    {
+      "source": "Songkick · Eli Paperboy Reed",
+      "title": "Eli Paperboy Reed · Bremerton, WA, US Admiral Theatre",
+      "date": "2027-04-30",
+      "url": "https://www.songkick.com/concerts/43590957-eli-paperboy-reed-at-admiral-theatre",
       "cover_review": false
     }
   ]
