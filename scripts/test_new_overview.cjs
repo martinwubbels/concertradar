@@ -25,11 +25,12 @@ const prefix=[
  'const dt=x=>x;',
  'const tasteResult=e=>({score:8.1});',
  'const euro=x=>"€ "+x;',
+ 'const distanceKm=e=>e.km??null;',
  'const hasDirectConcertLink=e=>Boolean(e.url);',
  'const concertLink=e=>e.url||"https://example.org/search";'
 ].join('\n');
 ctx.audit={coverage:{latest:{start:'2026-11-27',venues:{'Test podium':{status:'ok',checked:3,failed:1,pending:0,events:2}}}},review:{generated_at:'2026-11-27T09:00:00Z',stats:{checked:3,failed:1},results:[{source_url:'https://example.org/event/missing',link_title:'Missing band',source_venue:'Testpodium',reason:'no_music_event_schema'},{source_url:'https://example.org/event/a',link_title:'Already listed',reason:'no_music_event_schema'},{source_url:'javascript:alert(1)',link_title:'Unsafe',reason:'error'}]},promotion:{approved:0,skipped:{unconfirmed_schema:2}}};
-const fn=new Function('ctx',prefix+'\n'+script.slice(first,last)+'\nreturn {isFestivalEvent,newOverviewData,newDashboardMarkup,newMarkup,newEntryMarkup,shortlistMarkup,candidateProposalUrl,radarAuditMarkup};')(ctx);
+const fn=new Function('ctx',prefix+'\n'+script.slice(first,last)+'\nreturn {isFestivalEvent,newOverviewData,newDashboardMarkup,newMarkup,newEntryMarkup,shortlistMarkup,candidateProposalUrl,radarAuditMarkup,priceMatches,distanceMatches};')(ctx);
 const e=(id,name,date,opts={})=>({id,name,date,venue:'Testpodium',city:'Groningen',genre:'Americana',url:'https://example.org/event/'+id,...opts});
 ctx.liveEvents.push(e('f','TakeRoot 2027','2027-11-06',{verification:'historical_unverified'}));
 ctx.catalog.push(...ctx.liveEvents,e('a','New Americana Show','2027-01-03',{verification:'auto_verified_schema',source_checked_at:'2026-11-27T08:00:00Z'}));
@@ -98,4 +99,23 @@ ctx.state.newShowLow=true;
 assert(fn.newMarkup().includes('A Tribute Band'),'low-priority candidate remains accessible');
 ctx.state.newShowLow=false;ctx.status.cover='shortlisted';
 assert(fn.newMarkup().includes('A Tribute Band'),'personal choice remains visible');
+ctx.state.newShowLow=true;
+ctx.state.newSearch='fresh country';
+assert(fn.newMarkup().includes('Fresh Country Act'));
+assert(!fn.newMarkup().includes('A Tribute Band'));
+ctx.state.newSearch='';
+ctx.state.newEvidence='candidate';
+assert(!fn.newMarkup().includes('Bekend concert of festival uit masterlijst'));
+ctx.state.newEvidence='';
+ctx.discovery[0].price=25;ctx.discovery[0].km=40;
+ctx.state.newPrice='25';ctx.state.newDistance='50';
+assert(fn.newMarkup().includes('Fresh Country Act'));
+assert(!fn.newMarkup().includes('A Tribute Band'));
+assert(fn.priceMatches({price:0},'free'));
+assert(!fn.priceMatches({price:null},'free'));
+assert(fn.priceMatches({price:null},'unknown'));
+assert(!fn.distanceMatches({km:null},'50'));
+assert(fn.distanceMatches({km:0},'50'));
+ctx.state.newPrice='';ctx.state.newDistance='';ctx.state.newLimit=1;
+assert(fn.newMarkup().includes('data-new-more'));
 console.log('New concerts and festivals shortlist overview tests passed');
