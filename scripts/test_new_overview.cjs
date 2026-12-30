@@ -91,4 +91,11 @@ assert(script.includes("dashboardUpcomingMarkup()+newDashboardMarkup()"),'Focuse
 assert(script.includes("state.tab==='shortlist'?shortlistMarkup()"),'Shortlist tab is wired');
 assert(html.includes('data-action="shortlisted"'),'Shortlist action available on event card');
 assert(html.includes('Nieuw & festivals'),'Easy-to-find navigation');
+ctx.state.newKind='all';ctx.state.newDecision='all';
+ctx.discovery.push(e('cover','A Tribute Band','2027-10-01',{cover_review:true}));
+assert(!fn.newMarkup().includes('A Tribute Band'),'low-priority candidate hidden by default');
+ctx.state.newShowLow=true;
+assert(fn.newMarkup().includes('A Tribute Band'),'low-priority candidate remains accessible');
+ctx.state.newShowLow=false;ctx.status.cover='shortlisted';
+assert(fn.newMarkup().includes('A Tribute Band'),'personal choice remains visible');
 console.log('New concerts and festivals shortlist overview tests passed');

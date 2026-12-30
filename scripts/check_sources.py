@@ -119,7 +119,8 @@ def build(concerts,previous,fetch,when,full=False):
         if result["state"]=="confirmed":result["last_confirmed_at"]=when
         elif prior.get("last_confirmed_at"):result["last_confirmed_at"]=prior["last_confirmed_at"]
         checks[e["id"]]=result
-        retained.pop(e["id"],None)
+        if result["state"] != "unavailable":
+            retained.pop(e["id"],None)
         if result["state"] in ("changed","cancelled"):
             fingerprint=result.get("date",e["date"])+":"+result["state"]
             alerts.append({"id":e["id"],"name":e["name"],"kind":result["state"],"fingerprint":fingerprint,

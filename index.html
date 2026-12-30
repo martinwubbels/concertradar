@@ -396,7 +396,7 @@ function startPhotoFetch(){
 }
 
 const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Amsterdam'});
-let state={compactCards:true,tab:'dashboard',search:'',city:'',genre:'',sort:'date',onlyFuture:true,scope:'all',mapRange:'90',calendarMonth:today.slice(0,7),editingId:'',newKind:'all',newDecision:'all',newOrder:'found',newQueueOnly:false};
+let state={compactCards:true,tab:'dashboard',search:'',city:'',genre:'',sort:'date',onlyFuture:true,scope:'all',mapRange:'90',calendarMonth:today.slice(0,7),editingId:'',newKind:'all',newDecision:'all',newOrder:'found',newQueueOnly:false,newShowLow:false};
 const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch{return {}}};
 let saved=read();let extra=Array.isArray(saved.extra)?saved.extra:[];let flags=saved.flags||{};let assessments=saved.assessments||{};let appSettings=saved.settings||{};
 const all=()=>{const mapped=new Map([...seed,...nationalSeed,...liveEvents].map(e=>[e.id,e]));for(const e of extra){const prior=mapped.get(e.id);mapped.set(e.id,prior&&!e.personal&&!e.id?.startsWith('handmatig-')?{...prior,...e,url:prior.url,link_status:prior.link_status}:e)}return [...mapped.values()].filter(e=>!e.deleted)};
@@ -1524,11 +1524,12 @@ function sourceCoverageMarkup(){
  const audit=typeof discoveryAudit==='undefined'?null:discoveryAudit?.coverage?.latest;
  const ok=entries.filter(([name,v])=>{
   const row=audit?.venues?.[name];
-  return row?.status==='ok'&&row.checked>0&&row.failed<row.checked;
+  return row?.status!=='failed'&&row?.checked>0&&row.failed<row.checked&&Number(row.events)>0;
  }).length;
  const failed=entries.length-ok;
+ const partial=entries.filter(([name])=>{const r=audit?.venues?.[name];return r&&r.events>0&&(r.status!=='ok'||r.pending>0||r.failed>0||r.missing?.length>0)}).length;
  return '<details class="source-coverage"><summary>Broncontrole: '+ok+'/'+entries.length+
-  ' podia met bruikbare extracties'+(failed?' · '+failed+' aandacht nodig':'')+
+  ' podia met bruikbare extracties'+(failed?' · '+failed+' zonder bruikbaar resultaat':'')+(partial?' · '+partial+' gedeeltelijk':'')+
   (audit?' · '+h(audit.start):data.generated_at?' · '+h(data.generated_at.slice(0,10)):'')+'</summary>'+
   '<p>Een bereikbare agenda betekent alleen dat links konden worden gelezen. Niet dat alle concerten gevonden of bevestigd zijn.</p>'+
   '<div class="source-venues">'+entries.map(([name,original])=>{
@@ -1579,10 +1580,27 @@ function newEntryMarkup(item){
    (item.origin==='candidate'?'<a class="btn review-proposal" href="'+h(candidateProposalUrl(e))+'" target="_blank" rel="noopener noreferrer">Voorstel voor masterlijst</a>':'')+'</div>'+
   '</article>';
 }
+function scanFreshnessMarkup(){
+ const stamp=typeof discoveriesUpdated==='string'?Date.parse(discoveriesUpdated):NaN;
+ const age=(Date.now()-stamp)/3600000;
+ if(Number.isFinite(age)&&age>=0&&age<=36)return '';
+ return '<p class="notice" role="status"><b>Scanstatus:</b> '+(Number.isFinite(age)?
+  'Laatste gepubliceerde scan '+h(discoveriesUpdated.slice(0,10))+'; controleer de dagelijkse workflow.':
+  'Geen laatste scan beschikbaar. Nieuwe vondsten kunnen ontbreken.')+
+  ' <a href="https://github.com/martinwubbels/concertradar/actions/workflows/search-now.yml" target="_blank" rel="noopener noreferrer">Workflowstatus</a></p>';
+}
+function dashboardDiscoveryPriority(item){
+ const e=item.event;
+ if(e.cover_review||/\b(?:tribute|coverband|my first festival|kinderfestival|whisky.tasting|zaubershow|the simon (?:&|and) garfunkel story)\b/i.test(e.name))return -1;
+ if(item.origin!=='candidate')return 3;
+ return (Array.isArray(e.schema_types)&&e.schema_types.some(t=>t==='MusicEvent'||t==='Festival'))?2:1;
+}
 function newDashboardMarkup(){
  const data=newOverviewData();
- const concerts=data.concerts.filter(x=>statusOf(x.event)==='').slice(0,2);
- const festivals=data.festivals.filter(x=>statusOf(x.event)==='').slice(0,2);
+ const pick=items=>items.filter(x=>statusOf(x.event)===''&&dashboardDiscoveryPriority(x)>=0)
+  .sort((a,b)=>dashboardDiscoveryPriority(b)-dashboardDiscoveryPriority(a)).slice(0,2);
+ const concerts=pick(data.concerts);
+ const festivals=pick(data.festivals);
  const mini=item=>'<div class="new-dashboard-item"><b>'+h(item.event.name)+'</b>'+
   '<span>'+h(dt(item.event.date))+' · '+h(item.event.city||item.event.venue||'Locatie onbekend')+
    ' · '+(item.origin==='candidate'?'Onbevestigde vondst':item.origin==='known'?'Eerder bekend':'Automatisch toegevoegd')+'</span>'+
@@ -1594,7 +1612,7 @@ function newDashboardMarkup(){
    '<p>'+data.concerts.length+' concertvondsten · '+data.festivals.length+' aankomende festivals op de radar · '+all().filter(e=>e.date>=today&&statusOf(e)==='shortlisted').length+' op shortlist'+
    (discoveriesUpdated?' · scan '+h(discoveriesUpdated.slice(0,10)):'')+'</p></div>'+
    '<button type="button" class="btn" data-tab="new">Bekijk overzicht</button></div>'+
-  '<div class="new-dashboard-columns"><div><strong>Concerten</strong>'+
+  scanFreshnessMarkup()+'<div class="new-dashboard-columns"><div><strong>Concerten</strong>'+
     (concerts.map(mini).join('')||'<p class="muted">Geen nieuwe onbeoordeelde concerten.</p>')+
    '</div><div><strong>Festivals</strong>'+
     (festivals.map(mini).join('')||'<p class="muted">Geen aankomende festivals in de huidige gegevens.</p>')+
@@ -1624,7 +1642,7 @@ function shortlistMarkup(){
 
 function newMarkup(){
  const data=newOverviewData();
- const visible=items=>items.filter(x=>(!state.newQueueOnly||(x.origin==='candidate'&&statusOf(x.event)===''))&&
+ const visible=items=>items.filter(x=>(state.newShowLow||statusOf(x.event)!==''||x.origin!=='candidate'||dashboardDiscoveryPriority(x)>=0)&&(!state.newQueueOnly||(x.origin==='candidate'&&statusOf(x.event)===''))&&
   (state.newDecision==='all'||statusOf(x.event)===(state.newDecision==='pending'?'':state.newDecision)));
  const concerts=visible(data.concerts),festivals=visible(data.festivals);
  const showConcerts=state.newKind!=='festival',showFestivals=state.newKind!=='concert';
@@ -1642,9 +1660,10 @@ function newMarkup(){
     '<option value="shortlisted"'+(state.newDecision==='shortlisted'?' selected':'')+'>Op mijn shortlist</option>'+
     '<option value="interested"'+(state.newDecision==='interested'?' selected':'')+'>Interessant</option>'+
     '<option value="rejected"'+(state.newDecision==='rejected'?' selected':'')+'>Afgewezen</option></select></label>'+
+   '<label><input id="newShowLow" type="checkbox" '+(state.newShowLow?'checked':'')+'> Ook covers en minder relevante kandidaten</label>'+
    '<label>Sortering <select id="newOrder"><option value="found"'+(state.newOrder==='found'?' selected':'')+'>Recent opgenomen eerst</option>'+
     '<option value="event"'+(state.newOrder==='event'?' selected':'')+'>Concertdatum eerst</option></select></label></div></section>'+
-  sourceCoverageMarkup()+watchMarkup()+radarAuditMarkup()+reviewQueueIntro()+
+  scanFreshnessMarkup()+sourceCoverageMarkup()+watchMarkup()+radarAuditMarkup()+reviewQueueIntro()+
   (showConcerts?'<section class="new-overview-section"><h3>Nieuwe concertvondsten ('+concerts.length+')</h3>'+
    '<div class="new-events">'+(concerts.map(newEntryMarkup).join('')||
     '<p class="empty">Geen nieuwe concertvondsten in deze selectie. Bekijk ook de masterlijst.</p>')+'</div></section>':'')+
@@ -1953,6 +1972,17 @@ function dashboardConflictMarkup(){
   '<details class="focus-agenda-details"><summary>Bezette datums en agenda-import beheren</summary>'+
    calendarCheckMarkup()+'</details></section>';
 }
+function dashboardChangesMarkup(){
+ const alerts=typeof changeAlerts==='undefined'?[]:changeAlerts;
+ const list=alerts.filter(a=>a&&a.date>=today&&a.name&&a.description);
+ if(!list.length)return '';
+ return '<section class="focus-panel" aria-label="Wijzigingen bij bekende concerten">'+
+  '<div class="focus-heading"><div><h2>Concertwijzigingen ('+list.length+')</h2>'+
+  '<p>Bronverschillen; controleer datum, prijs en kaartstatus zelf. Er wordt niets automatisch gewijzigd.</p></div></div>'+
+  list.map(a=>'<p><strong>'+h(a.name)+'</strong> · '+h(a.date)+'<br>'+h(a.description)+
+    (a.checked_at?' · gecontroleerd '+h(a.checked_at.slice(0,10)):'')+
+    (/^https:\/\//.test(a.url||'')?' · <a href="'+h(a.url)+'" target="_blank" rel="noopener noreferrer">Officiële bron</a>':'')+'</p>').join('')+'</section>';
+}
 function dashboardSignalsMarkup(){
  const count=noticeCandidates().length;
  return '<details class="focus-signals"><summary>Nieuwe signalen ('+count+')</summary>'+
@@ -1961,7 +1991,7 @@ function dashboardSignalsMarkup(){
 
 function personalDashboardTop(){
  return '<div class="focus-dashboard">'+
-  dashboardUpcomingMarkup()+newDashboardMarkup()+
+  dashboardUpcomingMarkup()+newDashboardMarkup()+dashboardChangesMarkup()+
   dashboardTopMatchesMarkup()+dashboardConflictMarkup()+
   dashboardSignalsMarkup()+'</div>';
 }
@@ -2223,7 +2253,7 @@ function wireCloud(){
  });
 }
 
-function bind(){bindSearchNow();document.querySelectorAll('[data-review-queue]').forEach(b=>b.onclick=()=>{state.newQueueOnly=!state.newQueueOnly;if(state.newQueueOnly){state.newDecision='all';state.newKind='all';}render()});document.querySelectorAll('[data-new-kind]').forEach(b=>b.onclick=()=>{state.newKind=b.dataset.newKind;render()});document.getElementById('newOrder')?.addEventListener('change',e=>{state.newOrder=e.target.value;render()});document.getElementById('newDecision')?.addEventListener('change',e=>{state.newDecision=e.target.value;render()});document.getElementById('checkAge')?.addEventListener('change',e=>{appSettings.checkMaxAgeDays=Number(e.target.value);persist();render()});bindMusicHistory();document.getElementById('mobileTab')?.addEventListener('change',e=>{state.tab=e.target.value;render()});document.getElementById('compactCards')?.addEventListener('change',e=>{state.compactCards=e.target.checked;render()});wireCloud();bindTasteCloud();bindTasteExtras();bindNewDashboard();document.querySelectorAll('[data-review]').forEach(b=>b.onclick=()=>{const e=all().find(x=>x.id===b.dataset.review);if(e)openReview(e)});const mapRange=document.getElementById('mapRange');if(mapRange)mapRange.onchange=e=>{state.mapRange=e.target.value;render()};const mapScope=document.getElementById('mapScope');if(mapScope)mapScope.onchange=e=>{state.scope=e.target.value;render()};let pr=document.getElementById('photosrefresh');if(pr)pr.onclick=()=>{photoCache={};savePhotoCache();photoFetchStarted=false;startPhotoFetch();alert('Zoeken naar afbeeldingen gestart. Dit kan even duren.')};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{state.tab=b.dataset.tab;if(state.tab==='add')state.editingId='';render()});document.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>{let id=b.dataset.id;flags[id]??={};let k=b.dataset.action;if(k==='rejected'&&statusOf(all().find(e=>e.id===id)||{id})!=='rejected'){
+function bind(){bindSearchNow();document.getElementById('newShowLow')?.addEventListener('change',e=>{state.newShowLow=e.target.checked;render()});document.querySelectorAll('[data-review-queue]').forEach(b=>b.onclick=()=>{state.newQueueOnly=!state.newQueueOnly;if(state.newQueueOnly){state.newDecision='all';state.newKind='all';}render()});document.querySelectorAll('[data-new-kind]').forEach(b=>b.onclick=()=>{state.newKind=b.dataset.newKind;render()});document.getElementById('newOrder')?.addEventListener('change',e=>{state.newOrder=e.target.value;render()});document.getElementById('newDecision')?.addEventListener('change',e=>{state.newDecision=e.target.value;render()});document.getElementById('checkAge')?.addEventListener('change',e=>{appSettings.checkMaxAgeDays=Number(e.target.value);persist();render()});bindMusicHistory();document.getElementById('mobileTab')?.addEventListener('change',e=>{state.tab=e.target.value;render()});document.getElementById('compactCards')?.addEventListener('change',e=>{state.compactCards=e.target.checked;render()});wireCloud();bindTasteCloud();bindTasteExtras();bindNewDashboard();document.querySelectorAll('[data-review]').forEach(b=>b.onclick=()=>{const e=all().find(x=>x.id===b.dataset.review);if(e)openReview(e)});const mapRange=document.getElementById('mapRange');if(mapRange)mapRange.onchange=e=>{state.mapRange=e.target.value;render()};const mapScope=document.getElementById('mapScope');if(mapScope)mapScope.onchange=e=>{state.scope=e.target.value;render()};let pr=document.getElementById('photosrefresh');if(pr)pr.onclick=()=>{photoCache={};savePhotoCache();photoFetchStarted=false;startPhotoFetch();alert('Zoeken naar afbeeldingen gestart. Dit kan even duren.')};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{state.tab=b.dataset.tab;if(state.tab==='add')state.editingId='';render()});document.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>{let id=b.dataset.id;flags[id]??={};let k=b.dataset.action;if(k==='rejected'&&statusOf(all().find(e=>e.id===id)||{id})!=='rejected'){
  const answer=prompt('Waarom afwijzen? Kies: muziek, afstand, prijs, datum, gezien of anders. Alleen muziek beïnvloedt je smaak.','anders');
  if(answer===null)return;
  const reason=({muziek:'music',afstand:'distance',prijs:'price',datum:'date',gezien:'seen',anders:'other'})[answer.trim().toLowerCase()];

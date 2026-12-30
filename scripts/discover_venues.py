@@ -39,7 +39,8 @@ VENUES = [
     ("Alte Weberei Nordhorn", "https://alteweberei.de/programm/"),
     ("EmslandArena Lingen", "https://www.emslandarena.com/"),
     ("Theater Meppen", "https://www.meppen-theater.de/termine/liste/"),
-    ("Het Podium Hoogeveen", "https://detamboer.nl/"),
+    ("Het Podium Hoogeveen", "https://hetpodium.nl/agenda"),
+    ("Capitol Nordhorn", "https://www.capitol-nordhorn.de/veranstaltungen/liste/"),
     ("Poppunt Drenthe", "https://poppuntdrenthe.nl/agenda/"),
 ]
 HEADERS = {"User-Agent": "ConcertRadar personal music calendar/1.0", "Accept": "text/html,application/xhtml+xml"}
@@ -150,7 +151,7 @@ def collect(name, page):
             parts = urllib.parse.urlsplit(url)
             if parts.hostname != host or parts.scheme != "https":
                 continue
-            if re.fullmatch(r"(next|volgende(?: pagina)?|weiter|laad meer|meer laden|[›»])", title.strip(), re.I) or re.search(r"/page/\d+/?$|[?&](?:page|paged)=\d+", url):
+            if re.fullmatch(r"(next|volgende(?: pagina)?|weiter|laad meer|meer laden|[›»])", title.strip(), re.I) or re.search(r"/(?:page|seite)/\d+/?(?:[?].*)?$|[?&](?:page|paged)=\d+", url):
                 if url not in visited and url not in queue:
                     queue.append(url)
             else:
@@ -171,6 +172,10 @@ def select_links(name, page, links):
         if parsed.scheme!="https" or "/bestel/" in parsed.path.lower() or EXCLUDE.search(parsed.path):
             continue
         path=parsed.path.lower()
+        if name == "Capitol Nordhorn" and not re.fullmatch(r"/veranstaltung/[^/]+/?", path):
+            continue
+        if name == "Het Podium Hoogeveen" and not re.fullmatch(r"/agenda/[^/]+/?", path):
+            continue
         if name == "DNK Assen" and not re.fullmatch(r"/theater/agenda/[^/]+/?", path):
             continue
         if name == "EmslandArena Lingen" and ("art_" in path or "vorverkaufsstellen" in path):
@@ -210,7 +215,7 @@ def main():
         previous_ok = (older.get(name) or {}).get("last_ok_at")
         try:
             found = collect(name, url)
-            new_links = [event for event in found if event["url"] not in urls]
+            new_links = [event for event in found if event.get("shared_programme") or event["url"] not in urls]
             if new_links:
                 offset = int(cursor_by_venue.get(name, 0) or 0) % len(new_links)
                 ordered = new_links[offset:] + new_links[:offset]

@@ -77,3 +77,9 @@ assert(src.includes('function dashboardMarkup(){return personalDashboardTop();}'
 assert(src.includes("state.tab==='new'?searchNowMarkup():''"),'Scanning tools reachable on discovery page');
 assert(src.includes('state.tab===\'shortlist\'?shortlistMarkup()'),'Shortlist page preserved');
 console.log('Focused navigation and dashboard tests passed');
+const changeStart=src.indexOf('function dashboardChangesMarkup(){');
+const changeEnd=src.indexOf('function dashboardSignalsMarkup(){',changeStart);
+const changeTest=new Function('changeAlerts', 'const today="2026-12-30", h=String;'+src.slice(changeStart,changeEnd)+'return dashboardChangesMarkup();');
+assert.match(changeTest([{name:'DeWolff',date:'2027-01-08',description:'Prijs gewijzigd',url:'https://example.org/a'}]),/Prijs gewijzigd/);
+assert.equal(changeTest([{name:'Past',date:'2026-12-01',description:'Old'}]),'');
+assert.doesNotMatch(changeTest([{name:'Unsafe',date:'2027-01-08',description:'Check',url:'javascript:alert(1)'}]),/javascript:/);
