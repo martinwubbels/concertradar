@@ -1,163 +1,126 @@
 {
   "latest": {
     "start": "2026-12-30",
-    "until": "2027-12-31",
-    "full": true,
+    "until": "2027-04-01",
+    "full": false,
     "venues": {
       "SPOT Groningen": {
         "status": "ok",
         "links_seen": 421,
         "reason": "",
-        "events": 373,
+        "events": 6,
         "url": "https://www.spotgroningen.nl/programma/",
-        "checked": 398,
-        "failed": 14,
-        "pending": 0,
+        "checked": 7,
+        "failed": 0,
+        "pending": 391,
         "missing": [
-          "2027-08"
+          "2026-12",
+          "2027-01",
+          "2027-03",
+          "2027-04"
         ]
       },
       "VERA Groningen": {
         "status": "ok",
         "links_seen": 20,
         "reason": "",
-        "events": 20,
+        "events": 7,
         "url": "https://www.vera-groningen.nl/programma/",
-        "checked": 20,
+        "checked": 7,
         "failed": 0,
-        "pending": 0,
+        "pending": 13,
         "missing": [
           "2027-02",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "Simplon Groningen": {
-        "status": "failed",
-        "links_seen": 0,
-        "reason": "Remote end closed connection without response",
-        "events": 0,
+        "status": "ok",
+        "links_seen": 56,
+        "reason": "",
+        "events": 7,
         "url": "https://simplon.nl/programma/",
-        "checked": 0,
+        "checked": 7,
         "failed": 0,
-        "pending": 0,
+        "pending": 49,
         "missing": [
           "2026-12",
-          "2027-01",
           "2027-02",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "Hedon Zwolle": {
         "status": "ok",
         "links_seen": 111,
         "reason": "",
-        "events": 68,
+        "events": 7,
         "url": "https://www.hedon-zwolle.nl/",
-        "checked": 77,
-        "failed": 9,
-        "pending": 0,
-        "missing": [
-          "2027-07",
-          "2027-08",
-          "2027-12"
-        ]
-      },
-      "Metropool": {
-        "status": "ok",
-        "links_seen": 145,
-        "reason": "",
-        "events": 89,
-        "url": "https://metropool.nl/agenda/",
-        "checked": 89,
+        "checked": 7,
         "failed": 0,
-        "pending": 0,
+        "pending": 70,
         "missing": [
           "2026-12"
         ]
       },
-      "De Amer": {
-        "status": "failed",
-        "links_seen": 0,
-        "reason": "<urlopen error [Errno 111] Connection refused>",
-        "events": 0,
-        "url": "https://www.cafedeamer.nl/programma/",
-        "checked": 0,
+      "Metropool": {
+        "status": "warning",
+        "links_seen": 40,
+        "reason": "Paginalimiet bereikt",
+        "events": 6,
+        "url": "https://metropool.nl/agenda/",
+        "checked": 6,
         "failed": 0,
-        "pending": 0,
+        "pending": 21,
         "missing": [
           "2026-12",
-          "2027-01",
+          "2027-04"
+        ]
+      },
+      "De Amer": {
+        "status": "ok",
+        "links_seen": 61,
+        "reason": "",
+        "events": 4,
+        "url": "https://www.cafedeamer.nl/programma/",
+        "checked": 6,
+        "failed": 0,
+        "pending": 53,
+        "missing": [
+          "2026-12",
           "2027-02",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "d'Rentmeester": {
         "status": "ok",
         "links_seen": 18,
         "reason": "",
-        "events": 12,
+        "events": 6,
         "url": "https://www.drentmeester.nl/agenda",
-        "checked": 12,
+        "checked": 6,
         "failed": 0,
-        "pending": 0,
+        "pending": 6,
         "missing": [
           "2026-12",
           "2027-01",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "De Vegafabriek": {
         "status": "ok",
         "links_seen": 1,
         "reason": "",
-        "events": 5,
+        "events": 4,
         "url": "https://www.devegafabriek.nl/muzikaal-menu/",
         "checked": 1,
         "failed": 0,
         "pending": 0,
         "missing": [
           "2026-12",
-          "2027-04",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "Podium34": {
@@ -172,81 +135,52 @@
         "missing": [
           "2026-12",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "Klein Paradiso": {
-        "status": "warning",
-        "links_seen": 0,
-        "reason": "Geen evenementlinks gevonden",
-        "events": 0,
+        "status": "ok",
+        "links_seen": 1,
+        "reason": "",
+        "events": 2,
         "url": "https://delibre.nl/klein-paradiso/",
-        "checked": 0,
+        "checked": 1,
         "failed": 0,
         "pending": 0,
         "missing": [
           "2026-12",
-          "2027-01",
           "2027-02",
-          "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "Nijend24": {
         "status": "ok",
         "links_seen": 9,
         "reason": "",
-        "events": 7,
+        "events": 3,
         "url": "https://www.nijend24.nl/agenda/",
-        "checked": 7,
-        "failed": 0,
-        "pending": 0,
+        "checked": 6,
+        "failed": 3,
+        "pending": 1,
         "missing": [
           "2026-12",
           "2027-01",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "Podium Zuidhaege": {
         "status": "ok",
         "links_seen": 12,
         "reason": "",
-        "events": 11,
+        "events": 5,
         "url": "https://podiumzuidhaege.nl/programma/",
-        "checked": 12,
+        "checked": 6,
         "failed": 1,
-        "pending": 0,
+        "pending": 6,
         "missing": [
           "2026-12",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-03",
+          "2027-04"
         ]
       },
       "De Tamboer": {
@@ -263,15 +197,7 @@
           "2027-01",
           "2027-02",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "ATLAS Theater": {
@@ -286,98 +212,70 @@
         "missing": [
           "2027-02",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "DNK Assen": {
         "status": "ok",
         "links_seen": 21,
         "reason": "",
-        "events": 24,
+        "events": 7,
         "url": "https://denieuwekolk.nl/theater/agenda",
-        "checked": 21,
+        "checked": 6,
         "failed": 0,
-        "pending": 0,
+        "pending": 15,
         "missing": [
           "2026-12",
           "2027-02",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "Alte Weberei Nordhorn": {
         "status": "ok",
         "links_seen": 34,
         "reason": "",
-        "events": 31,
+        "events": 6,
         "url": "https://alteweberei.de/programm/",
-        "checked": 32,
+        "checked": 6,
         "failed": 0,
-        "pending": 0,
+        "pending": 26,
         "missing": [
           "2026-12",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-12"
+          "2027-02",
+          "2027-03",
+          "2027-04"
         ]
       },
       "EmslandArena Lingen": {
         "status": "ok",
         "links_seen": 16,
         "reason": "",
-        "events": 16,
+        "events": 6,
         "url": "https://www.emslandarena.com/",
-        "checked": 16,
+        "checked": 6,
         "failed": 0,
-        "pending": 0,
+        "pending": 10,
         "missing": [
           "2026-12",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-03",
+          "2027-04"
         ]
       },
       "Theater Meppen": {
         "status": "warning",
         "links_seen": 28,
         "reason": "Paginering afgebroken: ValueError",
-        "events": 26,
+        "events": 6,
         "url": "https://www.meppen-theater.de/termine/liste/",
-        "checked": 28,
-        "failed": 2,
-        "pending": 0,
+        "checked": 6,
+        "failed": 0,
+        "pending": 22,
         "missing": [
           "2026-12",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-02",
+          "2027-03",
+          "2027-04"
         ]
       },
       "Het Podium Hoogeveen": {
@@ -394,46 +292,30 @@
           "2027-01",
           "2027-02",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "Capitol Nordhorn": {
-        "status": "failed",
-        "links_seen": 0,
-        "reason": "HTTP Error 520: ",
+        "status": "warning",
+        "links_seen": 24,
+        "reason": "Geen bruikbare extracties binnen de scanperiode",
         "events": 0,
         "url": "https://www.capitol-nordhorn.de/veranstaltungen/liste/",
-        "checked": 0,
-        "failed": 0,
-        "pending": 0,
+        "checked": 6,
+        "failed": 6,
+        "pending": 18,
         "missing": [
           "2026-12",
           "2027-01",
           "2027-02",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       },
       "Poppunt Drenthe": {
-        "status": "failed",
+        "status": "warning",
         "links_seen": 0,
-        "reason": "Remote end closed connection without response",
+        "reason": "Externe Jamr-agenda zonder leesbare evenementlinks",
         "events": 0,
         "url": "https://poppuntdrenthe.nl/agenda/",
         "checked": 0,
@@ -444,15 +326,7 @@
           "2027-01",
           "2027-02",
           "2027-03",
-          "2027-04",
-          "2027-05",
-          "2027-06",
-          "2027-07",
-          "2027-08",
-          "2027-09",
-          "2027-10",
-          "2027-11",
-          "2027-12"
+          "2027-04"
         ]
       }
     }
