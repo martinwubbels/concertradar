@@ -26,7 +26,7 @@ OFFICIAL_HOSTS={
     "drentmeester.nl","deamer.nl","alteweberei.de","emslandarena.com",
     "podium34.nl","nijend24.nl","atlastheater.nl","detamboer.nl",
     "simplon.nl","meppen-theater.de",
-    "dnk.nl","denieuwekolk.nl","devegafabriek.nl"
+    "dnk.nl","denieuwekolk.nl","devegafabriek.nl","hetpodium.nl","capitol-nordhorn.de","cafedeamer.nl"
 }
 # Metropool uses TheaterEvent even for its gigs. Other venues need MusicEvent.
 MUSIC_ONLY_THEATER_EVENT_HOSTS={"metropool.nl"}
@@ -36,7 +36,7 @@ EXCLUDE=re.compile(
     r"juf braaksel|theatercollege|student liedduo competition|"
     r"bert visscher|claudia de breij|dansvoorstelling|toneel|filmfestival)\b",re.I
 )
-EVENT_PATHS=("/agenda/","/programma/","/voorstelling/","/events/","/event/","/produktion/","/productie/","/concert/","/termin/")
+EVENT_PATHS=("/agenda/","/programma/","/voorstelling/","/events/","/event/","/produktion/","/productie/","/concert/","/termin/","/veranstaltung/")
 STOP={"the","and","with","met","van","en","de","het","een","support","plus","ft","feat","live"}
 
 def normalized(value):

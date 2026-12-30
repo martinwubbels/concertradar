@@ -63,7 +63,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-    # De dagelijkse scan draait dit script vlak voor de smoke test.
-    # Zet bekende niet-toegestane link_status om, zodat publiceren niet blokkeert.
-    from normalize_link_status import main as normalize_link_status
-    normalize_link_status()

@@ -38,6 +38,8 @@ jobs:
         run: python scripts/build_discoveries.py
       - name: Rapporteer extracties en ontbrekende maanden
         run: python scripts/coverage_report.py
+      - name: Normaliseer bekende legacy linkstatussen
+        run: python scripts/normalize_link_status.py
       - name: Controleer resultaat en syntax
         env:
           FULL_AUDIT: ""

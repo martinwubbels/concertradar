@@ -21,6 +21,9 @@ SOURCES.update({
     "Razorlight": "https://www.razorlightofficial.com/",
     "Rick Hilberts": "https://www.nijend24.nl/motv/",
     "Nijend24": "https://www.nijend24.nl/agenda/",
+    "Heather Nova": "https://www.heathernova.com/dates/",
+    "Hiqpy": "https://www.hiqpy.nl/",
+    "The Teskey Brothers": "https://www.theteskeybrothers.com/",
 })
 OUT = ROOT / "data/watch.json"
 
@@ -53,6 +56,27 @@ def artist_calendar(source, html):
                     break
 
 
+def official_artist_dates(source, page, base):
+    """Explicit dated visible tour cards, unverified until event-page review."""
+    if source not in ("Heather Nova", "Hiqpy"):
+        return
+    months = {key: i for group in ("jan feb mrt apr mei jun jul aug sep okt nov dec",
+                                   "jan feb mar apr may jun jul aug sep oct nov dec")
+              for i, key in enumerate(group.split(), 1)}
+    lines = [" ".join(x.split()) for x in page.visible if x.strip()]
+    for idx, line in enumerate(lines):
+        match = re.fullmatch(r"(\d{1,2})\s+([A-Za-z]+)\s+(20\d\d)\s*\+?", line)
+        if not match:
+            continue
+        day, month, year = match.groups()
+        try:
+            when = date(int(year), months[month[:3].lower()], int(day)).isoformat()
+        except (ValueError, KeyError):
+            continue
+        # The title remains an artist watch signal, not a confirmed venue or ticket status.
+        yield source + " · tourdatum", when, base
+
+
 def listings(source, base, html):
     if source.startswith("Songkick · "):
         yield from artist_calendar(source, html)
@@ -70,6 +94,7 @@ def listings(source, base, html):
                 yield title, "", "https://festivalderaa.nl" + url.path
     page = Metadata()
     page.feed(html)
+    yield from official_artist_dates(source, page, base)
     for raw in page.scripts:
         try:
             for item in walk(json.loads(raw)):

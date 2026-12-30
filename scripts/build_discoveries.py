@@ -22,6 +22,7 @@ VENUE_CITIES = {
     "Theater Meppen": "Meppen", "Alte Weberei Nordhorn": "Nordhorn",
     "De Amer": "Amen", "De Tamboer": "Hoogeveen",
     "ATLAS Theater": "Emmen", "DNK Assen": "Assen",
+    "Het Podium Hoogeveen": "Hoogeveen", "Capitol Nordhorn": "Nordhorn",
 }
 
 EXCLUDE = re.compile(
@@ -45,7 +46,7 @@ def cleanurl(s):
 def build():
     review = json.loads(REVIEW.read_text(encoding="utf-8"))
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
-    known_urls = {cleanurl(e.get("url")) for e in catalog.get("events", []) if e.get("url")}
+    known_urls = {(cleanurl(e.get("url")), e.get("date"), norm(e.get("name"))) for e in catalog.get("events", []) if e.get("url")}
     known_names = {(norm(e.get("name")), e.get("date")) for e in catalog.get("events", [])}
     seen = set()
     seen_urls = set()
@@ -56,7 +57,8 @@ def build():
         previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         previous = {}
-    previous_by_id = {e["id"]: e for e in previous.get("events", []) if e.get("id")}
+    previous_by_id = {**(previous.get("archive") or {}),
+                      **{e["id"]: e for e in previous.get("events", []) if e.get("id")}}
     # Existing feed entries were known no later than its last generation.
     previous_cutoff = previous.get("updated_at") or now
     for raw in review.get("results", []):
@@ -79,10 +81,10 @@ def build():
         if urlsplit(url).scheme != "https" or not urlsplit(url).hostname:
             continue
         key = (norm(name), day)
-        if key in known_names or cleanurl(url) in known_urls or key in seen or (cleanurl(url), day) in seen_urls:
+        if key in known_names or (cleanurl(url), day, norm(name)) in known_urls or key in seen or (cleanurl(url), day, norm(name)) in seen_urls:
             continue
         seen.add(key)
-        seen_urls.add((cleanurl(url), day))
+        seen_urls.add((cleanurl(url), day, norm(name)))
         source_venue = str(raw.get("source_venue") or "")
         parsed_city = html.unescape(str(raw.get("city") or "")).strip()
         city = parsed_city or VENUE_CITIES.get(source_venue, "")
@@ -123,10 +125,10 @@ def build():
         if not (prior.get("id") and name and prior.get("venue") and urlsplit(url).scheme == "https"
                 and urlsplit(url).hostname and re.fullmatch(r"\d{4}-\d{2}-\d{2}", day)):
             continue
-        if day < today or EXCLUDE.search(name) or key in seen or key in known_names or cleanurl(url) in known_urls or (cleanurl(url), day) in seen_urls:
+        if day < today or EXCLUDE.search(name) or key in seen or key in known_names or (cleanurl(url), day, norm(name)) in known_urls or (cleanurl(url), day, norm(name)) in seen_urls:
             continue
         seen.add(key)
-        seen_urls.add((cleanurl(url), day))
+        seen_urls.add((cleanurl(url), day, norm(name)))
         found.append({**prior, "cover_review": bool(prior.get("cover_review") or COVER.search(name))})
     found.sort(key=lambda e: (e["date"], e["name"]))
     active = {e["id"] for e in found}

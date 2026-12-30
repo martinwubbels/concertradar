@@ -2,7 +2,7 @@
 """Zet bekende niet-toegestane link_status om, zonder de smoke test te verruimen.
 
 artist_tour, artist_page en official_agenda worden venue_or_generic,
-tenzij de URL duidelijk een specifieke eventpagina is. Dan wordt het event_page.
+tenzij de URL duidelijk een specifieke eventpagina is. Dan wordt het event_page_unverified.
 Andere onbekende statussen blijven staan, zodat de controle ze blijft afkeuren.
 """
 import json
@@ -71,45 +71,32 @@ def replacement_for(event):
     if status not in REWRITE:
         return None
     if clear_event_page(event.get("url")):
-        return "event_page"
+        return "event_page_unverified"
     return "venue_or_generic"
 
 
-def replace_status_in_block(raw, event_id, old, new):
-    marker = '"id": "%s"' % event_id
-    start = raw.find(marker)
-    if start < 0 or raw.find(marker, start + 1) >= 0:
-        raise SystemExit("Kan concert %s niet eenduidig vinden in data/concerts.json" % event_id)
-    end = raw.find("\n    }", start)
-    if end < 0:
-        raise SystemExit("Kan het blok van concert %s niet afbakenen" % event_id)
-    block = raw[start:end]
-    old_line = '"link_status": "%s"' % old
-    if block.count(old_line) != 1:
-        raise SystemExit("Kan link_status van concert %s niet eenduidig aanpassen" % event_id)
-    block = block.replace(old_line, '"link_status": "%s"' % new, 1)
-    return raw[:start] + block + raw[end:]
+def normalize_catalog(data):
+    """Only repair known legacy labels; keep all IDs and unrelated fields."""
+    changes = []
+    for event in data["events"]:
+        old = event.get("link_status")
+        new = replacement_for(event)
+        if new is not None and new != old:
+            event["link_status"] = new
+            changes.append((event["id"], event.get("name"), old, new))
+    return changes
 
 
 def main():
-    raw = CATALOG.read_text(encoding="utf-8")
-    data = json.loads(raw)
-    changes = []
-    for event in data["events"]:
-        new = replacement_for(event)
-        if new is None or new == event.get("link_status"):
-            continue
-        changes.append((event["id"], event.get("name"), event.get("link_status"), new, event.get("url")))
-    for event_id, _name, old, new, _url in changes:
-        raw = replace_status_in_block(raw, event_id, old, new)
+    data = json.loads(CATALOG.read_text(encoding="utf-8"))
+    changes = normalize_catalog(data)
     if changes:
-        CATALOG.write_text(raw, encoding="utf-8")
-    if not changes:
-        print("Geen niet-toegestane link_status omgezet.")
-        return 0
-    print("Omgezette link_status:")
-    for event_id, name, old, new, url in changes:
-        print("- %s (%s): %s -> %s | %s" % (name, event_id, old, new, url))
+        temporary = CATALOG.with_suffix(".json.tmp")
+        temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        temporary.replace(CATALOG)
+    for event_id, name, old, new in changes:
+        print(f"{name} ({event_id}): {old} -> {new}")
+    print(f"{len(changes)} bekende legacy linkstatussen gecorrigeerd.")
     return 0
 
 

@@ -84,6 +84,19 @@ def programme(source, page, url, today):
     elif host == "devegafabriek.nl" and u.path == "/muzikaal-menu/":
         for day, month, year, name in re.findall(r"(\d{1,2}) (\w+) (20\d\d) (.{1,110}?) Aanvang concert:", body):
             add(name.removesuffix(" Kaashal, Kolderveen"), "De Vegafabriek", "Nijeveen", day, month, year)
+    elif host == "hetpodium.nl" and re.fullmatch(r"/agenda/[^/]+/?", u.path) and len(headings) == 1 and title:
+        # Official event detail uses an explicit Dutch weekday/date/year/time.
+        after = body.partition(title)[2][:450]
+        hits = re.findall(r"\b(ma|di|wo|do|vr|za|zo)\.? (\d{1,2}) (\w+) (20\d\d) \d{1,2}[.:]\d{2}", after, re.I)
+        if len(set(hits)) == 1:
+            weekday, day, month, year = hits[0]
+            add(title, "Het Podium", "Hoogeveen", day, month, year, weekday.lower())
+    elif host == "capitol-nordhorn.de" and re.fullmatch(r"/veranstaltung/[^/]+/?", u.path) and len(headings) == 1 and title:
+        after = body.partition(title)[2][:350]
+        hits = re.findall(r"\b(\d{1,2})\. (\w+) (20\d\d)\s*[-–]\s*\d{1,2}:\d{2}", after)
+        if len(set(hits)) == 1:
+            day, month, year = hits[0]
+            add(title, "Capitol", "Nordhorn", day, month, year)
     elif host == "delibre.nl" and u.path == "/klein-paradiso/":
         for name, info in re.findall(r'<p class="[^"]*has-large-font-size">(.*?)</p>\s*<p class="[^"]*has-medium-font-size">(.*?)</p>', source, re.S):
             match = re.match(r"(ma|di|wo|do|vr|za|zo)\w+ (\d+) (\w+) \d+:\d+", clean(info), re.I)
@@ -100,6 +113,8 @@ def fill_location(event, url, source):
     for host, prefix, venue, city in (
         ("denieuwekolk.nl", "/theater/agenda/", "DNK", "Assen"),
         ("podiumzuidhaege.nl", "/a/", "Podium Zuidhaege", "Assen"),
+        ("hetpodium.nl", "/agenda/", "Het Podium", "Hoogeveen"),
+        ("capitol-nordhorn.de", "/veranstaltung/", "Capitol", "Nordhorn"),
     ):
         if u.hostname.removeprefix("www.") == host and u.path.startswith(prefix):
             if venue == "DNK":
