@@ -1,22 +1,22 @@
 {
   "latest": {
-    "start": "2026-12-30",
-    "until": "2027-04-01",
+    "start": "2026-12-31",
+    "until": "2027-04-02",
     "full": false,
     "venues": {
       "SPOT Groningen": {
         "status": "ok",
-        "links_seen": 421,
+        "links_seen": 420,
         "reason": "",
-        "events": 6,
+        "events": 7,
         "url": "https://www.spotgroningen.nl/programma/",
         "checked": 7,
         "failed": 0,
-        "pending": 391,
+        "pending": 390,
         "missing": [
           "2026-12",
           "2027-01",
-          "2027-03",
+          "2027-02",
           "2027-04"
         ]
       },
@@ -30,6 +30,7 @@
         "failed": 0,
         "pending": 13,
         "missing": [
+          "2026-12",
           "2027-02",
           "2027-03",
           "2027-04"
@@ -55,10 +56,10 @@
         "status": "ok",
         "links_seen": 111,
         "reason": "",
-        "events": 7,
+        "events": 5,
         "url": "https://www.hedon-zwolle.nl/",
         "checked": 7,
-        "failed": 0,
+        "failed": 2,
         "pending": 70,
         "missing": [
           "2026-12"
@@ -74,8 +75,7 @@
         "failed": 0,
         "pending": 21,
         "missing": [
-          "2026-12",
-          "2027-04"
+          "2026-12"
         ]
       },
       "De Amer": {
@@ -89,7 +89,6 @@
         "pending": 53,
         "missing": [
           "2026-12",
-          "2027-02",
           "2027-03",
           "2027-04"
         ]
@@ -98,15 +97,16 @@
         "status": "ok",
         "links_seen": 18,
         "reason": "",
-        "events": 6,
+        "events": 1,
         "url": "https://www.drentmeester.nl/agenda",
         "checked": 6,
-        "failed": 0,
+        "failed": 5,
         "pending": 6,
         "missing": [
           "2026-12",
           "2027-01",
-          "2027-04"
+          "2027-02",
+          "2027-03"
         ]
       },
       "De Vegafabriek": {
@@ -155,13 +155,13 @@
       },
       "Nijend24": {
         "status": "ok",
-        "links_seen": 9,
+        "links_seen": 11,
         "reason": "",
         "events": 3,
         "url": "https://www.nijend24.nl/agenda/",
         "checked": 6,
         "failed": 3,
-        "pending": 1,
+        "pending": 3,
         "missing": [
           "2026-12",
           "2027-01",
@@ -172,14 +172,15 @@
         "status": "ok",
         "links_seen": 12,
         "reason": "",
-        "events": 5,
+        "events": 2,
         "url": "https://podiumzuidhaege.nl/programma/",
         "checked": 6,
-        "failed": 1,
+        "failed": 4,
         "pending": 6,
         "missing": [
           "2026-12",
-          "2027-03",
+          "2027-01",
+          "2027-02",
           "2027-04"
         ]
       },
@@ -210,6 +211,7 @@
         "failed": 0,
         "pending": 0,
         "missing": [
+          "2026-12",
           "2027-02",
           "2027-03",
           "2027-04"
@@ -242,8 +244,7 @@
         "pending": 26,
         "missing": [
           "2026-12",
-          "2027-02",
-          "2027-03",
+          "2027-01",
           "2027-04"
         ]
       },
@@ -258,7 +259,7 @@
         "pending": 10,
         "missing": [
           "2026-12",
-          "2027-03",
+          "2027-01",
           "2027-04"
         ]
       },
@@ -273,7 +274,7 @@
         "pending": 22,
         "missing": [
           "2026-12",
-          "2027-02",
+          "2027-01",
           "2027-03",
           "2027-04"
         ]
