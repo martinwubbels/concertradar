@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T14:55:38.468156+00:00",
+  "checked_at": "2027-01-01T15:25:30.221100+00:00",
   "description": "Read-only evidence, rotating checks; failures never imply cancellation",
   "checked_count": 50,
   "eligible_count": 137,
@@ -139,12 +139,12 @@
     "dewolff-full-moon-ritual-20270108": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "the-black-atlantic-20270120": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "noah-gundersen-20270123": {
       "state": "confirmed",
@@ -250,40 +250,40 @@
     "felipe-baldomir-20270508": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "conor-mclain-20270520": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "mood-bored-20270521": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "rantanplan-20270522": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "bluefinger-festival-2027-20270919": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "davy-knowles-20270924": {
       "state": "confirmed",
       "date": "2027-09-24",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/davy-knowles",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "trockener-kecks-20271105": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2026-11-22-jameswalshstarsailor": {
       "state": "confirmed",
@@ -498,12 +498,12 @@
     "the-teskey-brothers-20270918": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "bluesz-more-festival-20271107": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2026-12-16-metropoolmuziekquizenschede": {
       "state": "confirmed",
@@ -649,63 +649,65 @@
     "meryn-bevelander-grolloo-20270509": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "daniel-lohues-holland-baroque-emmen-20271210": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-01-08-ohrimaalbumrelease": {
-      "state": "unavailable",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00",
-      "reason": "HTTPError",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "state": "confirmed",
+      "date": "2027-01-08",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
+      "source_url": "https://metropool.nl/agenda/ohrima-album-release",
+      "event_status": "EventScheduled",
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-01-15-jazzalike15thanniversary": {
       "state": "confirmed",
       "date": "2027-01-15",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/jazzalike-15th-anniversary",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T14:44:22.198455+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-01-15-tenyearsafter": {
       "state": "confirmed",
       "date": "2027-01-15",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/ten-years-after",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T14:44:22.198455+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-01-16-hetgoededoelmethenkwestbroek": {
       "state": "confirmed",
       "date": "2027-01-16",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/het-goede-doel-met-henk-westbroek",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T14:44:22.198455+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "ragazze-quartet-voces-intimae-20270117": {
       "state": "confirmed",
       "date": "2027-01-17",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://www.drentmeester.nl/events/ragazzequartet",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T14:44:22.198455+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "lefthand-freddy-20270122": {
       "state": "confirmed",
       "date": "2027-01-22",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://www.drentmeester.nl/events/lefthand-freddy2026",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T14:44:22.198455+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-01-22-newcoolcollective": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-01-23-newcoolcollective": {
       "state": "confirmed",
@@ -1130,128 +1132,128 @@
     "suggestion-2027-04-25-kimchurchill": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-05-01-rubenhillen": {
       "state": "confirmed",
       "date": "2027-05-01",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/ruben-hillen-1-mei",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-05-02-hiqpy": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-05-07-skroetbalg": {
-      "state": "confirmed",
-      "date": "2027-05-07",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
-      "source_url": "https://metropool.nl/agenda/skroetbalg",
-      "event_status": "EventScheduled",
+      "state": "unavailable",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
+      "reason": "HTTPError",
       "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
     },
     "suggestion-2027-05-14-kensington": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-05-15-kensington": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-05-16-saga50thanniversary": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "gang-of-four-20270520": {
       "state": "confirmed",
       "date": "2027-05-20",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/gang-of-four/",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-05-28-basementsaints": {
       "state": "confirmed",
       "date": "2027-05-28",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/basement-saints",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "bettie-serveert-the-monroes-20270612": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-06-18-drfeelgood": {
       "state": "confirmed",
       "date": "2027-06-18",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/dr-feelgood",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-06-25-daughtry": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-06-25-ilsedelange": {
-      "state": "unavailable",
-      "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
-      "last_confirmed_at": "2026-12-28T17:20:59.855029+00:00"
+      "state": "confirmed",
+      "date": "2027-06-25",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
+      "source_url": "https://metropool.nl/agenda/ilse-delange",
+      "event_status": "EventScheduled",
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-06-26-floorjansen": {
       "state": "confirmed",
       "date": "2027-06-26",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/floor-jansen",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "sivert-h-yem-20270919": {
       "state": "confirmed",
       "date": "2027-09-19",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/sivert-hoyem-4/",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-09-30-stonefoundation": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "trockener-kecks-20271020": {
       "state": "confirmed",
       "date": "2027-10-20",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/trockener-kecks/",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "robert-jon-20271022": {
       "state": "confirmed",
       "date": "2027-10-22",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/robert-jon-the-wreck/",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "the-dead-south-20271127": {
       "state": "confirmed",
       "date": "2027-11-27",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/the-dead-south/",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "the-pink-stones-20270107-groningen": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "dilana-smith-jeff-zwart-emmen-20261227": {
       "state": "unavailable",
@@ -1284,23 +1286,23 @@
     "hiqpy-20270114-groningen": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-01-20-metropoolmuziekquizenschede": {
       "state": "confirmed",
       "date": "2027-01-20",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/metropool-muziekquiz-enschede-20-jan",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T14:44:22.198455+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-01-20-metropoolmuziekquizhengelo": {
       "state": "confirmed",
       "date": "2027-01-20",
-      "checked_at": "2026-12-30T14:44:22.198455+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/metropool-muziekquiz-hengelo-20-jan",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T14:44:22.198455+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "noah-hassler-forest-20270131": {
       "state": "confirmed",
@@ -1333,48 +1335,48 @@
     "sunken-lands-20270508-groningen": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "jose-james-groningen-20270526": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-05-27-nwfrqnc": {
       "state": "confirmed",
       "date": "2027-05-27",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/nw-frqnc",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "alice-cooper-20270614-groningen": {
       "state": "confirmed",
       "date": "2027-06-14",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://www.spotgroningen.nl/programma/alice-cooper/",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "kevin-morby-zwolle-20270808": {
       "state": "unavailable",
       "reason": "no_unique_matching_event_schema",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00"
+      "checked_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "new-blues-festival-20271002": {
       "state": "confirmed",
       "date": "2027-10-02",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://www.debontewever.nl/nl/events/new-blues-festival-assen",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     },
     "suggestion-2027-11-05-triggerfinger": {
       "state": "confirmed",
       "date": "2027-11-05",
-      "checked_at": "2026-12-30T07:58:56.951999+00:00",
+      "checked_at": "2027-01-01T15:25:30.221100+00:00",
       "source_url": "https://metropool.nl/agenda/triggerfinger",
       "event_status": "EventScheduled",
-      "last_confirmed_at": "2026-12-30T07:58:56.951999+00:00"
+      "last_confirmed_at": "2027-01-01T15:25:30.221100+00:00"
     }
   },
   "alerts": []

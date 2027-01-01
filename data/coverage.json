@@ -1,22 +1,22 @@
 {
   "latest": {
-    "start": "2026-12-31",
-    "until": "2027-04-02",
+    "start": "2027-01-01",
+    "until": "2027-04-03",
     "full": false,
     "venues": {
       "SPOT Groningen": {
-        "status": "ok",
-        "links_seen": 420,
-        "reason": "",
-        "events": 7,
+        "status": "warning",
+        "links_seen": 421,
+        "reason": "Geen bruikbare extracties binnen de scanperiode",
+        "events": 0,
         "url": "https://www.spotgroningen.nl/programma/",
         "checked": 7,
-        "failed": 0,
-        "pending": 390,
+        "failed": 7,
+        "pending": 391,
         "missing": [
-          "2026-12",
           "2027-01",
           "2027-02",
+          "2027-03",
           "2027-04"
         ]
       },
@@ -30,7 +30,6 @@
         "failed": 0,
         "pending": 13,
         "missing": [
-          "2026-12",
           "2027-02",
           "2027-03",
           "2027-04"
@@ -46,24 +45,20 @@
         "failed": 0,
         "pending": 49,
         "missing": [
-          "2026-12",
-          "2027-02",
           "2027-03",
           "2027-04"
         ]
       },
       "Hedon Zwolle": {
         "status": "ok",
-        "links_seen": 111,
+        "links_seen": 110,
         "reason": "",
-        "events": 5,
+        "events": 7,
         "url": "https://www.hedon-zwolle.nl/",
         "checked": 7,
-        "failed": 2,
-        "pending": 70,
-        "missing": [
-          "2026-12"
-        ]
+        "failed": 0,
+        "pending": 69,
+        "missing": []
       },
       "Metropool": {
         "status": "warning",
@@ -74,21 +69,19 @@
         "checked": 6,
         "failed": 0,
         "pending": 21,
-        "missing": [
-          "2026-12"
-        ]
+        "missing": []
       },
       "De Amer": {
         "status": "ok",
         "links_seen": 61,
         "reason": "",
-        "events": 4,
+        "events": 5,
         "url": "https://www.cafedeamer.nl/programma/",
         "checked": 6,
         "failed": 0,
         "pending": 53,
         "missing": [
-          "2026-12",
+          "2027-01",
           "2027-03",
           "2027-04"
         ]
@@ -97,16 +90,14 @@
         "status": "ok",
         "links_seen": 18,
         "reason": "",
-        "events": 1,
+        "events": 6,
         "url": "https://www.drentmeester.nl/agenda",
         "checked": 6,
-        "failed": 5,
+        "failed": 0,
         "pending": 6,
         "missing": [
-          "2026-12",
           "2027-01",
-          "2027-02",
-          "2027-03"
+          "2027-04"
         ]
       },
       "De Vegafabriek": {
@@ -119,7 +110,6 @@
         "failed": 0,
         "pending": 0,
         "missing": [
-          "2026-12",
           "2027-04"
         ]
       },
@@ -133,7 +123,6 @@
         "failed": 1,
         "pending": 0,
         "missing": [
-          "2026-12",
           "2027-03",
           "2027-04"
         ]
@@ -148,7 +137,6 @@
         "failed": 0,
         "pending": 0,
         "missing": [
-          "2026-12",
           "2027-02",
           "2027-04"
         ]
@@ -163,7 +151,6 @@
         "failed": 3,
         "pending": 3,
         "missing": [
-          "2026-12",
           "2027-01",
           "2027-04"
         ]
@@ -172,15 +159,13 @@
         "status": "ok",
         "links_seen": 12,
         "reason": "",
-        "events": 2,
+        "events": 5,
         "url": "https://podiumzuidhaege.nl/programma/",
         "checked": 6,
-        "failed": 4,
+        "failed": 1,
         "pending": 6,
         "missing": [
-          "2026-12",
-          "2027-01",
-          "2027-02",
+          "2027-03",
           "2027-04"
         ]
       },
@@ -194,7 +179,6 @@
         "failed": 0,
         "pending": 0,
         "missing": [
-          "2026-12",
           "2027-01",
           "2027-02",
           "2027-03",
@@ -211,7 +195,6 @@
         "failed": 0,
         "pending": 0,
         "missing": [
-          "2026-12",
           "2027-02",
           "2027-03",
           "2027-04"
@@ -227,7 +210,6 @@
         "failed": 0,
         "pending": 15,
         "missing": [
-          "2026-12",
           "2027-02",
           "2027-03",
           "2027-04"
@@ -237,14 +219,14 @@
         "status": "ok",
         "links_seen": 34,
         "reason": "",
-        "events": 6,
+        "events": 3,
         "url": "https://alteweberei.de/programm/",
         "checked": 6,
-        "failed": 0,
+        "failed": 3,
         "pending": 26,
         "missing": [
-          "2026-12",
           "2027-01",
+          "2027-02",
           "2027-04"
         ]
       },
@@ -258,8 +240,7 @@
         "failed": 0,
         "pending": 10,
         "missing": [
-          "2026-12",
-          "2027-01",
+          "2027-02",
           "2027-04"
         ]
       },
@@ -267,15 +248,13 @@
         "status": "warning",
         "links_seen": 28,
         "reason": "Paginering afgebroken: ValueError",
-        "events": 6,
+        "events": 3,
         "url": "https://www.meppen-theater.de/termine/liste/",
         "checked": 6,
-        "failed": 0,
+        "failed": 3,
         "pending": 22,
         "missing": [
-          "2026-12",
           "2027-01",
-          "2027-03",
           "2027-04"
         ]
       },
@@ -289,7 +268,6 @@
         "failed": 0,
         "pending": 0,
         "missing": [
-          "2026-12",
           "2027-01",
           "2027-02",
           "2027-03",
@@ -306,7 +284,6 @@
         "failed": 6,
         "pending": 18,
         "missing": [
-          "2026-12",
           "2027-01",
           "2027-02",
           "2027-03",
@@ -323,7 +300,6 @@
         "failed": 0,
         "pending": 0,
         "missing": [
-          "2026-12",
           "2027-01",
           "2027-02",
           "2027-03",
