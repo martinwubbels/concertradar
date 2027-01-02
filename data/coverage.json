@@ -1,18 +1,18 @@
 {
   "latest": {
-    "start": "2027-01-01",
-    "until": "2027-04-03",
+    "start": "2027-01-02",
+    "until": "2027-04-04",
     "full": false,
     "venues": {
       "SPOT Groningen": {
         "status": "warning",
-        "links_seen": 421,
+        "links_seen": 423,
         "reason": "Geen bruikbare extracties binnen de scanperiode",
         "events": 0,
         "url": "https://www.spotgroningen.nl/programma/",
         "checked": 7,
         "failed": 7,
-        "pending": 391,
+        "pending": 393,
         "missing": [
           "2027-01",
           "2027-02",
@@ -45,7 +45,7 @@
         "failed": 0,
         "pending": 49,
         "missing": [
-          "2027-03",
+          "2027-01",
           "2027-04"
         ]
       },
@@ -53,10 +53,10 @@
         "status": "ok",
         "links_seen": 110,
         "reason": "",
-        "events": 7,
+        "events": 6,
         "url": "https://www.hedon-zwolle.nl/",
         "checked": 7,
-        "failed": 0,
+        "failed": 1,
         "pending": 69,
         "missing": []
       },
@@ -90,14 +90,15 @@
         "status": "ok",
         "links_seen": 18,
         "reason": "",
-        "events": 6,
+        "events": 2,
         "url": "https://www.drentmeester.nl/agenda",
         "checked": 6,
-        "failed": 0,
+        "failed": 4,
         "pending": 6,
         "missing": [
           "2027-01",
-          "2027-04"
+          "2027-02",
+          "2027-03"
         ]
       },
       "De Vegafabriek": {
@@ -143,13 +144,13 @@
       },
       "Nijend24": {
         "status": "ok",
-        "links_seen": 11,
+        "links_seen": 12,
         "reason": "",
         "events": 3,
         "url": "https://www.nijend24.nl/agenda/",
         "checked": 6,
         "failed": 3,
-        "pending": 3,
+        "pending": 4,
         "missing": [
           "2027-01",
           "2027-04"
@@ -159,13 +160,14 @@
         "status": "ok",
         "links_seen": 12,
         "reason": "",
-        "events": 5,
+        "events": 2,
         "url": "https://podiumzuidhaege.nl/programma/",
         "checked": 6,
-        "failed": 1,
+        "failed": 4,
         "pending": 6,
         "missing": [
-          "2027-03",
+          "2027-01",
+          "2027-02",
           "2027-04"
         ]
       },
@@ -216,17 +218,18 @@
         ]
       },
       "Alte Weberei Nordhorn": {
-        "status": "ok",
+        "status": "warning",
         "links_seen": 34,
-        "reason": "",
-        "events": 3,
+        "reason": "Geen bruikbare extracties binnen de scanperiode",
+        "events": 0,
         "url": "https://alteweberei.de/programm/",
         "checked": 6,
-        "failed": 3,
+        "failed": 6,
         "pending": 26,
         "missing": [
           "2027-01",
           "2027-02",
+          "2027-03",
           "2027-04"
         ]
       },
@@ -240,7 +243,7 @@
         "failed": 0,
         "pending": 10,
         "missing": [
-          "2027-02",
+          "2027-03",
           "2027-04"
         ]
       },
@@ -248,13 +251,14 @@
         "status": "warning",
         "links_seen": 28,
         "reason": "Paginering afgebroken: ValueError",
-        "events": 3,
+        "events": 2,
         "url": "https://www.meppen-theater.de/termine/liste/",
         "checked": 6,
-        "failed": 3,
+        "failed": 4,
         "pending": 22,
         "missing": [
-          "2027-01",
+          "2027-02",
+          "2027-03",
           "2027-04"
         ]
       },
